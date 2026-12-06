@@ -5,6 +5,1221 @@
    ============================================================ */
 window.CARDNEWS_ARCHIVE = [
   {
+    "date": "2026-09-06",
+    "count": 40,
+    "papers": [
+      {
+        "title": "Longitudinal dynamics of gene expression and metabolomics in an aging population cohort.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42691178/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42691178/",
+        "doi": "https://doi.org/10.1126/science.aed6452",
+        "journal": "Science (New York, N.Y.)",
+        "year": "2026",
+        "author": "El-Sayed Moustafa JS",
+        "rating": 5,
+        "emoji": "🧬",
+        "domain": "유전학·GWAS",
+        "what_they_did": [
+          "335명 여성 대상 8년 종단 코호트에서 전혈 전사체(RNA-seq)와 대사체(metabolomics)를 반복 측정",
+          "5,061개 유전자 및 181개 대사체의 시간적 변화 궤적을 집단 수준 및 개인 수준에서 분석",
+          "유전, 일주기 리듬, 계절성, 환경 오염물질 노출이 종단 궤적에 미치는 영향 정량화",
+          "오믹스 간 정적(static) 및 시간 가변적(time-variable) 연결성을 통합 분석"
+        ],
+        "concepts": [
+          "molecular-qtl",
+          "mendelian-randomization",
+          "aging-genetics",
+          "sex-differences-genetics",
+          "cell-type-deconvolution"
+        ],
+        "tldr": "335명 여성 코호트에서 8년간 전혈 유전자 발현·대사체를 종단 프로파일링하여, 시간에 따라 변하는 멀티오믹스 궤적과 이에 영향을 미치는 유전·환경 요인을 규명했다.",
+        "question": "인간 집단에서 유전자 발현과 대사체 수준은 노화 과정에서 어떻게 시간적으로 변화하며, 개인 간 궤적 차이는 어떤 요인에 의해 결정되는가?",
+        "key_result": "5,061개 유전자와 181개 대사체가 시간에 따라 유의하게 변화했으며, 개인 궤적은 집단 평균 추세와 빈번히 달랐다. 종단 가변 유전자들은 심장대사·신경퇴행 관련 경로에 풍부하게 분포했고, 유전·일주기·계절·환경 요인이 궤적 형성에 기여함을 확인했다.",
+        "why_for_us": "노화·멀티오믹스 통합·eQTL/mQTL·개인차 정밀의학 관심과 직접 부합. 종단 유전자 발현-대사체 공동 변화 분석은 랩의 QTL·colocalization·멀티오믹스 통합 연구에 핵심 참고 자원이 됨.",
+        "limitations": "여성 단일 성별 코호트로 일반화에 제한. 전혈 기반이므로 세포 유형 조성 변화가 신호에 혼입될 수 있음. 인과관계보다 연관성 수준의 결과.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Robust inference and correlates from genetic associations with personality.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42686911/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42686911/",
+        "doi": "https://doi.org/10.1038/s41586-026-10992-9",
+        "journal": "Nature",
+        "year": "2026",
+        "author": "Schwaba T",
+        "rating": 4,
+        "emoji": "🧬",
+        "domain": "유전학·GWAS",
+        "what_they_did": [
+          "46개 코호트(611,037~1,140,000명) 유럽계·아프리카계 참가자 대상 Big Five 성격 특질 GWAS 메타분석 수행",
+          "50,725명 규모 가족 내(within-family) GWAS 분석으로 환경 교란 평가",
+          "다각형 예측력, 유전적 상관, 멘델 무작위화를 통한 성격-행동·삶의 결과 간 인과 추론"
+        ],
+        "concepts": [
+          "gwas-association-testing",
+          "polygenic-risk-score",
+          "mendelian-randomization",
+          "genetic-correlation",
+          "genetic-architecture",
+          "missing-heritability",
+          "summary-statistics-methods",
+          "cross-ancestry-transferability"
+        ],
+        "tldr": "61만~114만 명 규모의 다코호트 메타 GWAS로 Big Five 성격 특질의 유전 구조를 분석하여 1,260개 선도 변이를 발견하고, 가족 내 GWAS로 환경 교란 최소화를 확인했다.",
+        "question": "Big Five 성격 특질의 유전적 구조는 얼마나 강건하게 일반화되며, 공유 가족 환경에 의한 교란은 어느 정도인가?",
+        "key_result": "1,260개 선도 변이 확인(824개 신규). 공통 변이가 각 특질 분산의 4.8~9.3% 설명. 가족 내 GWAS 결과 성격의 유전 연관은 공유 가족 환경에 의한 교란이 최소화됨. 배우자 선택에 의한 유전적 동류혼 미미.",
+        "why_for_us": "대규모 GWAS 메타분석, fine-mapping, PRS, MR, genetic correlation 등 우리 랩의 핵심 방법론이 모두 활용된 사례. 비임상 표현형에 대한 유전 구조 분석으로 방법론 학습 및 비교 참고 가능.",
+        "limitations": "유럽계 중심 데이터로 다민족 일반화 제한적; 성격 측정 도구 간 이질성 존재.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Evolutionary genetics of ageing.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42115756/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42115756/",
+        "doi": "https://doi.org/10.1038/s41576-026-00959-x",
+        "journal": "Nature reviews. Genetics",
+        "year": "2026",
+        "author": "Dönertaş HM",
+        "rating": 4,
+        "emoji": "🧬",
+        "domain": "유전학·GWAS",
+        "what_they_did": [
+          "자연선택의 'shadow' 개념(선택 그늘)에서 축적되는 후기-발현 돌연변이와 길항적 다면발현 이론을 정리",
+          "척추동물 간 최대수명 100배 변이의 비교유전체학적 증거 검토",
+          "장수 경로(IIS, mTOR, sirtuins 등)의 진화적 보존성 고찰",
+          "대규모 인간 유전체 연구(GWAS, 바이오뱅크) 및 멀티오믹스 노화 바이오마커 연구 성과 통합",
+          "건강수명 연장을 위한 진화-분자 통합 프레임워크 제안"
+        ],
+        "concepts": [
+          "aging-genetics",
+          "genetic-architecture",
+          "gwas-association-testing",
+          "missing-heritability",
+          "partitioned-heritability",
+          "genetic-correlation",
+          "mendelian-randomization"
+        ],
+        "tldr": "노화의 진화유전학을 총정리한 리뷰로, 자연선택의 약화가 어떻게 노화를 만들어내는지, 종간 수명 변이, 인간 대규모 유전체 연구 및 멀티오믹스 바이오마커와의 연결을 체계적으로 다룸.",
+        "question": "노화는 왜 진화적으로 발생하며, 그 유전적·분자적 기반은 종간·개체간에 어떻게 다른가?",
+        "key_result": "노화는 생식 후 자연선택이 약해지는 선택 그늘로 인해 진화하며, 종간 수명 다양성과 노화 관련 질환의 공유된 유전적 구조 모두 이 틀로 설명 가능함. 비교유전체학·인간 GWAS·멀티오믹스 노화 바이오마커가 진화 예측 검증에 활용되고 있음.",
+        "why_for_us": "랩의 노화 유전학(aging-genetics), 유전적 구조(genetic-architecture), 멀티오믹스 통합, GWAS 관심과 직접 연결. 노화 관련 질환 도메인(nephro, neuro, autoimmune 등) 연구의 이론적 배경으로 활용 가능.",
+        "limitations": "리뷰 논문으로 자체 실험 데이터 없음; 진화 이론과 분자 메커니즘 간 인과적 연결의 실증적 한계를 직접 해결하지 않음.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Mechanisms and functional implications of long-range enhancer-dependent gene regulation.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42680838/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42680838/",
+        "doi": "https://doi.org/10.1038/s41588-026-02721-9",
+        "journal": "Nature genetics",
+        "year": "2026",
+        "author": "Iliadou M",
+        "rating": 3,
+        "emoji": "🧬",
+        "domain": "유전학·GWAS",
+        "what_they_did": [
+          "인핸서-프로모터 거리와 조절 활성의 역상관 관계 문헌 정리",
+          "장거리 조절을 가능케 하는 다중 기전(3D 게놈 구조, 전사 허브, 크로마틴 루핑 등) 검토",
+          "발생 과정에서 장거리 조절의 진화적·기능적 이점에 대한 가설 제시"
+        ],
+        "concepts": [
+          "noncoding-regulatory-variants",
+          "crispr-enhancer-mapping",
+          "mpra",
+          "molecular-qtl"
+        ],
+        "tldr": "장거리 인핸서-프로모터 조절의 메커니즘(거리 의존적 활성 감소, 이를 극복하는 다양한 전략)과 발생 유전자 발현 프로그램에서의 기능적 의의를 종합 리뷰함.",
+        "question": "장거리 인핸서는 어떤 분자적 기전으로 수십~수백 kb 떨어진 유전자를 정밀하게 조절하는가?",
+        "key_result": "인핸서 활성은 선형 거리와 반비례하며, 이를 극복하는 여러 기전이 존재함; 장거리 조절은 발생 유전자 발현 프로그램에서 정밀성·견고성을 제공하는 것으로 제안됨",
+        "why_for_us": "noncoding 조절 변이, caQTL, CRISPR 인핸서 매핑, 유전자 조절 네트워크 연구와 직결되는 리뷰로, fine-mapping된 GWAS 변이의 기능 해석 틀로 유용",
+        "limitations": "리뷰 논문으로 일부 내용은 추론/가설 수준",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Scalable, generalizable and uncertainty-aware integration of spatial multiomics across diverse modalities and platforms with SCIGMA.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42693183/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42693183/",
+        "doi": "https://doi.org/10.1038/s41588-026-02706-8",
+        "journal": "Nature genetics",
+        "year": "2026",
+        "author": "Chang S",
+        "rating": 4,
+        "emoji": "🔬",
+        "domain": "단일세포",
+        "what_they_did": [
+          "불확실성 인식 대조 학습(uncertainty-aware contrastive learning)과 멀티뷰 그래프 신경망(GNN)을 결합한 SCIGMA 프레임워크 개발",
+          "19개 데이터셋(8가지 모달리티, 10개 조직, 9개 플랫폼)에서 벤치마크 평가",
+          "Visium HD, Xenium Prime 등 고해상도 플랫폼(100만+ 공간 좌표) 적용 테스트",
+          "공간 도메인 탐지, 모달리티 보존, 특징 재건, 재현성 지표 비교"
+        ],
+        "concepts": [
+          "spatial-transcriptomics",
+          "snp-heritability-grm",
+          "molecular-qtl"
+        ],
+        "tldr": "공간 멀티오믹스(전사체·단백질체·후성유전체·대사체·이미지) 데이터를 최대 5개 모달리티, 100만 개 이상 공간 위치에서 통합할 수 있는 딥러닝 프레임워크 SCIGMA를 제시.",
+        "question": "다양한 플랫폼과 모달리티에 걸친 공간 멀티오믹스 데이터를 확장 가능하고 불확실성을 반영하는 방식으로 통합할 수 있는가?",
+        "key_result": "SCIGMA는 벤치마크 가능한 데이터셋에서 기존 방법 대비 공간 도메인 탐지·모달리티 보존·특징 재건·재현성 모두 우수; 공간 해상도별 불확실성 지도를 제공해 생물학적·기술적 이질 영역 식별 가능.",
+        "why_for_us": "랩이 추진하는 공간 전사체·멀티오믹스 통합 프로젝트에 직접 활용 가능한 도구; 불확실성 정량화는 QTL·colocalization 해석과 연계 가능.",
+        "limitations": "벤치마크 지표가 최적화된 데이터셋에 국한될 수 있으며, 모달리티 수 증가 시 계산 비용 및 하이퍼파라미터 민감도 미보고.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Tabula Sapiens 2.0: A comprehensive transcriptomic atlas of human cell types.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42685689/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42685689/",
+        "doi": "https://doi.org/10.1016/j.cell.2026.08.010",
+        "journal": "Cell",
+        "year": "2026",
+        "author": "",
+        "rating": 4,
+        "emoji": "🔬",
+        "domain": "단일세포",
+        "what_they_did": [
+          "기존 Tabula Sapiens에 9명의 새 공여자, 4개 신규 조직을 추가하여 세포 수 2배 확장",
+          "동일 공여자로부터 다중 장기 데이터 확보하여 유전적 배경·나이·후성유전 효과를 통제",
+          "거의 모든 인간 전사인자(TF)의 세포유형 특이적 발현 지도 작성",
+          "세포 노화(senescence) 마커 발현 세포의 전사체 이질성 분석"
+        ],
+        "concepts": [
+          "brain-cell-atlas",
+          "cell-type-deconvolution",
+          "single-cell-eqtl",
+          "aging-genetics",
+          "variant-to-cell-type"
+        ],
+        "tldr": "인간 다장기 단일세포 전사체 레퍼런스 아틀라스 Tabula Sapiens 2.0을 구축하여 세포유형별 전사인자 활성, 세포 노화 이질성 등을 분석.",
+        "question": "다양한 장기·조직을 망라하는 고품질 인간 레퍼런스 단일세포 아틀라스를 어떻게 구성하고, 이를 통해 전사인자 세포유형 특이성과 세포 노화 경로에 대한 무엇을 알 수 있는가?",
+        "key_result": "~30개 이상 장기·조직에 걸친 방대한 세포 아틀라스 완성; 거의 모든 인간 TF에 대해 세포유형 특이적 발현 패턴 확인; 세포 노화 세포가 조직·맥락에 따라 이질적 전사 상태를 보임을 발견.",
+        "why_for_us": "랩의 single-cell 멀티오믹스 및 세포유형 주석 파이프라인의 레퍼런스로 직접 활용 가능; cell-type deconvolution, eQTL·QTL 분석의 레퍼런스 아틀라스로 사용 가능; aging 및 autoimmune 연구의 세포유형 특이 TF 후보 발굴에 활용.",
+        "limitations": "단일세포 전사체 데이터만 포함(ATAC, 단백질 등 멀티오믹스 미포함); 공여자 수가 제한적이어서 집단 유전적 다양성 반영 부족.",
+        "reuse": "Tabula Sapiens 2.0 데이터 공개 예정(Cell 논문 기준); 레퍼런스 아틀라스로서 세포유형 주석, deconvolution, eQTL 분석 등에 직접 재사용 가능.",
+        "next_step": ""
+      },
+      {
+        "title": "Predicting cellular responses to perturbation across diverse contexts with State.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42673963/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42673963/",
+        "doi": "https://doi.org/10.1016/j.cell.2026.07.052",
+        "journal": "Cell",
+        "year": "2026",
+        "author": "Adduri AK",
+        "rating": 3,
+        "emoji": "🔬",
+        "domain": "단일세포",
+        "what_they_did": [
+          "167M 세포의 단일세포 유전자발현 관측 데이터로 State 모델 학습",
+          "유전·신호·화학적 퍼터베이션에 대해 세포 집합 단위로 효과 예측",
+          "Cell-Eval이라는 종합 벤치마크 평가 프레임워크 제안",
+          "학습 시 퍼터베이션 정보가 없던 세포 맥락에서도 강력한 퍼터베이션 예측 수행"
+        ],
+        "concepts": [
+          "perturb-seq",
+          "single-cell-eqtl"
+        ],
+        "tldr": "단일세포 유전자발현 데이터로 학습된 머신러닝 모델 'State'가 다양한 세포 맥락(167M 세포)에서 유전·신호·화학적 퍼터베이션의 전사체 효과를 예측하며, 기존 베이스라인 대비 30% 이상 향상된 성능을 보임.",
+        "question": "다양한 실험 조건과 세포 이질성을 고려하면서 퍼터베이션에 의한 전사체 변화를 범용적으로 예측할 수 있는 AI 모델을 만들 수 있는가?",
+        "key_result": "대형 데이터셋에서 퍼터베이션 효과 판별 성능이 기존 대비 30% 이상 향상; 유전·신호·화학적 퍼터베이션 전반에서 차별발현유전자 식별 정확도 유의하게 개선",
+        "why_for_us": "perturb-seq 분석 및 단일세포 수준의 조절 네트워크·세포유형별 QTL 연구에 활용 가능한 퍼터베이션 예측 프레임워크로, 랩의 single-cell 및 기능유전체 파이프라인에 참고할 만함.",
+        "limitations": "초록에 모델의 세포유형 범위, 학습 데이터 편향, 계산 비용 등에 대한 상세 논의 없음",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "A genomic catalog of Earth's bacterial and archaeal symbionts.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42675165/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42675165/",
+        "doi": "https://doi.org/10.1038/s41587-026-03213-1",
+        "journal": "Nature biotechnology",
+        "year": "2026",
+        "author": "Villada JC",
+        "rating": 3,
+        "emoji": "🦠",
+        "domain": "마이크로바이옴",
+        "what_they_did": [
+          "다양한 환경 메타게놈 샘플에서 얻은 10만 개 이상의 미생물 유전체에 ML 프레임워크(symclatron) 적용",
+          "숙주 연관 또는 의무 세포내 생활 방식을 예측해 공생 유전체 카탈로그(SymGs) 구축",
+          "공생 생활 방식과 연관된 유전체 특성(대사 기능 소실, 대사 모듈 차등 존재) 분석"
+        ],
+        "concepts": [
+          "gene-catalogue",
+          "functional-profiling"
+        ],
+        "tldr": "머신러닝 기반 symclatron 프레임워크로 10만여 개 미생물 유전체에서 공생 생활 방식을 예측하고, 지구 세균·고균의 공생 유전체 카탈로그(SymGs)를 구축했다.",
+        "question": "배양 불가능한 미생물 유전체에서 공생 생활 방식의 유전체 특성을 대규모로 예측·분류할 수 있는가?",
+        "key_result": "배양 불가능 미생물의 15~23%가 공생 관계에 있을 것으로 예측되며, 이는 알려진 세균·고균 문의 절반에 분포함; 공생 특성으로 특정 대사 기능 소실 및 숙주 의존 대사 모듈 확인.",
+        "why_for_us": "랩의 메타게놈·마이크로바이옴 관심 영역 중 유전체 카탈로그·기능 프로파일링 측면에서 참고 가능; gene-catalogue 및 functional-profiling 개념과 연결됨.",
+        "limitations": "ML 예측 기반으로 실험적 검증 미흡; 환경 메타게놈 유래 초안 유전체의 품질 이종성.",
+        "reuse": "symclatron 소프트웨어 및 SymGs 카탈로그 공개 예정(초록에 명시).",
+        "next_step": ""
+      },
+      {
+        "title": "Nucleic acid sensing pathways in kidney disease development.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42680946/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42680946/",
+        "doi": "https://doi.org/10.1038/s41581-026-01120-x",
+        "journal": "Nature reviews. Nephrology",
+        "year": "2026",
+        "author": "Andrade-Silva M",
+        "rating": 4,
+        "emoji": "🫘",
+        "domain": "신장",
+        "what_they_did": [
+          "사구체·세뇨관 구획에서 cGAS-STING, AIM2, 엔도솜 TLR 경로가 활성화되는 기전 문헌 종합",
+          "미토콘드리아 기능 이상, 유전독성 스트레스, 후성유전적 조절 이상에 의한 세포질 핵산 축적 과정 정리",
+          "급성 신손상(AKI) 및 만성 신장병(CKD) 실험·인간 모델에서 경로별 관여도 비교",
+          "치료 표적으로서 핵산 감지 경로 억제제들의 기회와 한계 평가"
+        ],
+        "concepts": [
+          "noncoding-regulatory-variants"
+        ],
+        "tldr": "미스로컬라이즈된 자기 핵산이 cGAS-STING, AIM2, TLR 등 핵산 감지 경로를 통해 신장 염증·섬유화를 유발하는 기전을 종합 리뷰하고, 치료 표적 가능성을 평가.",
+        "question": "세포 손상 시 방출되는 자기 핵산(mtDNA, 핵 DNA 단편, 내인성 레트로엘리먼트 등)이 신장 질환에서 어떤 선천면역 감지 경로를 통해 염증·섬유화를 촉진하는가?",
+        "key_result": "cGAS-STING 축이 AKI→CKD 전환의 핵심 매개자로 확인됨; 내인성 레트로엘리먼트(HERV 포함) 재활성화가 신장 스테릴 염증에 기여; 맥락 의존적(context-dependent) 경로 활성화 패턴이 치료 표적화 복잡성 시사.",
+        "why_for_us": "랩의 nephro(CKD·complement) 및 HERV 연구와 직접 연관; cGAS-STING/HERV 재활성화 기전은 autoimmune과 nephro 교차 연구 아이디어의 근거 제공; 후성유전적 조절 이상 측면은 methylation 분석 연구와 연결 가능.",
+        "limitations": "리뷰 논문으로 새로운 원천 데이터 없음; 인간 CKD에서 각 경로의 상대적 기여도 정량화 미흡; 임상 전환(clinical translation)은 아직 초기 단계.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Inflammation as a therapeutic target to improve kidney and cardiovascular outcomes.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42697978/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42697978/",
+        "doi": "https://doi.org/10.1038/s41581-026-01117-6",
+        "journal": "Nature reviews. Nephrology",
+        "year": "2026",
+        "author": "Tuttle KR",
+        "rating": 3,
+        "emoji": "🫘",
+        "domain": "신장",
+        "what_they_did": [
+          "hsCRP를 중심으로 CKD와 전신 염증의 연관성 문헌 정리",
+          "ASK1 억제제(selonsertib), JAK1/2 억제제(baricitinib), Nrf2 활성제(bardoxolone), IL-1β/IL-6 단클론항체 등 다양한 항염증 임상시험 결과 종합",
+          "RAAS 억제제, SGLT2i, GLP-1RA, nsMRA 등 기존 CKD 치료제의 항염증 기전 논의"
+        ],
+        "concepts": [
+          "mendelian-randomization",
+          "drug-target-genetics"
+        ],
+        "tldr": "CKD에서 염증이 신장 기능 저하 및 심혈관 합병증의 핵심 경로임을 정리하고, 주요 항염증 치료 전략(ASK1·JAK·Nrf2 억제제, IL-1β/IL-6 항체 등)의 임상 근거를 리뷰한 논문.",
+        "question": "만성 신장질환(CKD) 환자에서 전신 염증을 치료 표적으로 삼으면 신장 및 심혈관 예후를 개선할 수 있는가?",
+        "key_result": "CKD는 구조적 친염증 상태이며, hsCRP 상승이 심혈관 사건·CKD 진행 위험 모두와 연관됨; 다수 표적 치료제 임상 결과를 정리하였으나 단일 항염증제로서 명확한 생존 이익을 보인 약제는 제한적.",
+        "why_for_us": "랩의 nephro(CKD) 도메인 관심사와 직결되며, CKD의 염증 경로 및 치료 타깃이 향후 MR/drug-target genetics 분석의 배경 지식으로 활용 가능.",
+        "limitations": "리뷰 논문으로 개별 임상시험의 음성 결과 원인 분석이 부족하고, 유전체·오믹스 기반 환자 층화 없이 치료 반응 이질성을 설명하기 어려움.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "The versatile roles of long non-coding RNAs in kidney disease.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42315910/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42315910/",
+        "doi": "https://doi.org/10.1038/s41581-026-01094-w",
+        "journal": "Nature reviews. Nephrology",
+        "year": "2026",
+        "author": "Yiu WH",
+        "rating": 3,
+        "emoji": "🫘",
+        "domain": "신장",
+        "what_they_did": [
+          "lncRNA의 신장 항상성 조절 및 질환(AKI, CKD, 신세포암, 노화 관련 신기능 저하)에서의 역할을 문헌 기반으로 종합.",
+          "lncRNA의 작용 기전(RNA 변형, 스캐폴드, 크로마틴 리모델링, 전사·전사후 조절)과 일부 lncRNA의 micropeptide 번역 기능 정리.",
+          "체액 내 안정성과 조직 특이적 발현을 바탕으로 한 바이오마커 및 치료제 가능성 논의."
+        ],
+        "concepts": [
+          "molecular-qtl",
+          "noncoding-regulatory-variants"
+        ],
+        "tldr": "신장 질환에서 lncRNA의 역할과 조절 메커니즘, 바이오마커·치료제로서의 가능성을 종합 리뷰한 논문.",
+        "question": "lncRNA는 급성 신장 손상, CKD, 신세포암 등 신장 질환에서 어떤 분자적 메커니즘으로 기능하며, 진단·치료 표적으로 활용 가능한가?",
+        "key_result": "lncRNA는 염증, 자가포식, 세포증식, 노화, 아폽토시스, 미토콘드리아 기능장애, 혈관신생, 상피-간질 전환, 간질 섬유화 등 신장 질환의 핵심 과정에 관여하며, 일부는 CKD 진행 억제 및 신세포암 약물 내성 극복 표적으로 제시됨.",
+        "why_for_us": "랩이 관심 갖는 CKD·신장 도메인과 직접 연결되며, lncRNA 기반 비코딩 조절이 후성유전·QTL(sQTL/eQTL) 분석과 연계 가능성이 있음.",
+        "limitations": "리뷰 논문으로 신규 실험 데이터 없음; 개별 lncRNA 기능의 인과적 증거 수준이 연구마다 상이함.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Immune-mediated rheumatoid arthritis: from single-cell genomics to new therapies.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42675115/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42675115/",
+        "doi": "https://doi.org/10.1038/s41590-026-02639-8",
+        "journal": "Nature immunology",
+        "year": "2026",
+        "author": "Ivashkiv LB",
+        "rating": 4,
+        "emoji": "🛡️",
+        "domain": "자가면역",
+        "what_they_did": [
+          "RA에서 단일세포 유전체학으로 발견된 림프구·골수구·섬유아세포 하위 세포군 데이터 정리",
+          "공간 전사체, ex vivo 기계론적 연구, 오가노이드, 인간 질환 데이터 기반 동물 모델 활용 방향 논의",
+          "새로운 치료 전략과 임상시험 설계를 위한 프레임워크 제시"
+        ],
+        "concepts": [
+          "spatial-transcriptomics",
+          "single-cell-eqtl",
+          "cell-type-deconvolution"
+        ],
+        "tldr": "단일세포 유전체학이 류마티스 관절염(RA) 면역 병인 연구에 미친 영향을 정리하고, 공간 전사체·ex vivo 기계론적 연구·오가노이드·동물 모델을 통해 인과관계를 파악하고 새로운 치료 전략을 도출하는 방향을 제시한 퍼스펙티브.",
+        "question": "단일세포 유전체학에서 얻은 기술적·기술적 데이터를 어떻게 RA 병인 이해 및 신규 치료 전략 개발로 연결할 수 있는가?",
+        "key_result": "초록에 명시 없음(퍼스펙티브 논문으로 수치 결과 없음); RA 병인에서 인과적 세포 서브셋 및 기전 이해를 위한 통합 접근 방향 제안.",
+        "why_for_us": "랩의 autoimmune(RA) 도메인 및 단일세포 전사체·공간 전사체 관심과 직결; 단일세포 데이터를 QTL·GWAS 기능 해석에 연결하는 맥락에서 리뷰 참고 가치 높음.",
+        "limitations": "퍼스펙티브 형식으로 새로운 데이터 없음; 인과 연구를 위한 방법론 제안 수준.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Lung disease in rheumatoid arthritis.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42315602/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42315602/",
+        "doi": "https://doi.org/10.1038/s41584-026-01394-2",
+        "journal": "Nature reviews. Rheumatology",
+        "year": "2026",
+        "author": "Bendstrup E",
+        "rating": 3,
+        "emoji": "🛡️",
+        "domain": "자가면역",
+        "what_they_did": [
+          "RA 관련 폐 합병증(ILD, COPD, 기관지확장증, 기관지염) 유병률과 임상적 중요성을 문헌 기반으로 정리.",
+          "흡연, ACPA 양성, 연령, 성별 등 ILD 위험인자와 고해상도 CT 스크리닝 기준 검토.",
+          "관절 염증 치료제와 RA-ILD 치료 간 증거 수준 차이, 현재 치료 가이드라인 부재 문제 논의."
+        ],
+        "concepts": [],
+        "tldr": "RA에서 폐 침범(ILD, 기도폐쇄, 기관지확장증)의 병리 기전, 진단, 치료 현황을 종합한 리뷰.",
+        "question": "RA 환자에서 폐 질환이 발생하는 병리생리학적 기전은 무엇이며, 현재 진단·치료 전략의 한계와 향후 방향은?",
+        "key_result": "RA 환자에서 폐 침범은 생존율 감소의 주요 원인이며, ILD 스크리닝에 고해상도 CT가 권고됨; RA-ILD에 대한 근거 기반 치료는 아직 제한적.",
+        "why_for_us": "랩의 autoimmune(RA) 도메인 및 ACPA/흡연 등 유전-환경 상호작용, 염증 기전 연구와 연관성 있음.",
+        "limitations": "리뷰 논문으로 신규 데이터 없음; RA-ILD 치료 근거가 여전히 부족함을 저자들도 인정.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "A single-cell atlas of multiple myeloma defines malignant archetypes and proliferative states.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42680839/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42680839/",
+        "doi": "https://doi.org/10.1038/s41588-026-02725-5",
+        "journal": "Nature genetics",
+        "year": "2026",
+        "author": "Zada M",
+        "rating": 4,
+        "emoji": "🎗️",
+        "domain": "암",
+        "what_they_did": [
+          "341명 MM 환자(질환·치료 연속체 포괄)의 임상 주석 단일세포 아틀라스 생성",
+          "악성 형질세포의 전사 원형 5종 및 직교적 증식 프로그램 동정",
+          "독립 CoMMpass 코호트에서 재현성·예후 관련성 검증",
+          "악성 세포 농축·세포유형 특이성·조직 제한성 기반 타겟 발굴 파이프라인 적용 → FCRL2 선정",
+          "FCRL2 표적 CAR-T 세포 in vitro 항원 특이적 활성 및 in vivo 생존 이익 확인"
+        ],
+        "concepts": [
+          "cell-type-deconvolution",
+          "spatial-transcriptomics",
+          "variant-to-cell-type"
+        ],
+        "tldr": "다발성 골수종(MM) 341명 임상 주석 단일세포 아틀라스를 구축해 5가지 악성 전사 원형과 증식 프로그램을 정의하고, FCRL2를 새로운 CAR-T 타겟으로 발굴·검증함.",
+        "question": "다발성 골수종의 단일세포 전사 이질성을 어떻게 체계화하고, 이를 정밀 치료 타겟 발굴에 활용할 수 있는가?",
+        "key_result": "5종의 재발성 악성 전사 원형과 증식 프로그램이 게놈 특징·치료 저항성·임상 결과와 연관; CoMMpass 코호트에서 예후 관련성 재현; FCRL2 CAR-T는 in vitro·in vivo에서 유의미한 항종양 효과",
+        "why_for_us": "대규모 단일세포 아틀라스 구축, 세포유형 특이적 타겟 발굴 파이프라인, 환자 층화 방법론이 랩의 single-cell 및 cancer immunology 관심과 직접 부합; 악성 전사 상태와 게놈 특징 연계도 GWAS/QTL 관점에서 참고 가능",
+        "limitations": "형질세포 외 TME 세포 구성 분석이 제한적으로 기술됨; CAR-T 임상 전환 데이터 부재",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Tumor-derived antioxidants suppress immunity by depriving T cells of reactive oxygen species.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42691162/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42691162/",
+        "doi": "https://doi.org/10.1126/science.adz8203",
+        "journal": "Science (New York, N.Y.)",
+        "year": "2026",
+        "author": "Wesolowski AJ",
+        "rating": 3,
+        "emoji": "🎗️",
+        "domain": "암",
+        "what_they_did": [
+          "종양 간질액의 항산화 활성을 측정하고 PRDX1 단백질의 농축을 확인",
+          "세포외 PRDX1이 T세포 ROS를 제거하는 메커니즘 규명",
+          "ROS 결핍이 TCR 신호 인산화효소 활성에 미치는 영향 분석"
+        ],
+        "concepts": [],
+        "tldr": "종양이 항산화 효소(PRDX1)를 분비하여 T세포의 ROS를 제거함으로써 TCR 신호전달과 항종양 면역을 억제한다는 기전을 밝혔다.",
+        "question": "종양 미세환경의 항산화 활성이 T세포 면역기능을 어떻게 억제하는가?",
+        "key_result": "종양 간질액에 PRDX1이 풍부하게 존재하며, 세포외 PRDX1이 T세포 ROS를 고갈시켜 포스파타제 산화적 불활성화를 방해함으로써 TCR 구동 키나제 신호 및 이펙터 기능을 억제한다.",
+        "why_for_us": "T세포 탈진 및 종양 면역 억제 메커니즘 연구(TME·T cell exhaustion)에 직결되며, cancer immunology 분야 프로젝트에 참고할 수 있는 ROS-TCR 신호 연결 기전 제공.",
+        "limitations": "인간 임상 데이터에서 PRDX1 수준과 T세포 기능/환자 예후 간 직접 연관성은 초록에 명시 없음.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Integrated clinicogenomic analysis reveals the evolution and metastatic tropisms of advanced colorectal cancer.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42679811/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42679811/",
+        "doi": "https://doi.org/10.1016/j.ccell.2026.08.004",
+        "journal": "Cancer cell",
+        "year": "2026",
+        "author": "Manca P",
+        "rating": 3,
+        "emoji": "🎗️",
+        "domain": "암",
+        "what_they_did": [
+          "연속 시퀀싱된 7,000개 이상 CRC 샘플의 임상·유전체 데이터 통합 분석",
+          "클론 돌연변이, 종양 유전자 돌연변이 대립유전자 불균형 등 유전체 진화 변화 분석",
+          "장기별 전이 순서 및 전이 부위 클러스터링 규명",
+          "WNT·RAS 경로 활성화가 장기별 전이 위험에 미치는 영향 평가"
+        ],
+        "concepts": [
+          "genetic-architecture",
+          "structural-variants-gwas"
+        ],
+        "tldr": "7,000개 이상의 CRC 샘플 임상-유전체 통합 분석으로 전이 양상, 유전체 진화, 장기별 전이 위험 인자를 체계적으로 규명함.",
+        "question": "CRC에서 유전체 진화 패턴이 장기별 전이 경로와 위험도를 어떻게 결정하는가?",
+        "key_result": "미세위성 안정(MSS) CRC에서 뇌·부신 전이는 후기 사건; 폐·뼈·뇌 전이는 클러스터링; WNT 경로 활성화는 전반적 전이에 보호적, RAS 경로 활성화는 모든 전이 부위 위험 증가.",
+        "why_for_us": "대규모 임상-유전체 통합 분석 및 유전체 변이와 표현형(전이) 연관 방법론이 랩의 GWAS/유전 구조 분석과 방법론적으로 관련됨. CRC 협업 프로젝트(Kang_TROP2_CRC)에 참고 자료로 활용 가능.",
+        "limitations": "단일 기관 연속 시퀀싱 코호트로 선택 편향 가능성; 전이 부위 확인의 임상적 이질성; 종양 내 이질성 및 액체생검 데이터 부재.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Cellular Neighborhoods Govern Antitumor T-cell Infiltration Following Anti-CTLA-4 in Melanoma with Primary Resistance to Anti-PD-1.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42013417/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42013417/",
+        "doi": "https://doi.org/10.1158/2159-8290.CD-25-1745",
+        "journal": "Cancer discovery",
+        "year": "2026",
+        "author": "Campbell KM",
+        "rating": 3,
+        "emoji": "🎗️",
+        "domain": "암",
+        "what_they_did": [
+          "SWOG S1616 임상 2상(NCT03033576) 환자 생검에서 공간 프로테오믹스 및 전사체 분석 수행",
+          "반응군·비반응군의 기저 및 치료 중 생검 비교",
+          "보체 발현(골수세포), 인터페론 경로(내피세포), 산화적인산화·지질대사(흑색종세포) 패턴 분석"
+        ],
+        "concepts": [
+          "spatial-transcriptomics"
+        ],
+        "tldr": "항PD-1 1차 내성 흑색종에서 anti-CTLA-4 병용 시 반응군은 CD8 T세포-종양세포 근접 네트워크를, 비반응군은 혈장세포 시트를 보이는 세포 neighborhood를 공간 프로테오믹스로 규명.",
+        "question": "항PD-1 1차 내성 흑색종에서 anti-CTLA-4 병용 요법의 반응·비반응을 결정하는 TME 세포 neighborhood는 무엇인가?",
+        "key_result": "반응군 생검: 활성화 CD8 T세포-흑색종세포 근접 네트워크 또는 T·골수세포 혼재 네트워크 확인. 비반응군 생검: 혈장세포 시트 인접 T세포 침윤 장애. 기저 생검에서 반응군 특이적 보체·IFN·지질대사 전사체 서명 확인.",
+        "why_for_us": "TME 내 T세포 상태(소진·활성화), 공간 프로테오믹스, 면역치료 반응 메커니즘은 랩의 cancer immunology(T cell exhaustion·TME) 관심사와 직결됨.",
+        "limitations": "단일 임상시험 코호트, 공간 분해능 한계, 인과관계 확립 어려움.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Spatial Mapping of the Precancer-to-Cancer Transition in Breast and Prostate.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41997105/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41997105/",
+        "doi": "https://doi.org/10.1158/2159-8290.CD-26-0012",
+        "journal": "Cancer discovery",
+        "year": "2026",
+        "author": "Storrs E",
+        "rating": 3,
+        "emoji": "🎗️",
+        "domain": "암",
+        "what_they_did": [
+          "51 케이스 319 공간 어세이를 포함하는 멀티모달 연속 절편 워크플로우 개발(라이트시트 현미경+공간 전사체)",
+          "전암-침윤 경계 전사체 특징 및 구조적 변화 분석",
+          "유방암: MGP·PLAT 소실, 전립선암: GDF15·ALDH1A3·ANPEP·FASN 상향 규명 후 기능적 검증"
+        ],
+        "concepts": [
+          "spatial-transcriptomics"
+        ],
+        "tldr": "유방암·전립선암 전암-침윤암 경계를 라이트시트 현미경+공간 전사체 멀티모달 방법으로 정밀 매핑, 침윤 전환 드라이버 유전자(MGP, PLAT, GDF15 등)와 TAM 역할을 규명.",
+        "question": "유방·전립선 전암에서 침윤암으로의 전환 경계에서 어떤 유전자·세포 변화가 일어나는가?",
+        "key_result": "유방암 침윤 전환 시 MGP·PLAT 소실이 종양형성 촉진. 전립선암 침윤 경계에서 GDF15 등 4개 유전자 상향; PC-3 knockdown 시 증식·이동 억제. 비TNBC 유방암 전환부에 SPP1+·MS4A6A+ 종양연관 대식세포 풍부.",
+        "why_for_us": "공간 전사체 방법론 및 TME 내 면역세포(TAM) 분석은 랩의 spatial transcriptomics·cancer immunology 관심과 관련.",
+        "limitations": "소수 케이스, 전립선·유방 두 암종에 국한, 기능 실험은 세포주 수준.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Developmental and cellular vulnerabilities underlie genetic architecture of schizophrenia.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42693176/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42693176/",
+        "doi": "https://doi.org/10.1038/s41380-026-03862-3",
+        "journal": "Molecular psychiatry",
+        "year": "2026",
+        "author": "Wu Y",
+        "rating": 5,
+        "emoji": "🧠",
+        "domain": "신경",
+        "what_they_did": [
+          "5개 피질 영역에서 약 300만 snRNA-seq + snATAC-seq 프로파일을 포함하는 발달 멀티오믹스 아틀라스 구축",
+          "SZ GWAS(공통변이) 및 WES(희귀변이) 데이터를 세포 유형·발달 8단계별로 유전적 농축 분석(partitioned heritability 등 다중 통계 프레임워크 적용)",
+          "사후 전두엽 피질 snRNA-seq 데이터셋에서 차등 발현 분석으로 유전적 취약 세포 기질 교차 검증"
+        ],
+        "concepts": [
+          "partitioned-heritability",
+          "single-cell-eqtl",
+          "fine-mapping",
+          "gwas-association-testing",
+          "rare-variant-collapsing",
+          "brain-cell-atlas",
+          "brain-eqtl-grn",
+          "variant-to-cell-type",
+          "noncoding-regulatory-variants",
+          "genetic-architecture"
+        ],
+        "tldr": "조현병(SZ)의 GWAS(공통변이)와 WES(희귀변이) 데이터를 인간 대뇌 피질의 발달 단계별 snRNA-seq·snATAC-seq 멀티오믹스 아틀라스(~300만 핵)와 통합하여, 세포 유형·발달 시기별 유전적 위험 농축을 정밀 지도화한 연구.",
+        "question": "조현병의 공통·희귀 유전변이 위험은 인간 대뇌 발달의 어떤 세포 유형과 시기에 집중되어 있는가?",
+        "key_result": "공통·희귀 유전 부담 모두 광범위한 흥분성·억제성 뉴런에 수렴; 특히 IT(Intratelencephalic) 투사 뉴런 및 6b층 흥분성 뉴런 네트워크에서 일관된 농축 확인; 희귀 변이는 주로 신경발생·신경이동 초기 단계에 집중.",
+        "why_for_us": "랩의 neuro(SCZ) GWAS/QTL·single-cell·partitioned heritability 관심사와 완벽하게 부합; snRNA+snATAC 멀티오믹스로 세포 유형별 GWAS 신호 해석하는 파이프라인이 방법론적으로 직접 참고 가능.",
+        "limitations": "단일 민족/코호트 기반 GWAS 데이터 활용 한계; 공간적 맥락(세포 간 상호작용) 미반영; 사후 뇌 조직의 기술적 노이즈 가능성.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "3D epigenome of glial cell types in developing human cortex.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42686907/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42686907/",
+        "doi": "https://doi.org/10.1038/s41586-026-10987-6",
+        "journal": "Nature",
+        "year": "2026",
+        "author": "Jones IR",
+        "rating": 5,
+        "emoji": "🧠",
+        "domain": "신경",
+        "what_they_did": [
+          "태생 중기 인간 신피질에서 vRG, oRG, OPC, 미세아교세포 4종 분리 후 유전자 발현(RNA-seq), 염색질 접근성(ATAC-seq), DNA 메틸화, Hi-C 기반 3D 염색질 루프 분석 수행",
+          "머신러닝으로 신경교세포 cCRE 내 SCZ 위험 변이 112개 우선순위화",
+          "형질전환 마우스 배아로 cCRE 조절 기능 검증",
+          "vRG 특이 인핸서의 SCZ 위험 대립유전자(rs4449074)에 의한 기능 교란을 생체 내 확인",
+          "oRG cCRE와 인간 가속 영역(HAR) 비교 분석 및 침팬지 오르솔로그와 활성도 비교"
+        ],
+        "concepts": [
+          "noncoding-regulatory-variants",
+          "variant-to-cell-type",
+          "brain-eqtl-grn",
+          "brain-cell-atlas",
+          "single-cell-eqtl",
+          "colocalization",
+          "fine-mapping",
+          "crispr-enhancer-mapping",
+          "microglia-neuroimmune"
+        ],
+        "tldr": "태생 중기 인간 신피질의 vRG, oRG, OPC, 미세아교세포 4종 신경교세포를 대상으로 유전자 발현·염색질 접근성·DNA 메틸화·3D 염색질 상호작용을 통합 분석하여 세포 유형별 cCRE를 규명하고, SCZ 위험 변이 및 인간 가속 영역과 연결했다.",
+        "question": "발달 중 인간 피질 신경교세포의 3D 후성유전체 구조는 정신질환 비부호화 변이의 기능적 맥락을 어떻게 제공하는가?",
+        "key_result": "신경교세포 유형별 cCRE 규명 및 3D 루프와의 연결. SCZ 위험 변이 112개가 글리아 cCRE 내에서 우선순위화. rs4449074 위험 대립유전자가 vRG 인핸서를 생체 내에서 교란. oRG cCRE가 HAR과 유의미하게 풍부하게 겹침.",
+        "why_for_us": "비부호화 변이→세포 유형 특이 cCRE→정신질환 유전 위험 연결 파이프라인은 우리 랩의 SCZ/ASD fine-mapping, caQTL, colocalization, variant-to-cell-type 주제와 직결. 3D 에피게놈 통합 분석 방법론도 핵심 참고 문헌.",
+        "limitations": "태생 중기 한 시점의 분석으로 발달 시계열 표현 부족; 형질전환 마우스를 이용한 검증으로 인간 특이적 효과 일부 한계.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Cell-type-specific genetic architecture reveals neuronal and immune contributions to neuropsychiatric disorders.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42020718/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42020718/",
+        "doi": "https://doi.org/10.1038/s41380-026-03606-3",
+        "journal": "Molecular psychiatry",
+        "year": "2026",
+        "author": "Wang X",
+        "rating": 5,
+        "emoji": "🧠",
+        "domain": "신경",
+        "what_they_did": [
+          "뇌 및 혈액 조직 sc-eQTL 데이터를 SCZ, PD, BP, MDD, ADHD, ASD 6개 GWAS와 연결",
+          "Summary-data-based Mendelian Randomization(SMR)을 다양한 신경세포·면역세포 유형에 걸쳐 적용",
+          "교차-질환 및 교차-조직 분석으로 공유 및 질환 특이적 경로 탐색"
+        ],
+        "concepts": [
+          "single-cell-eqtl",
+          "molecular-qtl",
+          "mendelian-randomization",
+          "colocalization",
+          "gwas-association-testing",
+          "fine-mapping",
+          "variant-to-cell-type",
+          "cell-type-deconvolution"
+        ],
+        "tldr": "단일세포 eQTL(sc-eQTL) 데이터와 6개 신경정신질환 GWAS를 SMR로 통합해 345개 세포 유형 특이적 위험 유전자를 발굴.",
+        "question": "단일세포 해상도에서 뇌와 혈액의 eQTL을 GWAS와 통합하면 신경정신질환의 세포 유형 특이적 인과 유전자를 어디까지 규명할 수 있는가?",
+        "key_result": "345개 세포 유형 특이적 위험 유전자 발굴(SCZ·PD 아교세포의 MAPT, SCZ의 APTX in microglia 등 신규 포함); 뇌 유래 위험 유전자가 혈액 유래보다 유의하게 높은 세포 유형 특이성 보임; 시냅스 기능 및 면역 조절 공유 경로 확인.",
+        "why_for_us": "sc-eQTL, GWAS 통합, SMR/MR, colocalization, 세포 유형 특이 QTL 등 랩의 핵심 방법론을 모두 포괄하며 neuro 질환 분석의 직접적 참고 논문.",
+        "limitations": "SMR은 연관불평형에 의한 위양성 가능성 있음; 단일세포 eQTL 참조 패널의 표본 크기 및 세포 유형 커버리지 제한; 인과관계 검증을 위한 기능 실험 부재.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Cross-species single-cell atlas of the striatum defines cell-type and subregion disease vulnerabilities.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42679819/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42679819/",
+        "doi": "https://doi.org/10.1016/j.cell.2026.08.006",
+        "journal": "Cell",
+        "year": "2026",
+        "author": "Linville RM",
+        "rating": 4,
+        "emoji": "🧠",
+        "domain": "신경",
+        "what_they_did": [
+          "인간 109개, 마우스 22개 선조체 샘플에 대해 snRNA-seq 수행 (배측·복측 선조체 포함)",
+          "희귀 신경세포 아집단 및 등외측-복내측 축을 따른 전사 구배 정의",
+          "GWAS(신경정신질환), 약리학 연구와 통합하여 오피오이드 수용체 발현 패턴 및 항정신병약물 작용 부위 규명",
+          "단일세포 전사체와 체세포 삼뉴클레오타이드 반복 확장 측정을 paired 분석하여 헌팅턴병 취약 세포 유형 확인"
+        ],
+        "concepts": [
+          "single-cell-eqtl",
+          "brain-cell-atlas",
+          "gwas-association-testing",
+          "variant-to-cell-type",
+          "cross-species-cell-type-evolution",
+          "tandem-repeats",
+          "brain-eqtl-grn"
+        ],
+        "tldr": "인간·마우스 선조체 109+22개 샘플의 단핵 RNA-seq 아틀라스를 구축하고, 신경세포 아집단·전사 구배를 정의하며 GWAS 및 헌팅턴병 체세포 반복 확장과 통합 분석함.",
+        "question": "선조체의 세포 유형별·하위 영역별 전사체 특성이 신경퇴행·신경정신질환 취약성을 어떻게 결정하는가?",
+        "key_result": "인간 특이적 오피오이드 수용체 발현 부위 및 복측 편향 항정신병약물 작용 확인; 헌팅턴병에서 하위 영역 및 신경세포 아형별 체세포 반복 확장 취약성 차이 발견; 종간 전사 구배의 주목할 만한 차이 규명.",
+        "why_for_us": "GWAS와 단일세포 전사체 통합(variant-to-cell-type), 선조체 세포 유형별 질환 취약성 분석은 랩의 neuro 도메인(PD, MDD 등) 및 single-cell eQTL/QTL 관심사와 직접 연결됨. 종간 아틀라스 비교 및 GWAS 통합 방법론 참고 가능.",
+        "limitations": "인간-마우스 종간 비교에서 샘플 수 불균형; 체세포 반복 확장 측정의 기술적 노이즈 가능성; 공간 정보 없이 단핵 데이터만 사용.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Dissecting the shared genetic architecture and biological mechanisms linking sleep traits and suicide attempts: from variants to genes.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42675179/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42675179/",
+        "doi": "https://doi.org/10.1038/s41380-026-03858-z",
+        "journal": "Molecular psychiatry",
+        "year": "2026",
+        "author": "Lu Y",
+        "rating": 4,
+        "emoji": "🧠",
+        "domain": "신경",
+        "what_they_did": [
+          "11개 수면 특성과 자살 시도 GWAS 요약 통계에 LDSC·GPA로 유전 상관 및 다각형 중첩 평가",
+          "PLACO로 다면발현 변이 동정 후 FUMA 기능 주석, Bayesian colocalization 및 SuSiE fine-mapping 적용",
+          "MAGMA 유전자 수준 분석과 혈액·뇌 cis-eQTL 통합 SMR로 유전자 우선순위 결정",
+          "양방향 MR로 수면 특성→자살 시도 인과 관계 탐색"
+        ],
+        "concepts": [
+          "gwas-association-testing",
+          "fine-mapping",
+          "colocalization",
+          "mendelian-randomization",
+          "molecular-qtl",
+          "genetic-correlation",
+          "partitioned-heritability",
+          "credible-set",
+          "summary-statistics-methods"
+        ],
+        "tldr": "GWAS 요약 통계를 이용한 전장유전체 다면발현 분석으로 수면 특성 11개와 자살 시도 사이의 공유 유전 구조를 규명하고, 32개의 다면발현 유전자 및 13개의 약물 표적 후보를 도출했다.",
+        "question": "수면 특성과 자살 시도는 공통 유전 변이를 공유하는가, 그리고 그 생물학적 메커니즘과 약물 표적은 무엇인가?",
+        "key_result": "6개 수면 특성이 자살 시도와 유의미한 유전 상관을 보였고, 50개 위험 유전좌위에서 2,224개(고유 1,640개) 다면발현 변이 확인; 15개 좌위에서 colocalization 지지; 32개 다면발현 유전자 중 13개(40.63%)가 약물 가능(druggable)이며 5개는 기승인 약물 보유; 아침형 일주기 리듬이 자살 시도 위험 감소와 인과적 연관.",
+        "why_for_us": "GWAS 요약 통계 기반 다면발현 분석·fine-mapping·colocalization·MR 파이프라인이 랩 핵심 방법론과 일치; 신경정신 질환(MDD 자살) 도메인에서의 활용 사례로 직접 참고 가능.",
+        "limitations": "요약 통계 기반 분석으로 개인 수준 데이터 없음; 기능 검증 부재; 수면 특성 자가보고 측정의 이종성.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Genetic overlap and shared risk loci between autism spectrum disorder and cardiometabolic traits.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42009985/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42009985/",
+        "doi": "https://doi.org/10.1038/s41380-026-03563-x",
+        "journal": "Molecular psychiatry",
+        "year": "2026",
+        "author": "Muntané G",
+        "rating": 4,
+        "emoji": "🧠",
+        "domain": "신경",
+        "what_they_did": [
+          "대규모 GWAS 요약통계를 활용한 MiXeR(이변량 인과혼합모형)으로 다유전자 중첩 정량화",
+          "pleioFDR 방법으로 ASD와 심대사 형질 공유 loci 100개 발굴",
+          "공유 loci를 124개 유전자에 매핑 및 효과 방향 분석"
+        ],
+        "concepts": [
+          "genetic-architecture",
+          "genetic-correlation",
+          "gwas-association-testing",
+          "summary-statistics-methods",
+          "fine-mapping",
+          "partitioned-heritability"
+        ],
+        "tldr": "ASD와 심대사 형질 간 유전적 중첩을 MiXeR·pleioFDR로 분석, 전체 유전상관은 미미하나 공유 성분 내에서는 유의한 양·음의 상관과 100개 공유 loci를 발굴.",
+        "question": "ASD와 비만·당뇨·혈압 등 심대사 형질 사이에 공유 유전 구조가 존재하는가?",
+        "key_result": "ASD-BMI 공유 성분 내 rg=0.03, ASD-T2D rg=0.23, ASD-총콜레스테롤 rg=0.78(양의 상관). ASD-이완기·수축기혈압 rg=-0.22, ASD-관상동맥질환 rg=-0.90(음의 상관). 공유 loci는 대사 형질과 일치 효과, 심혈관 형질과 불일치 효과 경향.",
+        "why_for_us": "GWAS 요약통계 기반 유전 구조 분석(MiXeR, pleioFDR), genetic correlation, fine-mapping/공유 loci 발굴은 랩의 핵심 방법론과 직결. ASD 및 신경 도메인 관심사와도 부합.",
+        "limitations": "GWAS 요약통계 기반 간접 추론이므로 인과관계 확립 불가. 공유 loci의 기능적 검증 미비.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Single-cell transcriptomics of human brain disorders.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42009984/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42009984/",
+        "doi": "https://doi.org/10.1038/s41380-026-03573-9",
+        "journal": "Molecular psychiatry",
+        "year": "2026",
+        "author": "Arbabi K",
+        "rating": 4,
+        "emoji": "🧠",
+        "domain": "신경",
+        "what_they_did": [
+          "신경·정신 질환에 걸친 사후 뇌 단일세포 연구 종합 리뷰",
+          "CNS 주요 세포 유형별로 질환 연관 발현 변화 및 취약 집단 정리",
+          "GWAS 유전 위험과 세포 유형별 변화의 연결고리 논의"
+        ],
+        "concepts": [
+          "brain-cell-atlas",
+          "brain-eqtl-grn",
+          "single-cell-eqtl",
+          "variant-to-cell-type",
+          "microglia-neuroimmune"
+        ],
+        "tldr": "사후 뇌 조직 단일세포 유전체 연구들을 뇌 세포 유형별로 종합, 신경·정신 질환별 취약 세포 집단 소실, 질환 연관 세포 상태 출현, 유전 위험과의 연관을 체계적으로 정리한 리뷰.",
+        "question": "단일세포 전사체학이 인간 뇌 질환의 세포 병리를 어떻게 규명하고 있는가?",
+        "key_result": "다양한 신경·정신 질환에서 취약 세포 집단 소실과 질환 연관 전사 상태(disease-associated states) 출현 패턴 확인. 유전 위험인자가 특정 세포 유형에서 발현 프로그램 조절과 연관됨을 복수 연구가 지지.",
+        "why_for_us": "랩의 단일세포 RNA-seq, brain eQTL/GRN, brain cell atlas, 신경 도메인(MDD·ASD·AD·PD·SCZ) 관심사 전반에 걸친 리뷰로 배경 지식 흡수에 유용.",
+        "limitations": "리뷰 논문이므로 새로운 데이터 없음. 사후 뇌 조직 기반 연구의 공통 한계(인과관계, 생전 상태 반영 불확실성) 존재.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Ethanolamine as a potential biomarker and therapeutic target for depressive disorder.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41986746/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41986746/",
+        "doi": "https://doi.org/10.1038/s41380-026-03559-7",
+        "journal": "Molecular psychiatry",
+        "year": "2026",
+        "author": "Ogawa S",
+        "rating": 4,
+        "emoji": "🧠",
+        "domain": "신경",
+        "what_they_did": [
+          "3개 독립 인간 코호트(Set A n=380, Set B n=13, Set C n=66) CSF EA 측정 및 임상지표 연관 분석",
+          "LPS 투여 쥐 모델로 CSF EA 저하·우울 행동 재현",
+          "EA 경구 투여 4주 쥐 항우울 효과 검증",
+          "프로테오믹스·생물정보학으로 CSF EA 연관 단백질 40개 및 axon guidance 경로 발굴"
+        ],
+        "concepts": [
+          "mass-spectrometry-proteomics",
+          "proteomics-quantification"
+        ],
+        "tldr": "MDD 환자 CSF에서 에탄올아민(EA)이 일관되게 감소하며 우울 중증도와 역상관, 전기경련치료 후 증가. 쥐 모델에서 EA 투여 시 항우울 효과 확인. 프로테오믹스로 CSF EA 연관 단백질 40개 발굴.",
+        "question": "CSF 에탄올아민이 MDD의 바이오마커 및 치료 표적이 될 수 있는가?",
+        "key_result": "Set A: MDD CSF EA 감소(P=0.00047, Cohen's d=-0.59), 우울 중증도 역상관(ρ=-0.29). 중등도-중증: d=-1.27~-1.14. Set B: ECT 후 EA 증가(P=0.0071, d=0.90). Set C 독립 재현(P=0.0037, d=-0.91). 상위 연관 단백질 CHL1(partial r=0.42, P=1.5E-9), axon guidance pathway 최대 농축(P=3.4E-20).",
+        "why_for_us": "MDD 도메인, CSF 프로테오믹스, 바이오마커 발굴, 동물모델-인간 전환 연구는 랩의 MDD·프로테오믹스 관심과 부합.",
+        "limitations": "관찰 연구 중심으로 인과관계 미확립. Set B는 n=13으로 소규모. 동물모델에서 인간으로의 직접 전환 불확실.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Role of complement and complement-targeted therapeutics in neurological diseases.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42693185/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42693185/",
+        "doi": "https://doi.org/10.1038/s41582-026-01261-4",
+        "journal": "Nature reviews. Neurology",
+        "year": "2026",
+        "author": "Dalakas MC",
+        "rating": 3,
+        "emoji": "🧠",
+        "domain": "신경",
+        "what_they_did": [
+          "보체 고전·렉틴·대체 경로와 말단 경로의 신경계 기능 및 병태생리 문헌 정리",
+          "MG, NMOSD 등 항체 관련 질환에서 승인된 보체 억제제 임상 데이터 요약",
+          "MS, AD, ALS 등에서 진행 중인 보체 표적 임상시험(phase I-III) 파이프라인 정리"
+        ],
+        "concepts": [
+          "microglia-neuroimmune",
+          "drug-target-genetics"
+        ],
+        "tldr": "보체 시스템의 생물학적 기전을 신경계 자가면역 및 퇴행성 질환(MG, NMOSD, MS, ALS, AD 등)과 연결 지어 정리하고, 보체 표적 치료제(승인·임상 3상)의 효능·위험을 종합한 리뷰.",
+        "question": "보체 경로의 이상 조절이 신경계 자가면역 및 퇴행성 질환에서 어떤 역할을 하며, 이를 표적으로 한 치료가 효과적인가?",
+        "key_result": "항체-보체 경로 관련 질환(MG, NMOSD)에서 보체 억제제의 임상 이익이 확립되었으며, 신경퇴행성 질환에서도 보체 역할에 대한 근거가 축적 중이나 치료 효과는 아직 검증 단계.",
+        "why_for_us": "랩의 complement(HLA·CKD 내 보체) 및 autoimmune·neuro 도메인 관심사와 맞닿아 있으며, C4/보체 관련 프로젝트(05_random_ideas/C4)에 배경 문헌으로 유용.",
+        "limitations": "리뷰 논문으로 개별 연구 간 이질성 정량화 없음; 신경퇴행성 질환에서 보체 표적 치료의 효과는 아직 임상적으로 미확립.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Maternal immune activation disrupts epigenomic and functional maturation of cortical excitatory neurons.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42686997/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42686997/",
+        "doi": "https://doi.org/10.1038/s41380-026-03856-1",
+        "journal": "Molecular psychiatry",
+        "year": "2026",
+        "author": "Lai CY",
+        "rating": 3,
+        "emoji": "🧠",
+        "domain": "신경",
+        "what_they_did": [
+          "Poly(I:C) 모성면역활성화(PIC-MIA) 마우스 모델을 이용해 출생 전후(태아~성체) 전두피질 흥분성 뉴런의 전사체 변화를 시계열로 분석",
+          "흥분성 뉴런 특이적 DNA 메틸화 동태를 출생 시부터 성체까지 추적하여 수천 개의 차등 메틸화 영역(DMR) 규명",
+          "DMR 내 전사인자 결합 모티프 분석을 통해 Tbr1 모티프 과다 표현 확인",
+          "심층 피질 뉴런의 전기생리학적 특성을 기록하여 발화 특성 장애 확인"
+        ],
+        "concepts": [
+          "maternal-immune-activation",
+          "neurodevelopmental-trajectory",
+          "noncoding-regulatory-variants"
+        ],
+        "tldr": "태생 중기 모성면역활성화(MIA)가 피질 흥분성 뉴런의 DNA 메틸화 프로그램과 전사체 성숙을 교란하며, 특히 심층 피질 뉴런에서 Tbr1의 조절 기능을 후성유전학적으로 차단함을 보였다.",
+        "question": "모성 염증이 태아 피질 발달 과정에서 흥분성 뉴런의 후성유전체 성숙에 어떤 영향을 미치며, 그 분자적 메커니즘은 무엇인가?",
+        "key_result": "PIC-MIA는 출생 시점에서 가장 큰 전사체 변화를 유발하며, 심층 피질 뉴런 특이 영역에서 과메틸화를 통해 Tbr1의 전사 표적 유전자를 억제(Tbr1 자체는 상향 조절됨). 전기생리 기록에서도 심층 뉴런의 발화 활성이 지속적으로 감소.",
+        "why_for_us": "신경발달 장애(ASD, SCZ) 관련 후성유전체·단일세포 분석 관심에 부합하며, MIA로 인한 세포 유형 특이적 메틸화 변화는 우리 랩의 methylation/scMethyl 분석 맥락과 연결됨.",
+        "limitations": "마우스 모델에 국한되어 인간 데이터 직접 검증 없음; 벌크 수준 분석으로 세포 유형 수준 해상도에 한계 가능성.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Intracellular complement factor H protects neurons during CNS inflammation.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42686909/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42686909/",
+        "doi": "https://doi.org/10.1038/s41586-026-10981-y",
+        "journal": "Nature",
+        "year": "2026",
+        "author": "Mayer C",
+        "rating": 3,
+        "emoji": "🧠",
+        "domain": "신경",
+        "what_they_did": [
+          "MS 환자 및 대조군 망막신경절세포의 단핵 RNA-seq 분석으로 퇴행 저항성과 상관된 유전자로 CFH 동정",
+          "CFH의 세포 내 소포체 국재화 및 지질과산화 억제 메커니즘 확인",
+          "CFH의 C-말단 SCR20 도메인 의존성 및 분비 독립성 검증",
+          "마우스·인간 CNS 모델에서 CFH 유도와 신경보호 기능 확인"
+        ],
+        "concepts": [
+          "microglia-neuroimmune",
+          "variant-to-cell-type"
+        ],
+        "tldr": "다발성경화증(MS) 망막신경절세포(RGC) 단핵 RNA-seq 분석을 통해 보체인자 H(CFH)가 세포 내에서 산화 스트레스와 지질과산화를 억제하여 신경세포를 보호하는 비정규 기능을 한다는 것을 규명했다.",
+        "question": "MS 환경에서 신경세포의 퇴행에 대한 내인성 저항성에 기여하는 세포 자율적 메커니즘은 무엇인가?",
+        "key_result": "CFH 발현이 RGC 퇴행 저항성과 강한 상관관계. CFH는 소포체에서 ROS 및 지질과산화를 억제하여 페롭토시스를 억제. 이 보호 기능은 C3 부재 시에도 유지되어 보체계와 독립적.",
+        "why_for_us": "우리 랩의 보체/CFH/신장-신경계 관심 주제에 직접 연결됨. 단일세포 RNA-seq으로 세포 유형 특이 CFH 기능을 발굴한 방법론도 참고 가능.",
+        "limitations": "망막신경절세포 특이 분석으로 다른 CNS 뉴런으로의 일반화 검증 필요; 인간 MS 뇌 조직 직접 데이터 한정적.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Pathogenic tau in the mouse locus coeruleus produces noradrenergic hyperactivity and neuropsychiatric phenotypes reminiscent of early Alzheimer's disease.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42680853/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42680853/",
+        "doi": "https://doi.org/10.1038/s41380-026-03852-5",
+        "journal": "Molecular psychiatry",
+        "year": "2026",
+        "author": "Korukonda A",
+        "rating": 3,
+        "emoji": "🧠",
+        "domain": "신경",
+        "what_they_did": [
+          "AAV를 이용해 마우스 LC 뉴런에 인간 P364S mutant tau를 발현시키는 'LC-first' 모델 개발",
+          "행동 표현형(불안·강박·수면 방추) 평가 및 전기생리학적 LC 발화율 측정",
+          "벌크 전사체 분석으로 Hcn2 상향·Clic6 하향 발견",
+          "세포유형 특이적 프로테오믹스로 LC 특이적 tau 병리에서 시냅스·대사 변화 프로파일링"
+        ],
+        "concepts": [
+          "mass-spectrometry-proteomics",
+          "proteomics-quantification"
+        ],
+        "tldr": "LC 뉴런에 병원성 tau(P364S)를 세포유형 특이적으로 발현시킨 마우스 모델에서 초기 AD 유사 신경정신 표현형(불안·강박·수면 방추 감소)과 LC 과흥분성 기전을 규명하고, 세포유형 특이적 프로테오믹스로 시냅스·대사 변화를 확인함.",
+        "question": "LC 뉴런에 pTau가 축적되면 어떤 분자·회로 기전으로 AD 전구기 신경정신 증상이 유발되는가?",
+        "key_result": "pTau 발현 3개월 후 불안·강박 행동 및 수면 방추 감소 관찰; LC 뉴런의 자발·유발 발화 유의하게 증가; Hcn2 상향/Clic6 하향으로 흥분성 변화 시사; 6·9개월 시점에는 불안 표현형 소실(pTau 지속에도)",
+        "why_for_us": "세포유형 특이적 프로테오믹스 방법론이 관련 있으며, AD 신경정신 증상의 분자 기전(tau→LC→NE 회로) 이해는 neuro 도메인 연구에 활용 가능",
+        "limitations": "단일 tau 변이(P364S) 바이러스 모델로 인간 AD의 점진적 tau 전파를 완전히 재현하지 못함; 세포유형 특이적 프로테오믹스 방법 상세 검증 미흡",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Spatial mapping of RNA turnover kinetics in the mouse brain.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42675226/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42675226/",
+        "doi": "https://doi.org/10.1038/s41593-026-02420-y",
+        "journal": "Nature neuroscience",
+        "year": "2026",
+        "author": "Qiu Q",
+        "rating": 3,
+        "emoji": "🧠",
+        "domain": "신경",
+        "what_they_did": [
+          "전이유전자 없이 대사 RNA 표지(metabolic labeling)와 공간 전사체 플랫폼상의 in situ 화학적 재코딩을 결합한 spatial NT-seq 개발",
+          "마우스 뇌 전체에 적용해 뇌 영역별 RNA 턴오버 이종성 지도 작성",
+          "전기경련 자극(electroconvulsive stimulation) 전후의 전사·전사 후 반응을 공간적으로 추적",
+          "계산 모델링으로 공간·세포 맥락에 따른 mRNA 안정성 결정 서열 특징 및 조절인자 동정"
+        ],
+        "concepts": [
+          "spatial-transcriptomics",
+          "brain-cell-atlas"
+        ],
+        "tldr": "공간 전사체 플랫폼에서 대사 RNA 표지와 in situ 화학적 재코딩을 결합해 마우스 뇌 조직의 RNA 합성·분해 속도를 공간적으로 동시 측정하는 spatial NT-seq을 개발했다.",
+        "question": "온전한 조직에서 RNA 합성과 분해의 속도를 공간적 해상도로 동시에 측정할 수 있는가?",
+        "key_result": "치상이랑(dentate gyrus)이 기저 RNA 합성·분해 모두 협조적으로 상향 조절된 공간적 핫스팟으로 확인되었고, 전기경련 자극에 대한 뇌 영역 특이적 전사 및 전사 후 반응이 신속하게 관찰됨.",
+        "why_for_us": "공간 전사체 방법론의 확장(RNA 역학 측정)으로, 랩의 단일세포·공간 전사체 분석 파이프라인에 RNA 턴오버 레이어를 추가하는 데 참고할 수 있음. 뇌 영역 특이적 전사 조절 연구에도 연결됨.",
+        "limitations": "마우스 뇌에만 적용되어 인간 조직으로의 직접 전환 가능성 미검증; 대사 표지 효율과 공간 플랫폼 해상도의 상호 제약이 언급되나 정량적 한계 수치는 초록에 명시 없음.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Maternal fasting during early gestation induces epigenetic alterations and schizophrenia-related phenotypes.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42120553/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42120553/",
+        "doi": "https://doi.org/10.1038/s41380-026-03629-w",
+        "journal": "Molecular psychiatry",
+        "year": "2026",
+        "author": "Wang H",
+        "rating": 3,
+        "emoji": "🧠",
+        "domain": "신경",
+        "what_they_did": [
+          "임신 마우스를 착상 전후(peri-implantation) 시기에 한정하여 단식 처치하는 새로운 DOHaD 기반 조현병 동물모델을 구축",
+          "수컷 자손에서 감각운동 게이팅(PPI), 행동 이상, 전전두피질 수상돌기 가시 밀도를 측정",
+          "벌크 RNA-seq, Visium HD 공간 전사체(spatial transcriptomics), DNA 메틸레이션 어레이를 통합한 멀티오믹스 분석 수행"
+        ],
+        "concepts": [
+          "spatial-transcriptomics",
+          "molecular-qtl",
+          "sex-differences-psychiatric",
+          "neurodevelopmental-trajectory"
+        ],
+        "tldr": "임신 초기 일시적 모체 단식이 자손 마우스에서 조현병 유사 표현형을 유발하며, 이를 벌크 RNA-seq·공간 전사체·DNA 메틸레이션 멀티오믹스로 분자 기전을 규명한 DOHaD 동물모델 연구.",
+        "question": "임신 착상기 일시적 영양 결핍이 후대에서 조현병 위험을 높이는 후성유전·전사 기전은 무엇인가?",
+        "key_result": "단식 자손에서 시냅스 조직화, 단백질 항상성, 산화 스트레스 경로의 수렴적 전사·메틸레이션 변화가 확인되었고, 전전두피질 수상돌기 가시 밀도 감소와 감각운동 게이팅 장애가 관찰됨.",
+        "why_for_us": "공간 전사체(Visium HD), DNA 메틸레이션 어레이, 벌크 RNA-seq 멀티오믹스 통합 파이프라인이 랩의 single-cell/epigenomics/멀티오믹스 관심과 직결되며, 조현병·신경발달 장애 후성유전 기전 연구에 참고 가능.",
+        "limitations": "동물모델(마우스)이므로 인간 조현병으로의 직접 전환성 미검증; 수컷 자손만 분석하여 성별 차이 불명확; 단식이라는 단일 환경 자극만 사용.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Multiomics analysis identifies VPA-induced changes in neural progenitor cells, ventricular-like regions, and cellular microenvironment in dorsal forebrain organoids.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42032298/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42032298/",
+        "doi": "https://doi.org/10.1038/s41380-026-03585-5",
+        "journal": "Molecular psychiatry",
+        "year": "2026",
+        "author": "Yentür Z",
+        "rating": 3,
+        "emoji": "🧠",
+        "domain": "신경",
+        "what_they_did": [
+          "인간 배측 전뇌 오가노이드에 30일간 VPA 처리",
+          "조직·세포 수준 형태 분석(ventricular-like region 구조 이상 평가)",
+          "벌크 전사체 분석으로 ECM 유전자 발현 변화 확인",
+          "단일세포 RNA-seq으로 세포 유형별 mechanosensing 및 Hippo-YAP/TAZ 경로 관련 유전자 변화 동정",
+          "단백체 분석으로 ECM 단백질 분비 이상 검증"
+        ],
+        "concepts": [
+          "neurodevelopmental-trajectory",
+          "maternal-immune-activation",
+          "proteomics-quantification",
+          "mass-spectrometry-proteomics"
+        ],
+        "tldr": "항뇌전증제 발프로산(VPA)에 노출된 인간 배측 전뇌 오가노이드에 대해 벌크 전사체·단일세포 RNA-seq·단백체 멀티오믹스를 적용하여, VPA가 세포외기질(ECM) 및 세포 미세환경 감지 경로를 교란함을 규명.",
+        "question": "VPA 산전 노출이 인간 전뇌 발달에서 어떤 분자·세포 수준 변화를 일으키며, 자폐 등 신경발달장애 위험과 어떻게 연결되는가?",
+        "key_result": "VPA는 ventricular-like region 구조를 파괴하고, ECM 유전자 발현 및 단백질 분비를 광범위하게 변화시키며, 단일세포 수준에서 mechanosensing·Hippo-YAP/TAZ 경로가 주요 교란 대상임을 확인. 멀티오믹스가 서로 수렴하는 결과를 제시.",
+        "why_for_us": "단일세포 RNA-seq + 단백체 멀티오믹스 통합 분석 방법론, ASD 신경발달 병리 관심과 연결. 오가노이드 기반 멀티오믹스 통합 파이프라인 구축 참고 사례.",
+        "limitations": "오가노이드 모델의 생체 대표성 한계; VPA 단일 농도·기간 조건; 인과 경로에 대한 기능 검증(CRISPR 등) 부재.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "IL-15 receptor alpha deficiency triggers depressive-like behaviors via enhanced microglial synapse pruning.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42020719/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42020719/",
+        "doi": "https://doi.org/10.1038/s41380-026-03593-5",
+        "journal": "Molecular psychiatry",
+        "year": "2026",
+        "author": "Tang Y",
+        "rating": 3,
+        "emoji": "🧠",
+        "domain": "신경",
+        "what_they_did": [
+          "Il15ra 녹아웃 마우스 전전두피질에서 단핵 RNA 시퀀싱(snRNA-seq) 수행",
+          "미세아교세포 활성화 상태 및 시냅스 가지치기 관련 마커 분석",
+          "행동 표현형(우울 유사 행동) 평가와 분자 변화 연결"
+        ],
+        "concepts": [
+          "microglia-neuroimmune",
+          "single-cell-eqtl",
+          "glutamate-synapse-depression"
+        ],
+        "tldr": "IL-15Rα 결핍 마우스에서 미세아교세포의 시냅스 가지치기가 과활성화되어 우울 유사 행동이 유발됨을 snRNA-seq으로 규명.",
+        "question": "IL-15Rα 결핍이 전전두피질의 세포 유형별 전사체 변화와 미세아교세포 기능에 어떤 영향을 미쳐 MDD 유사 표현형을 유도하는가?",
+        "key_result": "Il15ra KO 마우스에서 미세아교세포의 시냅스 가지치기가 증가하고 우울 유사 행동이 나타남; 전전두피질 전사체에서 신경염증 경로 활성화 확인.",
+        "why_for_us": "MDD 병인론, snRNA-seq을 통한 세포 유형별 분석, 미세아교세포-신경면역 축 관련 연구로 랩의 neuro 및 단일세포 오믹스 관심사와 부합.",
+        "limitations": "마우스 모델 기반으로 인간 MDD로의 직접 전환 제한; 초록이 불완전하여 세부 결과 파악 어려움.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Multimodal microglial and kynurenine pathway alterations across the affective-psychosis spectrum: a systematic review of patterns, heterogeneity, and dimensional implications.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42014469/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42014469/",
+        "doi": "https://doi.org/10.1038/s41380-026-03614-3",
+        "journal": "Molecular psychiatry",
+        "year": "2026",
+        "author": "Nussbaumer M",
+        "rating": 3,
+        "emoji": "🧠",
+        "domain": "신경",
+        "what_they_did": [
+          "인간 TSPO-PET, CSF 키누레닌 대사체, 사후 미세아교세포 및 KP 연구의 체계적 문헌 검토",
+          "MDD vs. SCZ 정량적 합성; BD는 데이터 부족으로 서술적 통합",
+          "전두변연 회로, 해마, 전대상피질 등 뇌 영역별 신호 이질성 분석"
+        ],
+        "concepts": [
+          "microglia-neuroimmune",
+          "glutamate-synapse-depression"
+        ],
+        "tldr": "MDD·BD·SCZ에 걸쳐 미세아교세포 활성화와 키누레닌 경로(KP) 변화를 TSPO-PET, CSF 대사체, 사후 뇌 연구를 체계적으로 종합한 리뷰.",
+        "question": "주요 정신질환(MDD, BD, SCZ)에서 미세아교세포 관련 변화와 키누레닌 경로 불균형의 패턴은 진단 범주별로 일관성이 있는가, 아니면 생물학적 아형과 증상 차원으로 더 잘 설명되는가?",
+        "key_result": "MDD는 전두변연 영역에서 TSPO 결합 증가가 가장 재현 가능하고 이질성이 낮음; SCZ는 TSPO-PET 이질성 높고 사후 연구에서 활성화 마커 증가 또는 항상성 서명 소실; SCZ에서 KYNA 분지 편향(CSF·피질 KYNA 증가)이 일관된 생화학적 신호; 아형·증상 차원이 진단 범주보다 더 나은 설명 단위임을 제안.",
+        "why_for_us": "MDD, SCZ 등 neuro 질환의 면역-신경 축 병인론 이해에 유용; 미세아교세포 표현형과 대사체(키누레닌 경로)의 관계는 랩의 멀티오믹스 통합 및 neuro 도메인 관심사와 연관.",
+        "limitations": "TSPO-PET의 세포 특이성 낮음; 소표본 코호트; 사후 연구가 일부 피질/변연계 영역에 한정됨; 기술의 이질성으로 정량 합성 제한.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Ceruloplasmin deficiency drives a fusiform-centric lipid-myelin pathology underlying a visual subtype in autism.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41998191/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41998191/",
+        "doi": "https://doi.org/10.1038/s41380-026-03613-4",
+        "journal": "Molecular psychiatry",
+        "year": "2026",
+        "author": "Deng YY",
+        "rating": 3,
+        "emoji": "🧠",
+        "domain": "신경",
+        "what_they_did": [
+          "288명(ASD-AVP 90명, ASD-nAVP 89명, TD 109명) 멀티모달 MRI(지질·마이엘린 정량)와 혈청 철·납·세룰로플라스민 분석",
+          "74개 뇌 영역의 지질 및 마이엘린 함량 정량화",
+          "세룰로플라스민-FG 마이엘린 경로 매개분석 수행",
+          "BTBR 마우스 모델로 표현형 재현 검증"
+        ],
+        "concepts": [
+          "neurodevelopmental-trajectory"
+        ],
+        "tldr": "ASD 시각 처리 이상(AVP) 아형에서 세룰로플라스민 결핍이 방추형이랑(fusiform gyrus) 중심 지질-마이엘린 공동 병리를 일으킴을 멀티모달 MRI·혈청 프로테오믹스·마우스 모델로 규명.",
+        "question": "ASD 시각 처리 이상 아형의 신경생물학적 기반은 무엇이며 세룰로플라스민이 관여하는가?",
+        "key_result": "ASD-AVP에서 방추형이랑 지질-마이엘린 동시 증가(좌 r=0.47, 우 r=0.41). 세룰로플라스민 결핍이 지질 경로를 통해 FG 마이엘린화에 35~55% 영향. ASD-AVP vs TD 구별 AUC=0.93, vs ASD-nAVP AUC=0.87.",
+        "why_for_us": "ASD 생물학적 아형 분류와 멀티모달 바이오마커 발굴은 랩의 ASD 도메인 및 멀티오믹스 통합 관심과 관련. 프로테오믹스 분석 포함.",
+        "limitations": "횡단면 설계 위주, 소규모 종단 추적, 인과 기전 실험적 검증 제한적.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Characterization of the chromosome 7 locus associated with suicidal behavior.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41942773/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41942773/",
+        "doi": "https://doi.org/10.1038/s41380-026-03600-9",
+        "journal": "Molecular psychiatry",
+        "year": "2026",
+        "author": "Fiori LM",
+        "rating": 3,
+        "emoji": "🧠",
+        "domain": "신경",
+        "what_they_did": [
+          "SNP rs62474683 주변 1.8Mbp 영역 내 유전자 발현을 우울증-자살 사망자 두 뇌 영역에서 측정",
+          "유전형-발현 상관(eQTL-like 분석)을 수행하여 rs62474683과 FOXP2 발현 연관 탐색",
+          "단일세포 수준에서 해당 변이의 유전자 발현 및 크로마틴 접근성(caQTL) 효과 분석",
+          "Homeobox 전사인자를 rs62474683–FOXP2 축의 잠재적 매개자로 규명"
+        ],
+        "concepts": [
+          "molecular-qtl",
+          "single-cell-eqtl",
+          "noncoding-regulatory-variants",
+          "variant-to-cell-type",
+          "fine-mapping",
+          "gwas-association-testing"
+        ],
+        "tldr": "자살 시도와 가장 강하게 연관된 GWAS 신호(chr7 rs62474683)의 기능적 효과를 뇌 조직·단일세포 수준에서 규명하고, FOXP2 발현이 자살·우울증 뇌에서 유전형 의존적으로 변화함을 보고.",
+        "question": "자살 행동 GWAS의 최상위 intergenic SNP rs62474683이 어떤 유전자 발현 및 크로마틴 접근성 변화를 통해 자살 취약성과 연결되는가?",
+        "key_result": "FOXP2가 자살 사망 뇌에서 가장 일관되게 차등 발현되며, 발현 변화가 rs62474683 유전형과 연관됨. 이 연관은 뇌 영역·세포 유형 특이적이고, 크로마틴 접근성 변화도 동반됨.",
+        "why_for_us": "GWAS fine-mapping, eQTL/caQTL, 단일세포 수준 variant-to-cell-type 분석이 핵심 방법론으로 사용됨. 우리 랩의 noncoding regulatory variants → 세포유형 특이 QTL 연구와 직결.",
+        "limitations": "샘플 수가 제한적이며, 인과성(SNP → FOXP2 → 자살)을 완전히 입증하지 못함. 자살 vs 우울증 효과를 명확히 분리하기 어려움.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Interleukin-33 and its receptor: multifaceted roles and emerging therapeutic potential.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42686822/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42686822/",
+        "doi": "https://doi.org/10.1038/s41577-026-01345-8",
+        "journal": "Nature reviews. Immunology",
+        "year": "2026",
+        "author": "Serve S",
+        "rating": 3,
+        "emoji": "⚔️",
+        "domain": "면역",
+        "what_they_did": [
+          "IL-33의 alarmin·사이토카인으로서의 생물학적 특성과 ST2 수용체 신호전달 기전을 체계적으로 정리",
+          "세포유형 및 조직 맥락에 따른 IL-33 감수성의 차등 조절 기전 기술",
+          "바이러스 감염, 암, 이식편대숙주병(GvHD), 대장염, 자가면역, COPD, 천식/알레르기 등 다양한 질환에서의 IL-33 역할 기술",
+          "지방조직 생물학·조직 재생 등 생리적 맥락에서의 IL-33 기능 포함"
+        ],
+        "concepts": [
+          "molecular-qtl",
+          "single-cell-eqtl",
+          "noncoding-regulatory-variants"
+        ],
+        "tldr": "IL-33과 그 수용체 ST2의 생물학, 세포유형별 감수성 조절, 그리고 다양한 질환에서의 역할 및 치료 표적으로서의 잠재력을 종합 정리한 리뷰.",
+        "question": "IL-33/ST2 축은 어떤 면역세포·조직에서 어떻게 다르게 작동하며, 자가면역·암·감염 등 질환에서 치료 표적이 될 수 있는가?",
+        "key_result": "IL-33/ST2 신호는 다양한 면역세포(ILC2, Treg, 비만세포, 대식세포 등)에 광범위하게 작용하며, 질환 맥락에 따라 병인 촉진 또는 보호 기능을 모두 가짐. 치료 표적으로서 항IL-33 및 항ST2 항체 임상 개발 진행 중.",
+        "why_for_us": "자가면역(RA·SLE) 및 암 면역 연구에서 IL-33/ST2 축이 유전적 연관성(GWAS loci) 및 세포유형별 eQTL 분석 대상이 될 수 있고, 신장·신경 질환과의 연결 고리도 있어 멀티오믹스 통합 시 참고 자료로 활용 가능.",
+        "limitations": "리뷰 논문으로 자체 실험 데이터 없음; 인과관계보다 상관관계 중심 기술이 다수.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "The long-lived immune system of centenarians.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42026253/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42026253/",
+        "doi": "https://doi.org/10.1038/s41577-026-01291-5",
+        "journal": "Nature reviews. Immunology",
+        "year": "2026",
+        "author": "Plaza-Florido A",
+        "rating": 3,
+        "emoji": "⚔️",
+        "domain": "면역",
+        "what_they_did": [
+          "centenarian·semi-supercentenarian·supercentenarian의 선천 및 적응 면역 구획에 걸쳐 면역 노화 지표를 문헌 검토",
+          "NLRP3 인플라마솜 활성, 자가포식(autophagy), SASP 조절 등 염증노화 억제 기전 정리",
+          "전사체, 후성유전체, 장내 미생물 오믹스 데이터를 통합하여 장수 관련 분자 서명 분석"
+        ],
+        "concepts": [
+          "aging-genetics",
+          "differential-abundance",
+          "alpha-diversity"
+        ],
+        "tldr": "100세 이상 장수인(centenarian)의 면역계가 어떻게 정상 노화와 다르게 유지되는지를 오믹스 증거와 함께 정리한 리뷰.",
+        "question": "장수인은 어떤 면역학적·분자생물학적 메커니즘을 통해 면역노화(immunosenescence)와 염증노화(inflammageing)를 억제하고 기능적 독립성을 유지하는가?",
+        "key_result": "장수인의 면역세포에서 청년 유사 유전자 발현 패턴 확인; 장내 미생물군 구성의 유익한 변화; NLRP3 인플라마솜 활성 감소 및 자가포식 증가가 염증노화 억제와 연관됨.",
+        "why_for_us": "aging 및 inflammaging 도메인, 멀티오믹스(전사체·후성유전체·메타게노믹스) 통합 접근이 랩 관심사와 직접 겹침. aging-genetics, 면역 조절 관련 개념 연결 가능.",
+        "limitations": "관찰적 리뷰이므로 인과관계 불명확; 코호트 간 이질성 및 장수인 모집의 어려움으로 재현성 제한.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Single-nucleus profiling reveals hepatocyte identity and immune features associated with corticosteroid response in severe alcohol-related hepatitis.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42019631/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42019631/",
+        "doi": "https://doi.org/10.1016/j.jhep.2026.04.002",
+        "journal": "Journal of hepatology",
+        "year": "2026",
+        "author": "Van Melkebeke L",
+        "rating": 3,
+        "emoji": "📄",
+        "domain": "기타",
+        "what_they_did": [
+          "sAH 환자(n=17), 알코올성 간경변 급성 악화(n=5), 건강 대조군(n=4) 간 생검에 snRNA-seq 수행",
+          "8명 환자에서 치료 전후(기저 vs. 8일차) 페어드 생검 비교",
+          "172명 다기관 코호트에서 면역조직화학 및 공간 프로테오믹스로 결과 검증"
+        ],
+        "concepts": [
+          "cell-type-deconvolution",
+          "spatial-transcriptomics",
+          "differential-abundance"
+        ],
+        "tldr": "중증 알코올성 간염 환자의 간 생검에서 snRNA-seq과 공간 프로테오믹스를 통해 코르티코스테로이드 반응과 연관된 세포 변화(S100A8+ 단핵구, SULT2A1 양성 간세포)를 규명.",
+        "question": "중증 알코올성 간염에서 코르티코스테로이드 치료 반응 여부를 사전에 예측할 수 있는 세포 유형별 전사체·단백체 마커가 존재하는가?",
+        "key_result": "코르티코스테로이드 반응군(sAH-R)이 기저 시점에 S100A8+ 단핵구 비율이 유의하게 높음; 비반응군(sAH-NR)은 성숙 간세포(SULT2A1+) 비율이 낮고 재생 능력 저하; 기저 SULT2A1+ 간세포 ≥50%가 치료 반응의 강력한 예측 인자.",
+        "why_for_us": "snRNA-seq 분석 방법론, 세포 유형 구성 변화, 공간 프로테오믹스 적용 사례로 단일세포 및 멀티오믹스 분석 파이프라인 참고 가능.",
+        "limitations": "비교적 소규모 발견 코호트(n=17); 알코올성 간질환이라는 특수 맥락으로 다른 간질환에의 일반화 제한.",
+        "reuse": "",
+        "next_step": ""
+      }
+    ]
+  },
+  {
     "date": "2026-08-30",
     "count": 21,
     "papers": [
