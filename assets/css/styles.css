@@ -181,7 +181,10 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
 }
 .tab-panel { animation: tabIn .28s ease both; }
 @keyframes tabIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
-.page-head + section, .page-head + .tab-panel { padding-top: 48px; }
+.tabs-row { background: var(--bg); border-bottom: 1px solid var(--line); }
+.tabs-row .wrap { display: flex; justify-content: flex-end; }
+.tabs-row .tab-btn, .tabs-row .page-tabs a, .tabs-row .page-tabs button { padding: 15px 0 13px; margin-bottom: -1px; }
+.page-head + section, .tabs-row + section { padding-top: 48px; }
 
 /* In-page menu that sticks under the header (about) */
 .subnav { position: sticky; top: 72px; z-index: 40; background: var(--header-bg); border-bottom: 1px solid var(--line); }
