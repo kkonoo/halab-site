@@ -649,20 +649,26 @@ section { padding: 88px 0; }
   body { padding-left: 250px; }
   .site-header {
     position: fixed; top: 0; bottom: 0; left: 0; width: 250px; overflow-y: auto;
-    background: var(--surface-2); border-bottom: 0; border-right: 1px solid var(--line);
+    border-bottom: 0; border-right: 1px solid rgba(255, 255, 255, .08); color: #fff;
+    background:
+      url(../img/hero-genome.svg) 78% 100% / auto 52% no-repeat,
+      linear-gradient(170deg, var(--deep-2) 0%, var(--deep) 70%);
   }
+  .brand .mark { background: #fff; border-radius: 10px; }
+  .brand .name small { color: rgba(255, 255, 255, .6); }
   .site-header .nav {
     flex-direction: column; align-items: stretch; gap: 0;
     height: auto; min-height: 100%; max-width: none; padding: 36px 22px 28px;
   }
   .brand { flex-direction: column; align-items: flex-start; gap: 12px; margin-bottom: 32px; }
   .nav-links { flex-direction: column; align-items: stretch; gap: 2px; margin-left: 0; }
-  .nav-links a { padding: 9px 12px; border-radius: var(--radius); font-size: 15px; color: var(--body); }
-  .nav-links a:hover { color: var(--accent); }
-  .nav-links a.active { background: var(--accent-soft); color: var(--accent); font-weight: 700; }
+  .nav-links a { padding: 9px 12px; border-radius: var(--radius); font-size: 15px; color: rgba(255, 255, 255, .75); }
+  .nav-links a:hover { color: #fff; }
+  .nav-links a.active { background: rgba(255, 255, 255, .12); color: #fff; font-weight: 700; }
   .site-header .nav { position: relative; }
   .nav-actions { position: absolute; top: 36px; right: 22px; margin: 0; }
-  .nav-actions .tool-btn { background: var(--surface); }
+  .nav-actions .tool-btn { border-color: rgba(255, 255, 255, .25); color: #fff; }
+  .nav-actions .tool-btn:hover { border-color: var(--lime); color: var(--lime); }
   .pub-side { top: 32px; }
   .res-box { scroll-margin-top: 24px; }
 }
