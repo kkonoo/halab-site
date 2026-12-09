@@ -6,6 +6,12 @@
    ============================================================ */
 window.PUBLICATIONS = [
   {
+    title: "Multi-ancestry genetic analysis reveals 29 novel rheumatoid arthritis loci, effector genes and drug repurposing opportunities",
+    url: "https://www.nature.com/articles/s41467-026-79357-0",
+    authors: "Ayeong Kwon<sup>^</sup>, So-Young Bang<sup>^</sup>, <b>Eunji Ha</b>, ..., Sang-Cheol Bae<sup>*</sup>, Kwangwoo Kim<sup>*</sup>",
+    venue: "Nature Communications", year: "2026"
+  },
+  {
     title: "Single-cell spatial mapping of human kidney development implicates the microenvironment in guiding cell fate decisions",
     url: "https://www.nature.com/articles/s41588-026-02665-0",
     authors: "Jonathan Levinsohn<sup>^</sup>, Samuel Grindel, Bernhard Dumoulin, … <b>Eunji Ha</b>, ..., Katalin Susztak<sup>*</sup>",
@@ -16,6 +22,12 @@ window.PUBLICATIONS = [
     url: "https://www.science.org/doi/10.1126/sciadv.aec6741",
     authors: "Yanjuan Hou<sup>^</sup>, Konstantin Klötzer, Bernhard Dumoulin, <b>Eunji Ha</b>, ..., Katalin Susztak<sup>*</sup>",
     venue: "Science Advances", year: "2026"
+  },
+  {
+    title: "Systematic discovery of immunomodulatory plant-derived nanoparticles reveals RNA-mediated macrophage reprogramming",
+    url: "https://www.sciencedirect.com/science/article/pii/S2452199X26003701",
+    authors: "Dokyung Jung<sup>^</sup>, Ju-Hyun Bae<sup>^</sup>, Il-Young Jung<sup>^</sup>, Na-Eun Kim<sup>^</sup>, ..., <b>Eunji Ha</b>, ..., Moon-Chang Baek<sup>*</sup>",
+    venue: "Bioactive Materials", year: "2026"
   },
   {
     title: "Spatial atlas of diabetic kidney disease reveals a B cell-rich subgroup",
