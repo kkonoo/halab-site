@@ -27,7 +27,15 @@
     ["Members","Members","구성원"],
     ["Publications","Publications","논문"],
     ["News","News","소식"],
-    ["Note","Note","자료"],
+    ["Note","Note","노트"],
+    ["Resources","Resources","자료실"],
+    ["Quick links","Quick links","바로가기"],
+    ["680 Gukchaebosang-ro, N121, Jung-gu, Daegu","680 Gukchaebosang-ro, N121, Jung-gu, Daegu","대구광역시 중구 국채보상로 680, N121"],
+    ["All papers","All papers","전체"],
+    ["First / corresponding author","First / corresponding author","제1·교신저자"],
+    ["Search","Search","검색"],
+    ["Year","Year","연도"],
+    ["Teaching & study","Teaching & study","강의 · 학습"],
     ["Contact","Contact","연락처"],
     ["Explore","Explore","둘러보기"],
     ["Connect","Connect","연결"],
@@ -59,7 +67,6 @@
     ["수업 자료와 실습 자료입니다.","Lecture notes and hands-on course materials.","수업 자료와 실습 자료입니다."],
     ["Study materials  (will be updated)","Study materials (more coming soon)","학습 자료 (계속 업데이트됩니다)"],
     ["질병 유전체 연구를 위한 기반 공부 자료입니다.","Foundational study materials for disease genomics research.","질병 유전체 연구를 위한 기반 공부 자료입니다."],
-    ["Resources","Resources","자료"],
     ["Open →","Open →","열기 →"]
   ];
 
@@ -69,7 +76,8 @@
     'members.html': { en: ['Members · KNU Genomic Medicine Lab', 'People of the KNU Genomic Medicine Lab — PI, graduate students, interns and alumni.'], ko: ['구성원 · 경북대학교 유전체의학 연구실', '경북대학교 유전체의학 연구실의 책임연구자, 대학원생, 인턴과 동문을 소개합니다.'] },
     'publications.html': { en: ['Publications · KNU Genomic Medicine Lab', 'Selected publications from the KNU Genomic Medicine Lab.'], ko: ['논문 · 경북대학교 유전체의학 연구실', '경북대학교 유전체의학 연구실의 주요 연구 논문입니다.'] },
     'news.html': { en: ['News · KNU Genomic Medicine Lab', 'News and updates from the KNU Genomic Medicine Lab.'], ko: ['소식 · 경북대학교 유전체의학 연구실', '경북대학교 유전체의학 연구실의 새로운 소식과 주요 성과입니다.'] },
-    'note.html': { en: ['Note · KNU Genomic Medicine Lab', 'Research updates, teaching resources and study materials from the KNU Genomic Medicine Lab.'], ko: ['자료 · 경북대학교 유전체의학 연구실', '경북대학교 유전체의학 연구실의 연구 동향, 강의 자료와 학습 자료입니다.'] },
+    'note.html': { en: ['Note · KNU Genomic Medicine Lab', 'Weekly research cards on the latest papers in our fields, from the KNU Genomic Medicine Lab.'], ko: ['노트 · 경북대학교 유전체의학 연구실', '경북대학교 유전체의학 연구실의 위클리 연구 동향 카드뉴스입니다.'] },
+    'resources.html': { en: ['Resources · KNU Genomic Medicine Lab', 'Teaching resources and study materials from the KNU Genomic Medicine Lab.'], ko: ['자료실 · 경북대학교 유전체의학 연구실', '경북대학교 유전체의학 연구실의 강의 자료와 학습 자료입니다.'] },
     'contact.html': { en: ['Contact · KNU Genomic Medicine Lab', 'Contact the KNU Genomic Medicine Lab.'], ko: ['연락처 · 경북대학교 유전체의학 연구실', '경북대학교 유전체의학 연구실 연락처입니다.'] }
   };
 
@@ -258,25 +266,4 @@ document.addEventListener('DOMContentLoaded', function () {
   }
   document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear(); });
   observeReveal();
-
-  // In-page menu (.subnav): mark the part being read
-  var subnav = document.querySelector('.subnav');
-  if (subnav && 'IntersectionObserver' in window) {
-    var subLinks = Array.prototype.slice.call(subnav.querySelectorAll('a[href^="#"]'));
-    var scroller = subnav.querySelector('.wrap');
-    var spy = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (!entry.isIntersecting) return;
-        subLinks.forEach(function (a) {
-          var on = a.getAttribute('href') === '#' + entry.target.id;
-          a.classList.toggle('on', on);
-          if (on) scroller.scrollTo({ left: a.offsetLeft - 16, behavior: 'smooth' });
-        });
-      });
-    }, { rootMargin: '-140px 0px -55% 0px' });
-    subLinks.forEach(function (a) {
-      var section = document.getElementById(a.getAttribute('href').slice(1));
-      if (section) spy.observe(section);
-    });
-  }
 });

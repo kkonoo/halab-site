@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="icon" href="assets/img/favicon.ico" sizes="any">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem('halab-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.lang=localStorage.getItem('halab-language')==='ko'?'ko':'en'}catch(e){}</script>
-<link rel="stylesheet" href="assets/css/styles.css?v=20261018b">
+<link rel="stylesheet" href="assets/css/styles.css?v=20261209">
 </head>
 <body>
 
@@ -26,6 +26,7 @@
       <li><a href="publications.html" class="active">Publications</a></li>
       <li><a href="news.html">News</a></li>
       <li><a href="note.html">Note</a></li>
+      <li><a href="resources.html">Resources</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
   </div>
@@ -34,17 +35,32 @@
 <section class="page-head">
   <div class="wrap">
     <span class="eyebrow">Research Output</span>
-    <h1>Selected <span>publications</span></h1>
+    <div class="ph-row">
+      <h1>Selected <span>publications</span></h1>
+      <div class="page-tabs" id="pub-tabs" role="group" aria-label="Authorship">
+        <button type="button" data-role="all" aria-pressed="true">All papers</button>
+        <button type="button" data-role="lead" aria-pressed="false">First / corresponding author</button>
+      </div>
+    </div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <p class="pub-note reveal"><sup>^</sup> first authors&nbsp;&nbsp;·&nbsp;&nbsp;<sup>*</sup> corresponding authors&nbsp;&nbsp;·&nbsp;&nbsp;For the full list, see <a href="https://scholar.google.co.kr/citations?user=ZQA9ySsAAAAJ&hl=ko" target="_blank" rel="noopener">Google Scholar</a>.</p>
-
-    <!-- 논문은 여기에 직접 쓰지 않습니다. assets/js/publications-data.js 파일만 수정하세요. -->
-    <ul id="pub-list" class="pub-list"></ul>
-    <nav id="pub-pager" class="pager"></nav>
+    <div class="pub-layout">
+      <aside class="pub-side reveal">
+        <label for="pub-search">Search</label>
+        <input id="pub-search" type="search" placeholder="Title, author, journal">
+        <label>Year</label>
+        <ul class="year-list" id="pub-years"></ul>
+      </aside>
+      <div>
+        <div class="pub-meta"><span id="pub-count"></span><span><sup>^</sup> <span>first authors</span> · <sup>*</sup> <span>corresponding authors</span></span></div>
+        <!-- 논문은 여기에 직접 쓰지 않습니다. assets/js/publications-data.js 파일만 수정하세요. -->
+        <ul id="pub-list" class="pub-list"></ul>
+        <p class="pub-note" style="margin-top:20px">For the full list, see <a href="https://scholar.google.co.kr/citations?user=ZQA9ySsAAAAJ&hl=ko" target="_blank" rel="noopener">Google Scholar</a>.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -57,17 +73,21 @@
         <p>School of Medicine</p>
         <p>Kyungpook National University</p>
       </div>
-      <div class="footer-links">
-        <div class="footer-col">
-          <h5>Explore</h5>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <p><a href="mailto:eha@knu.ac.kr">eha@knu.ac.kr</a></p>
+        <p>+82-53-200-4909</p>
+        <p>680 Gukchaebosang-ro, N121, Jung-gu, Daegu</p>
+      </div>
+      <div class="footer-col">
+        <h5>Quick links</h5>
+        <div class="footer-quick">
           <a href="about.html">About</a>
           <a href="members.html">Members</a>
           <a href="publications.html">Publications</a>
-        </div>
-        <div class="footer-col">
-          <h5>Connect</h5>
-          <a href="note.html">Note</a>
           <a href="news.html">News</a>
+          <a href="note.html">Note</a>
+          <a href="resources.html">Resources</a>
           <a href="contact.html">Contact</a>
         </div>
       </div>
@@ -82,8 +102,8 @@
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=20261018b"></script>
-<script src="assets/js/publications-data.js?v=20261018b"></script>
-<script src="assets/js/render-pubs.js?v=20261018b"></script>
+<script src="assets/js/main.js?v=20261209"></script>
+<script src="assets/js/publications-data.js?v=20261209"></script>
+<script src="assets/js/render-pubs.js?v=20261209"></script>
 </body>
 </html>

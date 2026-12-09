@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="icon" href="assets/img/favicon.ico" sizes="any">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem('halab-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.lang=localStorage.getItem('halab-language')==='ko'?'ko':'en'}catch(e){}</script>
-<link rel="stylesheet" href="assets/css/styles.css?v=20261018b">
+<link rel="stylesheet" href="assets/css/styles.css?v=20261209">
 </head>
 <body>
 
@@ -26,19 +26,22 @@
       <li><a href="publications.html">Publications</a></li>
       <li><a href="news.html">News</a></li>
       <li><a href="note.html">Note</a></li>
+      <li><a href="resources.html">Resources</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
   </div>
 </header>
 
-<section class="page-head with-tabs">
+<section class="page-head">
   <div class="wrap">
     <span class="eyebrow"><span data-member-label="label-0"></span></span>
-    <h1><span data-member-label="label-1"></span> <br><span data-member-label="label-2"></span></h1>
-    <div class="tab-bar" role="tablist" aria-label="Members">
-      <button class="tab-btn" id="tab-pi" role="tab" aria-controls="panel-pi" aria-selected="true" data-tab="pi"><span data-member-label="label-3"></span></button>
-      <button class="tab-btn" id="tab-current" role="tab" aria-controls="panel-current" aria-selected="false" data-tab="current"><span data-member-label="label-4"></span></button>
-      <button class="tab-btn" id="tab-alumni" role="tab" aria-controls="panel-alumni" aria-selected="false" data-tab="alumni"><span data-member-label="label-5"></span></button>
+    <div class="ph-row">
+      <h1><span data-member-label="label-1"></span> <span data-member-label="label-2"></span></h1>
+      <div class="tab-bar" role="tablist" aria-label="Members">
+        <button class="tab-btn" id="tab-pi" role="tab" aria-controls="panel-pi" aria-selected="true" data-tab="pi"><span data-member-label="label-3"></span></button>
+        <button class="tab-btn" id="tab-current" role="tab" aria-controls="panel-current" aria-selected="false" data-tab="current"><span data-member-label="label-4"></span></button>
+        <button class="tab-btn" id="tab-alumni" role="tab" aria-controls="panel-alumni" aria-selected="false" data-tab="alumni"><span data-member-label="label-5"></span></button>
+      </div>
     </div>
   </div>
 </section>
@@ -47,8 +50,8 @@
   <div class="wrap">
 
     <div class="tab-panel" id="panel-pi" role="tabpanel" aria-labelledby="tab-pi" data-panel="pi">
-      <div class="member-grid">
-        <div class="member reveal" style="grid-column: span 1;" data-member="eunji-ha">
+      <div class="pi-profile">
+        <div class="member reveal" data-member="eunji-ha">
         </div>
       </div>
     </div>
@@ -113,17 +116,21 @@
         <p>School of Medicine</p>
         <p>Kyungpook National University</p>
       </div>
-      <div class="footer-links">
-        <div class="footer-col">
-          <h5>Explore</h5>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <p><a href="mailto:eha@knu.ac.kr">eha@knu.ac.kr</a></p>
+        <p>+82-53-200-4909</p>
+        <p>680 Gukchaebosang-ro, N121, Jung-gu, Daegu</p>
+      </div>
+      <div class="footer-col">
+        <h5>Quick links</h5>
+        <div class="footer-quick">
           <a href="about.html">About</a>
           <a href="members.html">Members</a>
           <a href="publications.html">Publications</a>
-        </div>
-        <div class="footer-col">
-          <h5>Connect</h5>
-          <a href="note.html">Note</a>
           <a href="news.html">News</a>
+          <a href="note.html">Note</a>
+          <a href="resources.html">Resources</a>
           <a href="contact.html">Contact</a>
         </div>
       </div>
@@ -138,9 +145,9 @@
   </div>
 </footer>
 
-<script src="assets/js/members-data.js?v=20261018b"></script>
-<script src="assets/js/members.js?v=20261018b"></script>
-<script src="assets/js/main.js?v=20261018b"></script>
+<script src="assets/js/members-data.js?v=20261209"></script>
+<script src="assets/js/members.js?v=20261209"></script>
+<script src="assets/js/main.js?v=20261209"></script>
 
 <script>
 (function () {

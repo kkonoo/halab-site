@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="icon" href="assets/img/favicon.ico" sizes="any">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem('halab-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.lang=localStorage.getItem('halab-language')==='ko'?'ko':'en'}catch(e){}</script>
-<link rel="stylesheet" href="assets/css/styles.css?v=20261018b">
+<link rel="stylesheet" href="assets/css/styles.css?v=20261209">
 </head>
 <body>
 
@@ -26,6 +26,7 @@
       <li><a href="publications.html">Publications</a></li>
       <li><a href="news.html">News</a></li>
       <li><a href="note.html">Note</a></li>
+      <li><a href="resources.html">Resources</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
   </div>
@@ -34,71 +35,66 @@
 <section class="page-head">
   <div class="wrap">
     <span class="eyebrow"><span data-page-text="about-us"></span></span>
-    <h1><span data-page-text="title-1"></span><em><span data-page-text="title-accent-1"></span></em><span data-page-text="title-2"></span><em><span data-page-text="title-accent-2"></span></em><span data-page-text="title-3"></span></h1>
+    <div class="ph-row">
+      <h1><span data-page-text="title-1"></span><em><span data-page-text="title-accent-1"></span></em><span data-page-text="title-2"></span><em><span data-page-text="title-accent-2"></span></em><span data-page-text="title-3"></span></h1>
+      <nav class="page-tabs" aria-label="On this page">
+        <a href="#focus"><span data-page-text="research-focus"></span></a>
+        <a href="#related"><span data-page-text="related-publications"></span></a>
+        <a href="#values"><span data-page-text="our-values"></span></a>
+      </nav>
+    </div>
     <p class="lead"><span data-page-text="we-aim-to-uncover-the-genetic-and-epigenetic-mechanisms"></span></p>
   </div>
 </section>
 
-<nav class="subnav" aria-label="Research directions">
-  <div class="wrap">
-    <a href="#multi"><span class="n">01</span><span data-page-text="multi-omics-integration"></span></a>
-    <a href="#gwas"><span class="n">02</span><span data-page-text="gwas-integration"></span></a>
-    <a href="#disease"><span class="n">03</span><span data-page-text="disease-mechanism"></span></a>
-    <a href="#values"><span data-page-text="our-values"></span></a>
-  </div>
-</nav>
-
-<section>
+<section id="focus">
   <div class="wrap">
     <div class="section-head reveal">
       <span class="kicker"><span data-page-text="research-focus"></span></span>
       <h2><span data-page-text="where-we-concentrate-our-efforts"></span></h2>
     </div>
-    <article class="rd reveal" id="multi">
-      <div class="rd-head">
-        <span class="rd-num">01</span>
-        <h3><span data-page-text="multi-omics-integration"></span></h3>
-        <p class="rd-q"><span data-page-text="q-multi"></span></p>
-      </div>
-      <div class="rd-body">
+    <div class="rd-grid">
+      <article class="rd reveal" data-pubs="spatial atlas of diabetic|single-cell spatial mapping|proteogenomic landscape|cross-species single-cell" id="multi">
+        <div class="rd-head">
+          <span class="rd-num">01</span>
+          <h3><span data-page-text="multi-omics-integration"></span></h3>
+          <p class="rd-q"><span data-page-text="q-multi"></span></p>
+        </div>
         <p class="rd-desc"><span data-page-text="genomics-epigenomics-transcriptomics-proteomics-and-met-full"></span></p>
         <ul class="rd-chips"><li><span data-page-text="chip-genomics"></span></li><li><span data-page-text="chip-epigenomics"></span></li><li><span data-page-text="chip-transcriptomics"></span></li><li><span data-page-text="chip-proteomics"></span></li><li><span data-page-text="chip-metagenomics"></span></li><li><span data-page-text="chip-bulk"></span></li><li><span data-page-text="chip-single-cell"></span></li><li><span data-page-text="chip-spatial"></span></li></ul>
-        <div class="rd-pubs">
-          <h4><span data-page-text="related-publications"></span></h4>
-          <ol data-pubs="spatial atlas of diabetic|single-cell spatial mapping|proteogenomic landscape|cross-species single-cell"></ol>
+      </article>
+      <article class="rd reveal" data-pubs="multiome-based genetic scorecard|ELF3 links|LACTB|large-scale meta-analysis" id="gwas">
+        <div class="rd-head">
+          <span class="rd-num">02</span>
+          <h3><span data-page-text="gwas-integration"></span></h3>
+          <p class="rd-q"><span data-page-text="q-gwas"></span></p>
         </div>
-      </div>
-    </article>
-    <article class="rd reveal" id="gwas">
-      <div class="rd-head">
-        <span class="rd-num">02</span>
-        <h3><span data-page-text="gwas-integration"></span></h3>
-        <p class="rd-q"><span data-page-text="q-gwas"></span></p>
-      </div>
-      <div class="rd-body">
         <p class="rd-desc"><span data-page-text="linking-complex-trait-variants-to-regulatory-elements-a-full"></span></p>
         <ul class="rd-chips"><li><span data-page-text="chip-complex-traits"></span></li><li><span data-page-text="chip-regulatory-elements"></span></li><li><span data-page-text="chip-target-genes"></span></li></ul>
-        <div class="rd-pubs">
-          <h4><span data-page-text="related-publications"></span></h4>
-          <ol data-pubs="multiome-based genetic scorecard|ELF3 links|LACTB|large-scale meta-analysis"></ol>
+      </article>
+      <article class="rd reveal" data-pubs="rheumatoid arthritis-specific transcriptomic|higher genetic risk loads|genetic basis of systemic lupus|ACLY-Driven" id="disease">
+        <div class="rd-head">
+          <span class="rd-num">03</span>
+          <h3><span data-page-text="disease-mechanism"></span></h3>
+          <p class="rd-q"><span data-page-text="q-disease"></span></p>
         </div>
-      </div>
-    </article>
-    <article class="rd reveal" id="disease">
-      <div class="rd-head">
-        <span class="rd-num">03</span>
-        <h3><span data-page-text="disease-mechanism"></span></h3>
-        <p class="rd-q"><span data-page-text="q-disease"></span></p>
-      </div>
-      <div class="rd-body">
         <p class="rd-desc"><span data-page-text="studying-genetic-regulation-across-cancer-neurodevelopm-full"></span></p>
         <ul class="rd-chips"><li><span data-page-text="chip-cancer"></span></li><li><span data-page-text="chip-neurodevelopmental"></span></li><li><span data-page-text="chip-neuropsychiatric"></span></li><li><span data-page-text="chip-viral"></span></li><li><span data-page-text="chip-autoimmune"></span></li></ul>
-        <div class="rd-pubs">
-          <h4><span data-page-text="related-publications"></span></h4>
-          <ol data-pubs="rheumatoid arthritis-specific transcriptomic|higher genetic risk loads|genetic basis of systemic lupus|ACLY-Driven"></ol>
-        </div>
-      </div>
-    </article>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="related">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2><span data-page-text="related-publications"></span></h2>
+    </div>
+    <div class="filter-row">
+      <div class="chip-row" id="rel-filter" role="group" aria-label="Research area"></div>
+      <span class="count" id="rel-count"></span>
+    </div>
+    <ul class="rel-list" id="rel-list"></ul>
   </div>
 </section>
 
@@ -124,17 +120,21 @@
         <p>School of Medicine</p>
         <p>Kyungpook National University</p>
       </div>
-      <div class="footer-links">
-        <div class="footer-col">
-          <h5>Explore</h5>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <p><a href="mailto:eha@knu.ac.kr">eha@knu.ac.kr</a></p>
+        <p>+82-53-200-4909</p>
+        <p>680 Gukchaebosang-ro, N121, Jung-gu, Daegu</p>
+      </div>
+      <div class="footer-col">
+        <h5>Quick links</h5>
+        <div class="footer-quick">
           <a href="about.html">About</a>
           <a href="members.html">Members</a>
           <a href="publications.html">Publications</a>
-        </div>
-        <div class="footer-col">
-          <h5>Connect</h5>
-          <a href="note.html">Note</a>
           <a href="news.html">News</a>
+          <a href="note.html">Note</a>
+          <a href="resources.html">Resources</a>
           <a href="contact.html">Contact</a>
         </div>
       </div>
@@ -149,9 +149,9 @@
   </div>
 </footer>
 
-<script src="assets/js/about-data.js?v=20261018b"></script>
-<script src="assets/js/publications-data.js?v=20261018b"></script>
-<script src="assets/js/render-about.js?v=20261018b"></script>
-<script src="assets/js/main.js?v=20261018b"></script>
+<script src="assets/js/about-data.js?v=20261209"></script>
+<script src="assets/js/publications-data.js?v=20261209"></script>
+<script src="assets/js/render-about.js?v=20261209"></script>
+<script src="assets/js/main.js?v=20261209"></script>
 </body>
 </html>

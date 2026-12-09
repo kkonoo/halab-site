@@ -16,6 +16,14 @@ window.PAGE_CONTENT = {
     "en": "We are always looking for motivated people to join our team. If you are interested in undergraduate internships or graduate research, feel free to reach out. ✨",
     "ko": "우리 팀과 함께할 열정적인 분을 언제나 찾고 있습니다. 학부 인턴십이나 대학원 연구에 관심이 있다면 편하게 연락해 주세요. ✨"
   },
+  "location": {
+    "en": "Location & contact",
+    "ko": "오시는 길 · 연락처"
+  },
+  "lab-meeting": {
+    "en": "Lab meeting",
+    "ko": "연구실 미팅"
+  },
   "email": {
     "en": "Email",
     "ko": "이메일"
