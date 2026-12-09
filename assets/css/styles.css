@@ -56,6 +56,7 @@ html[data-theme="dark"] {
 [hidden] { display: none !important; }
 
 html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+html:has(.subnav) { scroll-padding-top: 136px; }
 
 body {
   font-family: var(--sans);
@@ -178,10 +179,22 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
 .tab-btn[aria-selected="true"], .page-tabs .on, .page-tabs [aria-pressed="true"] {
   color: var(--accent); font-weight: 700; border-bottom-color: var(--accent);
 }
-.page-tabs .n { margin-right: 6px; font-variant-numeric: tabular-nums; }
 .tab-panel { animation: tabIn .28s ease both; }
 @keyframes tabIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 .page-head + section, .page-head + .tab-panel { padding-top: 48px; }
+
+/* In-page menu that sticks under the header (about) */
+.subnav { position: sticky; top: 72px; z-index: 40; background: var(--header-bg); border-bottom: 1px solid var(--line); }
+.subnav .wrap { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+.subnav .wrap::-webkit-scrollbar { display: none; }
+.subnav a {
+  flex: 1 1 0; white-space: nowrap; text-align: center; padding: 15px 14px 13px; margin-bottom: -1px;
+  border-bottom: 2px solid transparent;
+  font-size: 15px; font-weight: 600; color: var(--muted);
+}
+.subnav a .n { margin-right: 6px; font-variant-numeric: tabular-nums; }
+.subnav a:hover { color: var(--text); }
+.subnav a.on { color: var(--accent); border-bottom-color: var(--accent); }
 
 /* ---------- Sections ---------- */
 section { padding: 88px 0; }
@@ -580,7 +593,9 @@ section { padding: 88px 0; }
   body.menu-open { overflow: hidden; }
   .nav-links li { border-bottom: 1px solid var(--line); }
   .nav-links a { padding: 16px 2px; font-size: 17px; }
+  .subnav { top: 64px; }
   html { scroll-padding-top: 72px; }
+  html:has(.subnav) { scroll-padding-top: 124px; }
 
   .grid-3 { grid-template-columns: repeat(2, 1fr); }
   .member-grid { grid-template-columns: repeat(2, 1fr); }
@@ -629,6 +644,8 @@ section { padding: 88px 0; }
 /* ---------- Wide screens: vertical menu on the left ---------- */
 @media (min-width: 961px) {
   html { scroll-padding-top: 24px; }
+  html:has(.subnav) { scroll-padding-top: 76px; }
+  .subnav { top: 0; }
   body { padding-left: 250px; }
   .site-header {
     position: fixed; top: 0; bottom: 0; left: 0; width: 250px; overflow-y: auto;

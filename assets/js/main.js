@@ -264,4 +264,25 @@ document.addEventListener('DOMContentLoaded', function () {
   }
   document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear(); });
   observeReveal();
+
+  // In-page menu (.subnav): mark the part being read
+  var subnav = document.querySelector('.subnav');
+  if (subnav && 'IntersectionObserver' in window) {
+    var subLinks = Array.prototype.slice.call(subnav.querySelectorAll('a[href^="#"]'));
+    var scroller = subnav.querySelector('.wrap');
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        subLinks.forEach(function (a) {
+          var on = a.getAttribute('href') === '#' + entry.target.id;
+          a.classList.toggle('on', on);
+          if (on) scroller.scrollTo({ left: a.offsetLeft - 16, behavior: 'smooth' });
+        });
+      });
+    }, { rootMargin: '-140px 0px -55% 0px' });
+    subLinks.forEach(function (a) {
+      var section = document.getElementById(a.getAttribute('href').slice(1));
+      if (section) spy.observe(section);
+    });
+  }
 });
