@@ -112,8 +112,6 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
 .tool-btn:hover { border-color: var(--accent); color: var(--accent); }
 .theme-toggle { font-size: 16px; line-height: 1; }
 
-.nav-contact { display: none; }
-
 .nav-toggle {
   display: none; width: 40px; height: 40px; padding: 0; flex: none; order: 3;
   border: 0; background: transparent; cursor: pointer;
@@ -640,9 +638,8 @@ section { padding: 88px 0; }
   .nav-links a { padding: 9px 12px; border-radius: var(--radius); font-size: 15px; color: var(--body); }
   .nav-links a:hover { color: var(--accent); }
   .nav-links a.active { background: var(--accent-soft); color: var(--accent); font-weight: 700; }
-  .nav-contact { display: block; order: 2; margin-top: auto; padding-top: 28px; font-size: 13px; line-height: 1.7; color: var(--muted); }
-  .nav-contact a:hover { color: var(--accent); }
-  .nav-actions { order: 3; margin: 14px 0 0; }
+  body > .nav-actions { position: absolute; top: 18px; right: 24px; z-index: 50; margin: 0; }
+  body > .nav-actions .tool-btn { background: var(--surface); }
   .pub-side { top: 32px; }
   .res-box { scroll-margin-top: 24px; }
 }

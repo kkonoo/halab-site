@@ -182,7 +182,14 @@
     actions.innerHTML = '<button class="tool-btn lang-toggle" type="button"></button>' +
       '<button class="tool-btn theme-toggle" type="button"></button>';
     var menu = nav.querySelector('.nav-toggle');
-    nav.insertBefore(actions, menu || null);
+    // Wide screens (left vertical menu): buttons sit at the top right of the page.
+    var wide = window.matchMedia('(min-width: 961px)');
+    function place() {
+      if (wide.matches) document.body.appendChild(actions);
+      else nav.insertBefore(actions, menu || null);
+    }
+    place();
+    wide.addEventListener('change', place);
     actions.addEventListener('click', function (event) {
       if (event.target.closest('.lang-toggle')) setLanguage(language() === 'ko' ? 'en' : 'ko', true);
       if (event.target.closest('.theme-toggle')) setTheme(theme() === 'dark' ? 'light' : 'dark', true);
