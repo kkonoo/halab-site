@@ -6,7 +6,6 @@
 
   var yearsEl = document.getElementById('pub-years');
   var searchEl = document.getElementById('pub-search');
-  var countEl = document.getElementById('pub-count');
   var state = { year: 'all', q: '' };
 
   function ko() { return document.documentElement.lang === 'ko'; }
@@ -36,7 +35,6 @@
   function render() {
     renderYears();
     var items = DATA.filter(function (p) { return matches(p, false); });
-    countEl.textContent = ko() ? items.length + '편 · 최신순' : items.length + ' papers · newest first';
     list.innerHTML = items.length ? items.map(function (p) {
       return '<li class="pub">' +
         '<h3><a href="' + p.url + '" target="_blank" rel="noopener">' + p.title + '</a></h3>' +
