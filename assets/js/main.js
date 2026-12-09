@@ -29,8 +29,6 @@
     ["News","News","소식"],
     ["Note","Note","노트"],
     ["Resources","Resources","자료실"],
-    ["Quick links","Quick links","바로가기"],
-    ["680 Gukchaebosang-ro, N121, Jung-gu, Daegu","680 Gukchaebosang-ro, N121, Jung-gu, Daegu","대구광역시 중구 국채보상로 680, N121"],
     ["All papers","All papers","전체"],
     ["First / corresponding author","First / corresponding author","제1·교신저자"],
     ["Search","Search","검색"],
@@ -182,14 +180,7 @@
     actions.innerHTML = '<button class="tool-btn lang-toggle" type="button"></button>' +
       '<button class="tool-btn theme-toggle" type="button"></button>';
     var menu = nav.querySelector('.nav-toggle');
-    // Wide screens (left vertical menu): buttons sit at the top right of the page.
-    var wide = window.matchMedia('(min-width: 961px)');
-    function place() {
-      if (wide.matches) document.body.appendChild(actions);
-      else nav.insertBefore(actions, menu || null);
-    }
-    place();
-    wide.addEventListener('change', place);
+    nav.insertBefore(actions, menu || null);
     actions.addEventListener('click', function (event) {
       if (event.target.closest('.lang-toggle')) setLanguage(language() === 'ko' ? 'en' : 'ko', true);
       if (event.target.closest('.theme-toggle')) setTheme(theme() === 'dark' ? 'light' : 'dark', true);
