@@ -29,8 +29,6 @@
     ["News","News","소식"],
     ["Note","Note","노트"],
     ["Resources","Resources","자료실"],
-    ["All papers","All papers","전체"],
-    ["First / corresponding author","First / corresponding author","제1·교신저자"],
     ["Search","Search","검색"],
     ["Year","Year","연도"],
     ["Teaching & study","Teaching & study","강의 · 학습"],

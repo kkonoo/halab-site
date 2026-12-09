@@ -1,21 +1,18 @@
-/* Publications: list from publications-data.js, filtered by authorship tab, year and search. */
+/* Publications: list from publications-data.js, filtered by year and search. */
 (function () {
   var DATA = window.PUBLICATIONS || [];
   var list = document.getElementById('pub-list');
   if (!list) return;
 
-  var tabs = document.getElementById('pub-tabs');
   var yearsEl = document.getElementById('pub-years');
   var searchEl = document.getElementById('pub-search');
   var countEl = document.getElementById('pub-count');
-  var state = { role: 'all', year: 'all', q: '' };
+  var state = { year: 'all', q: '' };
 
   function ko() { return document.documentElement.lang === 'ko'; }
-  function isLead(p) { return /Eunji Ha<\/b><sup>[\^*]<\/sup>/.test(p.authors); }
   function plain(html) { return html.replace(/<[^>]+>/g, ''); }
 
   function matches(p, ignoreYear) {
-    if (state.role === 'lead' && !isLead(p)) return false;
     if (!ignoreYear && state.year !== 'all' && p.year !== state.year) return false;
     if (state.q) {
       var hay = (p.title + ' ' + plain(p.authors) + ' ' + p.venue).toLowerCase();
@@ -49,14 +46,6 @@
     }).join('') : '<li class="pub-empty">' + (window.siteT ? window.siteT('papers.none') : 'No papers match these filters.') + '</li>';
   }
 
-  tabs.addEventListener('click', function (e) {
-    var b = e.target.closest('[data-role]');
-    if (!b) return;
-    state.role = b.dataset.role;
-    state.year = 'all';
-    tabs.querySelectorAll('[data-role]').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
-    render();
-  });
   yearsEl.addEventListener('click', function (e) {
     var b = e.target.closest('[data-y]');
     if (!b) return;
