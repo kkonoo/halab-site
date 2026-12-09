@@ -326,7 +326,7 @@ section { padding: 88px 0; }
 
 /* ---------- Publications: filters left, list right ---------- */
 .pub-note { margin-bottom: 8px; font-size: 14px; color: var(--muted); }
-.pub-note a { color: var(--accent); font-weight: 600; }
+.pub-note a, .pub-scholar a { color: var(--accent); font-weight: 600; }
 .pub-layout { display: grid; grid-template-columns: 210px 1fr; gap: 44px; align-items: start; }
 .pub-side { position: sticky; top: 96px; font-size: 14.5px; }
 .pub-side label { display: block; margin-bottom: 6px; font-size: 13px; font-weight: 700; color: var(--muted); }
@@ -351,7 +351,7 @@ section { padding: 88px 0; }
 .pub .authors b { color: var(--text); font-weight: 600; }
 .pub .authors sup, .pub-note sup { color: var(--accent); font-weight: 700; }
 .pub .venue { display: block; margin-top: 6px; font-size: 14px; color: var(--body); }
-.pub .venue i { font-style: italic; }
+.pub .venue i { font-style: italic; font-weight: 600; color: var(--accent); }
 .pub-empty { padding: 32px 0; color: var(--muted); }
 
 /* ---------- Contact: map + info ---------- */
