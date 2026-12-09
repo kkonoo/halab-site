@@ -327,8 +327,8 @@ section { padding: 88px 0; }
 /* ---------- Publications: filters left, list right ---------- */
 .pub-note { margin-bottom: 8px; font-size: 14px; color: var(--muted); }
 .pub-note a, .pub-scholar a { color: var(--accent); font-weight: 600; }
-.pub-layout { display: grid; grid-template-columns: 210px 1fr; gap: 44px; align-items: start; }
-.pub-side { position: sticky; top: 96px; font-size: 14.5px; }
+.pub-layout { display: grid; grid-template-columns: 1fr 210px; gap: 44px; align-items: start; }
+.pub-side { position: sticky; top: 96px; order: 2; font-size: 14.5px; }
 .pub-side label { display: block; margin-bottom: 6px; font-size: 13px; font-weight: 700; color: var(--muted); }
 .pub-side input {
   width: 100%; padding: 10px 12px; margin-bottom: 24px;
@@ -602,7 +602,7 @@ section { padding: 88px 0; }
   .contact-grid { grid-template-columns: 1fr; }
   .rd { grid-template-columns: 1fr; gap: 20px; padding: 36px 0; }
   .pub-layout { grid-template-columns: 1fr; gap: 24px; }
-  .pub-side { position: static; }
+  .pub-side { position: static; order: 0; }
   .join-inner { flex-direction: column; align-items: flex-start; gap: 24px; }
 }
 
