@@ -204,12 +204,12 @@ html[data-theme="dark"] .hero-art.on-dark { display: block; }
 /* ---------- Sections ---------- */
 section { padding: 88px 0; }
 .alt-bg { background: var(--surface-2); }
-.section-head { margin-bottom: 32px; max-width: 46em; }
+.section-head { margin-bottom: 32px; }
 .kicker { display: block; margin-bottom: 10px; font-size: 14px; font-weight: 700; letter-spacing: .02em; color: var(--accent); }
 .section-head h2, .panel-head h2 {
   font-size: clamp(24px, 2.8vw, 32px); font-weight: 700; line-height: 1.3; letter-spacing: -.02em;
 }
-.section-head p { margin-top: 12px; font-size: 16.5px; color: var(--muted); }
+.section-head p { margin-top: 12px; font-size: 16.5px; color: var(--muted); text-wrap: pretty; }
 
 .panel-head {
   display: flex; align-items: flex-end; justify-content: space-between; gap: 16px;
@@ -230,7 +230,7 @@ section { padding: 88px 0; }
 }
 .card .num { font-size: 13px; font-weight: 700; letter-spacing: .06em; color: var(--olive); }
 .card h3 { margin: 8px 0 10px; font-size: 20px; font-weight: 700; letter-spacing: -.015em; }
-.card p { font-size: 15px; color: var(--muted); }
+.card p { font-size: 15px; color: var(--muted); text-wrap: pretty; }
 
 /* ---------- Home news list ---------- */
 .news-list { list-style: none; }
