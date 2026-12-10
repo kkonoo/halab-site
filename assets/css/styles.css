@@ -128,33 +128,35 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
   font-size: 15.5px; font-weight: 600;
   transition: background .15s, filter .15s, border-color .15s;
 }
-.btn-primary { background: var(--lime); color: #1E1530; }
-.btn-primary:hover { filter: brightness(1.06); }
-.btn-ghost { border: 1px solid rgba(255, 255, 255, .35); color: #fff; }
-.btn-ghost:hover { background: rgba(255, 255, 255, .08); }
+.btn-primary { background: var(--accent); color: var(--on-accent); }
+.btn-primary:hover { filter: brightness(1.08); }
+.btn-ghost { border: 1px solid var(--accent); color: var(--accent); }
+.btn-ghost:hover { background: rgba(75, 44, 127, .06); }
 .btn-solid { background: var(--accent); color: var(--on-accent); }
 .btn-solid:hover { filter: brightness(1.08); }
 
 /* ---------- Home hero ---------- */
 .hero {
-  position: relative; overflow: hidden; color: #fff;
+  position: relative; overflow: hidden; color: var(--text);
   padding: 96px 0 104px;
-  background:
-    linear-gradient(160deg, var(--deep) 0%, var(--deep-2) 55%, var(--deep) 100%);
+  background: var(--accent-soft);
 }
 .hero-art {
   position: absolute; top: 0; right: 0; width: min(64%, 980px); height: 100%;
   object-fit: cover; pointer-events: none;
 }
 .hero .wrap { position: relative; }
-.eyebrow { display: block; margin: 0 0 14px; font-size: 14px; font-weight: 700; letter-spacing: .02em; color: var(--lime); }
+.hero-art.on-dark { display: none; }
+html[data-theme="dark"] .hero-art.on-light { display: none; }
+html[data-theme="dark"] .hero-art.on-dark { display: block; }
+.eyebrow { display: block; margin: 0 0 14px; font-size: 14px; font-weight: 700; letter-spacing: .02em; color: var(--accent); }
 .hero h1 {
   max-width: 15em; margin-bottom: 20px;
   font-size: clamp(32px, 4.6vw, 54px); font-weight: 700; line-height: 1.2; letter-spacing: -.03em;
 }
-.hero h1 em { font-style: normal; color: var(--lime); }
+.hero h1 em { font-style: normal; color: var(--accent); }
 .page-head h1 em { font-style: normal; color: var(--accent); }
-.lead { max-width: 36em; font-size: clamp(16px, 1.6vw, 18.5px); line-height: 1.7; color: rgba(255, 255, 255, .78); }
+.lead { max-width: 36em; font-size: clamp(16px, 1.6vw, 18.5px); line-height: 1.7; color: var(--muted); }
 .hero-cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 32px; }
 
 /* ---------- Sub-page head: tinted color band, title left, sub tabs right ---------- */
