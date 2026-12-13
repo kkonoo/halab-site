@@ -4,6 +4,901 @@
    ============================================================ */
 window.CARDNEWS = [
   {
+    "date": "2026-12-13",
+    "count": 32,
+    "papers": [
+      {
+        "title": "Ancestry bias in variant effect predictors.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43167361/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43167361/",
+        "doi": "https://doi.org/10.1038/s41588-026-02873-8",
+        "journal": "Nature genetics",
+        "year": "2026",
+        "author": "Pathak AK",
+        "rating": 4,
+        "emoji": "🧬",
+        "domain": "유전학·GWAS",
+        "what_they_did": [
+          "55개 missense VEP의 점수 분포를 14개 ancestry 그룹의 변이에서 비교함",
+          "임상·인구 변이 데이터로 학습한 VEP와 그러지 않은 VEP를 대조함",
+          "ancestry 대표성 차이와 예측 편향의 관계를 조사함"
+        ],
+        "concepts": [
+          "cross-ancestry-transferability"
+        ],
+        "tldr": "55개 missense variant effect predictor를 14개 ancestry 그룹에서 평가해, 다수가 비유럽계에서 damaging 비율을 더 높게 예측하는 ancestry bias를 보임.",
+        "question": "VEP의 출력이 ancestry에 따라 체계적으로 달라지는가?",
+        "key_result": "일부 VEP는 과소대표 집단에서 damaging 비율을 뚜렷하게 높게 예측함. 임상·인구 변이에 노출되지 않고 개발된 VEP는 집단 간 병원성 부담이 더 일정했음. 편향은 변이 자원의 ancestry 대표성 차이와 일치했음.",
+        "why_for_us": "변이 우선순위화와 fine-mapping 후 기능 주석에 VEP를 쓸 때 cross-ancestry 편향을 고려해야 함.",
+        "limitations": "",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Genome-wide analyses identify 147 loci associated with obstructive sleep apnea.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43167359/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43167359/",
+        "doi": "https://doi.org/10.1038/s41588-026-02881-8",
+        "journal": "Nature genetics",
+        "year": "2026",
+        "author": "García-Marín LM",
+        "rating": 4,
+        "emoji": "🧬",
+        "domain": "유전학·GWAS",
+        "what_they_did": [
+          "5개국 European-ancestry 데이터로 OSA GWAS 메타분석 수행",
+          "African-ancestry 메타분석을 별도로 수행(사례 46,834명, 대조 149,192명)",
+          "공간 분해 유전자 enrichment 분석으로 관련 신경 회로를 탐색",
+          "PRS로 임상 OSA, Fitbit 수면 특성, 증상 기반 OSA 위험과 코골이를 예측",
+          "인과 관계를 추정하는 분석(MR 계열로 추정)을 수행"
+        ],
+        "concepts": [
+          "cross-ancestry-transferability",
+          "credible-set"
+        ],
+        "tldr": "European-ancestry OSA GWAS 메타분석(사례 232,292명, 대조 1,259,390명)에서 147개 locus를 찾음. SNP heritability는 16%였고, 시냅스 기능과 corticothalamic 회로가 관여함을 시사함.",
+        "question": "OSA의 유전적 구성은 무엇이며 BMI와 공유되는 효과를 넘어서는 신경생물학적 경로가 있는가?",
+        "key_result": "European-ancestry에서 147개 독립 locus와 SNP heritability 16%를 확인함. African-ancestry에서는 6개 locus를 찾음. enrichment는 GABA성·글루탐산성 신호와 세포골격 재구성에 나타남. ADHD, 우울증, 만성 통증, BMI, 조현병과 인과 가능성이 있는 관계가 추정됨.",
+        "why_for_us": "대규모 GWAS, heritability, PRS의 다계통 이식성, 인과 추론을 함께 다루고, neuro 질환(MDD, SCZ)과의 유전적 연결도 포함함.",
+        "limitations": "초록에 명시 없음. 인과 관계는 'putative'로 표현됨.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Collateral mutagenesis funnels varied DNA damage types into signature SBS5.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43161489/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43161489/",
+        "doi": "https://doi.org/10.1038/s41586-026-11407-5",
+        "journal": "Nature",
+        "year": "2026",
+        "author": "Spisak N",
+        "rating": 3,
+        "emoji": "🧬",
+        "domain": "유전학·GWAS",
+        "what_they_did": [
+          "돌연변이가 손상 종류, 복제 오류, 수리 기전의 합산 결과라는 전제에서 출발함",
+          "SBS5가 분열하지 않는 신경세포와 남녀 생식계열에서 모두 관찰된다는 점을 문제로 제시함"
+        ],
+        "concepts": [
+          "aging-genetics",
+          "cancer-evolution-single-cell",
+          "de-novo-variants"
+        ],
+        "tldr": "여러 세포 유형과 생식계열에서 공통으로 나타나는 체세포 돌연변이 서명 SBS5가 서로 다른 DNA 손상 유형이 모여서 생기는 것이라는 논문. 초록이 중간에 끊겨 있어 세부 결과는 확인되지 않음.",
+        "question": "세포 유형과 변이원 노출이 다른데도 SBS5가 왜 모든 조직에서 공통으로 나타나는가?",
+        "key_result": "초록에 명시 없음. 제목상 서로 다른 DNA 손상이 부수적(collateral) 돌연변이 생성을 거쳐 SBS5로 모인다는 결론임.",
+        "why_for_us": "노화와 암 진화 연구에서 돌연변이 서명을 해석할 때 SBS5의 기원이 배경 지식으로 필요함.",
+        "limitations": "초록이 잘려 있어 방법과 데이터 규모를 알 수 없음.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Transposable element co-option drives transcription factor neofunctionalization.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43160208/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43160208/",
+        "doi": "https://doi.org/10.1016/j.cell.2026.11.011",
+        "journal": "Cell",
+        "year": "2026",
+        "author": "Rosspopoff O",
+        "rating": 3,
+        "emoji": "🧬",
+        "domain": "유전학·GWAS",
+        "what_they_did": [
+          "일부 KZFP에 있는 DUF3669 도메인의 기원을 L1 TE 조각으로 추적함",
+          "도메인이 삼량체화, foci 형성, RNA 연관 특성을 만드는지 조사함",
+          "인간 배아줄기세포에서 TE 유래 도메인이 게놈 결합과 계통 특이 활성에 미치는 영향을 분석함"
+        ],
+        "concepts": [
+          "cis-regulatory-element-mapping",
+          "chip-seq"
+        ],
+        "tldr": "KRAB zinc-finger protein(KZFP)의 DUF3669 도메인이 LINE-1(L1) 전이인자 조각의 co-option에서 유래했음을 보인 논문. 이 도메인이 KZFP의 기능을 새롭게 바꿈.",
+        "question": "유전자 중복과 도메인 획득은 전사인자(TF)의 기능과 진화에 어떤 영향을 주는가?",
+        "key_result": "DUF3669는 L1 조상 단백질처럼 KZFP 삼량체화와 foci 형성을 촉진하고 RNA 연관 특성을 부여함. 이 도메인은 hESC에서 TF의 게놈 recruitment와 계통 지정 활성에 영향을 줌.",
+        "why_for_us": "HERV·TE와 후성유전 조절 아이디어에 TE 유래 TF 도메인이 조절망을 바꾸는 사례로 참고할 수 있음.",
+        "limitations": "초록 기준으로 hESC 모델에 한정됨. 질환 연관성은 다루지 않음.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Rare variant analyses identify coronary artery disease susceptibility genes and suggest HEATR5A and IFIH1 as therapeutic targets.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43149782/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43149782/",
+        "doi": "https://doi.org/10.1038/s41588-026-02840-3",
+        "journal": "Nature genetics",
+        "year": "2026",
+        "author": "Helgadottir A",
+        "rating": 3,
+        "emoji": "🧬",
+        "domain": "유전학·GWAS",
+        "what_they_did": [
+          "희귀 LoF 변이의 유전자 단위 burden test를 수행함",
+          "개별 missense 변이의 CAD 연관을 검정함",
+          "대규모 유럽계 사례-대조군 자료를 사용함"
+        ],
+        "concepts": [
+          "autoinflammatory-interferonopathies"
+        ],
+        "tldr": "CAD 사례 최대 272,007명과 대조군 1,519,081명(유럽계)에서 희귀 LoF burden과 missense 변이를 분석해 새 감수성 유전자를 찾고 HEATR5A와 IFIH1을 치료 표적으로 제시함.",
+        "question": "희귀 predicted LoF 변이와 missense 변이는 CAD의 어떤 유전자와 치료 표적을 드러내는가?",
+        "key_result": "LoF burden test에서 새 CAD 연관 3개를 찾았고 그중 하나가 TTN임(OR=1.53, P=6.7×10 이하 지수는 초록 잘림). HEATR5A와 IFIH1이 치료 표적 후보로 제안됨.",
+        "why_for_us": "희귀변이 burden 분석과 대규모 coding 변이 기반 표적 발굴의 사례로 유용함. IFIH1은 interferon 신호 관련 유전자라 자가면역·자가염증 연구와도 연결됨.",
+        "limitations": "초록이 잘려 나머지 결과 수치를 확인할 수 없음. 비유럽계 일반화 가능성은 초록에 명시 없음.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "MeCP2-dependent genome-lamina reorganization precedes long gene activation during mouse corticogenesis.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43161456/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43161456/",
+        "doi": "https://doi.org/10.1038/s41588-026-02817-2",
+        "journal": "Nature genetics",
+        "year": "2026",
+        "author": "Rullens PMJ",
+        "rating": 3,
+        "emoji": "🧫",
+        "domain": "후성유전·크로마틴",
+        "what_they_did": [
+          "in utero electroporation과 scDam&T-seq를 결합해 genome-lamina 접촉과 전사체를 단일세포에서 동시 프로파일링함",
+          "긴 유전자(≥100 kb)에서 lamina 분리와 전사 활성화의 시간 순서를 비교함",
+          "MeCP2 결합과 교란 실험으로 MeCP2의 역할을 검증함"
+        ],
+        "concepts": [
+          "3d-genome-organization",
+          "chromatin-accessibility"
+        ],
+        "tldr": "scDam&T-seq로 마우스 피질 발생 중 핵막(lamina)-게놈 접촉과 전사체를 단일세포에서 함께 측정한 Nature Genetics 2026 논문. MeCP2가 긴 신경 유전자의 lamina 분리를 매개함.",
+        "question": "피질 발생에서 핵 lamina와의 상호작용이 유전자 발현을 어떻게 조율하는가.",
+        "key_result": "genome-lamina 재편이 긴 신경 유전자(≥100 kb)에 치우쳐 나타나고, 이 유전자는 자폐 스펙트럼 장애 등 신경발달장애와 연관됨. lamina 분리는 전사 활성화보다 먼저 일어나며, MeCP2가 분리 전에 lamina에서 이 유전자에 결합함. MeCP2를 교란하면 재배치와 신경발생이 손상됨.",
+        "why_for_us": "ASD 연관 긴 유전자의 조절 기전을 3D 게놈과 단일세포 멀티오믹스 관점에서 보여 주어, 비코딩 변이와 조절 해석에 참고가 됨.",
+        "limitations": "마우스 배아 피질 데이터이고 사람 조직 검증은 초록에 명시 없음.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Limb cell-fate commissioning is guided by widespread coordinated genome detachment from the nuclear lamina.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43161455/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43161455/",
+        "doi": "https://doi.org/10.1038/s41588-026-02818-1",
+        "journal": "Nature genetics",
+        "year": "2026",
+        "author": "Chudzik K",
+        "rating": 3,
+        "emoji": "🧫",
+        "domain": "후성유전·크로마틴",
+        "what_they_did": [
+          "단일세포에서 lamina-associated domain과 전사를 동시에 추적하는 형질전환 마우스 플랫폼을 개발함",
+          "초기 사지 전구세포에서 lamina 분리와 chromatin 개방, 전사인자 결합 부위를 비교함",
+          "TAD 경계가 lamina 분리 확산을 막는지 분석함"
+        ],
+        "concepts": [
+          "3d-genome-organization",
+          "chromatin-accessibility",
+          "cis-regulatory-element-mapping"
+        ],
+        "tldr": "사지 발생에서 수백 개 유전자 조절 도메인이 핵 lamina에서 동시에 분리되어 이후 세포 운명 유전자 활성화를 준비시킨다는 Nature Genetics 2026 논문.",
+        "question": "핵 곳곳에 흩어진 많은 유전자의 발현 프로그램이 공간적으로 어떻게 조율되는가.",
+        "key_result": "초기 사지 전구세포에서 수백 개 유전자 조절 도메인이 동시에 lamina를 벗어나며, 이는 핵심 전사인자 결합 부위의 chromatin 개방과 겹침. lamina 분리는 계통 특이적 유전자 활성화보다 먼저 일어나고, TAD 경계가 이웃 영역으로의 확산을 막음.",
+        "why_for_us": "3D 게놈 구조와 chromatin 접근성, 발현을 단일세포 수준에서 통합하는 방법의 사례임.",
+        "limitations": "마우스 사지 발생 모델에 한정되고, 질환과의 직접 연결은 초록에 명시 없음.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Molecular architecture of excitatory synapses onto parvalbumin inhibitory interneurons.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43160212/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43160212/",
+        "doi": "https://doi.org/10.1016/j.neuron.2026.11.005",
+        "journal": "Neuron",
+        "year": "2026",
+        "author": "Zeng M",
+        "rating": 3,
+        "emoji": "🧪",
+        "domain": "단백체",
+        "what_they_did": [
+          "세포 유형 특이적 proximity labeling과 정량 단백체학을 결합함",
+          "expansion microscopy와 전기생리학으로 구조와 기능을 검증함",
+          "PV-IN과 pyramidal 뉴런의 흥분성 시냅스를 비교함"
+        ],
+        "concepts": [
+          "brain-cell-type-vocabulary",
+          "brain-cell-atlas"
+        ],
+        "tldr": "세포 유형 특이적 proximity labeling과 정량 단백체학으로 parvalbumin 억제 뉴런(PV-IN)에 닿는 흥분성 시냅스의 분자 구성을 pyramidal 뉴런과 비교한 Neuron 2026 논문.",
+        "question": "소수 뉴런 아형에 닿는 시냅스는 분자 구성과 구조가 어떻게 다른가.",
+        "key_result": "PV-IN 시냅스에서 고유 구성요소, 특정 family 구성원, 다른 단백질 isoform, 비전형적 수용체 분포를 확인함. 이 맞춤형 구성이 PV-IN 고유의 구조적·기능적 특성을 만들고 뇌 항상성에 필수적임.",
+        "why_for_us": "뇌 세포 유형별 단백체 해상도를 얻는 전략이며, 신경질환 유전자를 세포 유형 맥락에서 해석하는 데 참고됨.",
+        "limitations": "마우스 뇌 데이터이고 질환 연관 분석은 초록에 명시 없음.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Distinct Gut Viral Alterations as Biomarkers for Colorectal Cancer Diagnosis.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43172368/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43172368/",
+        "doi": "https://doi.org/10.1053/j.gastro.2026.11.021",
+        "journal": "Gastroenterology",
+        "year": "2026",
+        "author": "Ding Y",
+        "rating": 3,
+        "emoji": "🦠",
+        "domain": "마이크로바이옴",
+        "what_they_did": [
+          "CRC 11명과 건강 대조 10명의 분변을 VLP 농축 후 초심층 long-read 시퀀싱함",
+          "viral genome 22,751개를 조립했고 그중 5,204개가 신규임",
+          "phage-host 예측과 virulence 유전자 밀도를 비교함",
+          "random forest로 biomarker를 선택하고 in-house 419명, 외부 554명 코호트에서 검증함"
+        ],
+        "concepts": [
+          "compositional-data-analysis"
+        ],
+        "tldr": "VLP 농축 PacBio long-read 시퀀싱으로 장내 바이러스 게놈 22,751개를 조립하고, 19개 viral biomarker와 나이로 CRC 진단 분류기를 만듦.",
+        "question": "장내 virome이 CRC에서 어떻게 달라지고, 비침습 진단 biomarker로 쓸 수 있는가?",
+        "key_result": "19개 viral biomarker와 나이를 쓴 분류기의 AUC는 테스트 코호트에서 90.9%였고 4개 독립 검증 코호트에서 72.6~85.2%였음. CRC 유래 viral genome은 virulence 유전자 밀도가 더 높았음(P=.02).",
+        "why_for_us": "CRC 도메인에서 metagenomics 기반 biomarker 개발과 virome 참조 자원 확장의 사례임.",
+        "limitations": "long-read 발견 코호트가 21명으로 작음. 진단 성능은 외부 코호트에서 편차가 큼.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Body-brain communication across the microbiota-gut-brain axis.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43155119/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43155119/",
+        "doi": "https://doi.org/10.1038/s41583-026-01106-5",
+        "journal": "Nature reviews. Neuroscience",
+        "year": "2026",
+        "author": "Venkatesh S",
+        "rating": 3,
+        "emoji": "🦠",
+        "domain": "마이크로바이옴",
+        "what_they_did": [
+          "SCFA, 2차 담즙산, 방향족 아미노산 대사체, N-acylamide 등 미생물 대사체가 수용체를 활성화하는 경로를 정리함",
+          "세균 세포외 소포의 전달 역할을 정리함",
+          "시상하부·habenula·insula 회로를 통한 뇌-장 방향 조절을 정리함"
+        ],
+        "concepts": [
+          "brain-body-immune-circuits",
+          "circulating-factors-brain"
+        ],
+        "tldr": "장내 미생물-장-뇌 축을 대사·신경·내분비·면역 경로가 통합된 양방향 네트워크로 정리한 리뷰.",
+        "question": "미생물 신호와 뇌 신호는 어떤 경로로 서로 소통하며 행동과 면역·대사 항상성에 영향을 주는가?",
+        "key_result": "미생물 대사체가 장벽 투과성, 장 호르몬 분비, 감각 구심성 활동, HPA 축 반응성을 바꿔 신경발달·행동·불안·인지에 영향을 줌. 반대로 뇌에서 장으로 가는 자율신경·신경내분비·일주기 경로가 장 면역·대사와 미생물 군집 조성을 조절함.",
+        "why_for_us": "미생물 대사체와 신경정신질환(MDD, ASD, AD, PD)을 연결하는 메타게노믹스·대사체학 해석의 배경으로 유용함.",
+        "limitations": "리뷰이므로 새로운 데이터는 없음. 인간 인과성 근거 수준은 초록에 명시 없음.",
+        "reuse": "",
+        "next_step": "미생물 생합성 유전자, 숙주 수용체, 신경 회로를 규명하는 것이 향후 과제로 제시됨."
+      },
+      {
+        "title": "Genetic determinants of Epstein-Barr virus persistence and multiple sclerosis converge in infected memory B cells.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43171443/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43171443/",
+        "doi": "https://doi.org/10.1126/sciimmunol.aei0178",
+        "journal": "Science immunology",
+        "year": "2026",
+        "author": "Yasumizu Y",
+        "rating": 4,
+        "emoji": "🛡️",
+        "domain": "자가면역",
+        "what_they_did": [
+          "EBV DNA positivity에 대한 cross-ancestry GWAS를 수행함",
+          "초록이 잘려 있어 이후 분석 방법은 확인 불가"
+        ],
+        "concepts": [
+          "b-cell-tolerance-autoreactivity"
+        ],
+        "tldr": "EBV DNA positivity의 cross-ancestry GWAS로 EBV 지속 감염의 유전 결정 요인과 MS 유전 요인이 감염된 memory B cell에서 수렴함을 보임.",
+        "question": "숙주 유전이 EBV 활동과 다발성경화증(MS)을 어떻게 연결하는가?",
+        "key_result": "초록이 잘려 있어 구체 수치는 확인 불가. 제목상 EBV 지속성과 MS의 유전 요인이 감염된 memory B cell에서 수렴함.",
+        "why_for_us": "자가면역 도메인에서 B cell과 바이러스 감염의 유전학적 연결을 다루며, HLA·B cell 연구와 GWAS 해석에 참고가 됨.",
+        "limitations": "초록이 불완전해 세부 평가 불가.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Plasma cell identity escape is associated with resistance to anti-BCMA T cell-redirecting therapy in multiple myeloma.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43155175/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43155175/",
+        "doi": "https://doi.org/10.1038/s41588-026-02869-4",
+        "journal": "Nature genetics",
+        "year": "2026",
+        "author": "Maura F",
+        "rating": 4,
+        "emoji": "🎗️",
+        "domain": "암",
+        "what_they_did": [
+          "항BCMA CAR-T 또는 TCE를 받은 환자 102명의 골수종세포에서 전장 유전체 시퀀싱(WGS)을 수행함",
+          "환자 16명을 대상으로 단일세포 RNA 시퀀싱을 수행함",
+          "마우스 모델로 증식성·계통 이탈 상태로의 진화를 기능적으로 검증함"
+        ],
+        "concepts": [
+          "cancer-evolution-single-cell",
+          "cancer-immune-escape-hla"
+        ],
+        "tldr": "항BCMA CAR-T·TCE 치료에 대한 다발골수종의 일차 내성이 형질세포 정체성 소실('plasma cell identity escape')과 연관됨을 WGS와 scRNA-seq로 보인 연구.",
+        "question": "항BCMA T 세포 재지향 치료에 대한 다발골수종의 일차 내성은 어떤 세포·분자 기전으로 생기는가?",
+        "key_result": "치료 반응이 나쁜 환자는 TP53 변이 같은 높은 유전체 복잡성과 형질세포 정체성 조절 유전자의 변이를 보였음. CAR-T 비반응자의 골수종세포는 증식 신호가 높고 BCMA(TNFRSF17) 발현과 형질세포 프로그램이 낮았으며, 이는 CD8 T 세포의 활성화·exhaustion 증가와 상관됨.",
+        "why_for_us": "세포 면역치료 내성, T 세포 exhaustion, 단일세포 기반 종양 진화를 함께 다루어 암 면역 주제와 직접 연결됨.",
+        "limitations": "scRNA-seq가 16명으로 적음. 초록에 외부 코호트 검증은 명시 없음.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "CD8",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43154145/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43154145/",
+        "doi": "https://doi.org/10.1016/j.immuni.2026.11.003",
+        "journal": "Immunity",
+        "year": "2026",
+        "author": "Mangani D",
+        "rating": 4,
+        "emoji": "🎗️",
+        "domain": "암",
+        "what_they_did": [
+          "time-resolved 단일세포 RNA 시퀀싱으로 흑색종 면역 지형을 종단적으로 분석함",
+          "종양 침윤 면역세포의 abundance, 유전자 발현, 경로 활성 변화를 평가함"
+        ],
+        "concepts": [
+          "cancer-immunity-cycle",
+          "differential-abundance"
+        ],
+        "tldr": "시간 분해 단일세포 전사체로 흑색종 진행에 따라 변하는 종양 면역 환경을 추적한 연구.",
+        "question": "종양 진행에 따라 TME의 면역세포 조성과 유전자 발현, 경로 활성은 어떻게 변하는가?",
+        "key_result": "침윤 면역세포의 abundance, 발현, 경로 활성이 변한다는 점이 관찰됨. CD8 T 세포 관련 세부 결과는 초록이 잘려 있어 명시 없음.",
+        "why_for_us": "T cell exhaustion과 TME의 시간적 동역학을 단일세포 수준으로 다루므로 랩의 암 면역 관심사와 직접 맞닿음.",
+        "limitations": "초록이 잘려 구체적 결과와 모델 종류를 확인할 수 없음. 마우스 모델 여부도 초록에 명시 없음.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Dynamic optimization of extrachromosomal DNA copy number promotes tumor growth.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43167360/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43167360/",
+        "doi": "https://doi.org/10.1038/s41588-026-02879-2",
+        "journal": "Nature genetics",
+        "year": "2026",
+        "author": "Gnanasekar A",
+        "rating": 3,
+        "emoji": "🎗️",
+        "domain": "암",
+        "what_they_did": [
+          "단일세포 multiomics 시퀀싱과 현미경으로 copy number와 발현 프로그램을 연결함",
+          "live-cell lineage tracking으로 copy number 이질성이 생기는 속도와 분열 시점을 측정함",
+          "CHK1 억제 약물 압력 하의 선택을 관찰함",
+          "in vivo에서 종양 형성능을 비교함"
+        ],
+        "concepts": [
+          "cancer-evolution-single-cell"
+        ],
+        "tldr": "단일세포 multiomics와 live-cell 추적으로 ecDNA copy number 이질성이 유전자 발현 프로그램으로 전달되며, 중간 copy number가 증식 적합도를 최대화함을 보임.",
+        "question": "ecDNA copy number 이질성은 어떻게 기능적 이질성이 되고 종양 성장에 영향을 주는가?",
+        "key_result": "ecDNA copy number 이질성은 몇 번의 세포 분열 안에 생김. 기저 상태에서는 중간 copy number가 증식 적합도를 최대화했고 CHK1 억제에서는 낮은 copy number 세포가 선택됨. 새 최적 copy number로의 이동은 in vivo 종양 형성능을 높였음.",
+        "why_for_us": "cancer evolution과 single-cell multiomics 해석의 참고 사례임.",
+        "limitations": "",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43165659/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43165659/",
+        "doi": "https://doi.org/10.1126/science.aed1271",
+        "journal": "Science (New York, N.Y.)",
+        "year": "2026",
+        "author": "Yang X",
+        "rating": 3,
+        "emoji": "🎗️",
+        "domain": "암",
+        "what_they_did": [
+          "다중 시냅스 추적(multisynaptic tracing)과 전뇌·전신 투명화(clearing)를 결합함",
+          "BRCA1-associated protein 1(BAP1)과 관련된 종양에서 뇌로 이어지는 순행성(anterograde) 회로를 기술함"
+        ],
+        "concepts": [
+          "brain-body-immune-circuits"
+        ],
+        "tldr": "종양이 뇌간 회로를 통해 교감신경 출력을 높이고 골수성 조혈(myelopoiesis)을 촉진한다는 Science 논문. 종양이 전신 자율신경 항상성을 바꾸는 경로를 보임.",
+        "question": "종양은 어떤 신경 회로를 거쳐 자율신경·내분비 항상성을 깨뜨리고 전신 면역(골수성 세포 생성)에 영향을 주는가?",
+        "key_result": "종양에서 뇌간으로 가는 회로가 교감신경 출력과 myelopoiesis를 유도함. 세부 수치는 초록이 잘려 있어 확인되지 않음.",
+        "why_for_us": "종양미세환경과 전신 면역(골수 유래 세포)이 신경 회로로 조절된다는 점에서 cancer immunology와 brain-body 면역 회로 주제에 연결됨.",
+        "limitations": "초록이 중간에 끊겨 있어 종양 종류, 모델, 인간 데이터 검증 여부가 초록에 명시 없음.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Paralogue screens reveal RNF19A-RNF19B as redundant suppressors of tumour immunity.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43161483/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43161483/",
+        "doi": "https://doi.org/10.1038/s41586-026-11404-8",
+        "journal": "Nature",
+        "year": "2026",
+        "author": "Jiang A",
+        "rating": 3,
+        "emoji": "🎗️",
+        "domain": "암",
+        "what_they_did": [
+          "paralogue 쌍을 대상으로 CRISPR screen을 수행함",
+          "단일 유전자 제거로는 표현형이 나타나지 않는 문제를 해결하려 함"
+        ],
+        "concepts": [
+          "cancer-immunity-cycle",
+          "cancer-immune-escape-hla",
+          "crispr-enhancer-mapping"
+        ],
+        "tldr": "paralogue를 함께 제거하는 CRISPR screen으로 RNF19A와 RNF19B가 서로 중복되어 종양 면역을 억제함을 밝힌 논문. 초록이 잘려 있음.",
+        "question": "유전적 중복성 때문에 가려진 종양 면역 조절 유전자를 paralogue 동시 교란으로 찾을 수 있는가?",
+        "key_result": "RNF19A-RNF19B가 중복된 종양 면역 억제자로 식별됨.",
+        "why_for_us": "종양 면역 치료 표적 발굴과 면역 회피 기전 연구의 참고 자료임.",
+        "limitations": "초록이 잘려 있어 모델과 효과 크기를 알 수 없음.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Phosphatidylethanolamine lipids secreted by CD8",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43161482/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43161482/",
+        "doi": "https://doi.org/10.1038/s41586-026-11400-y",
+        "journal": "Nature",
+        "year": "2026",
+        "author": "Cheng Z",
+        "rating": 3,
+        "emoji": "🎗️",
+        "domain": "암",
+        "what_they_did": [
+          "T 세포 면역 연구가 단백질 인자에 치우쳐 있다는 점을 문제로 제시함"
+        ],
+        "concepts": [
+          "cancer-immunity-cycle",
+          "antibody-fc-effector-functions"
+        ],
+        "tldr": "CD8 T 세포가 분비하는 phosphatidylethanolamine 지질이 단백질 인자 외의 면역 매개체로 작용함을 다룬 논문. 초록이 잘려 있어 세부 내용은 확인되지 않음.",
+        "question": "perforin이나 granzyme 같은 단백질 외에 CD8 T 세포가 분비하는 지질이 면역 기능을 매개하는가?",
+        "key_result": "초록에 명시 없음. 제목상 CD8 T 세포가 분비하는 PE 지질이 효과를 매개함.",
+        "why_for_us": "T 세포 기능과 지질 대사를 함께 보는 면역치료 연구의 참고 자료임.",
+        "limitations": "초록이 잘려 있어 암 모델 여부와 기전을 알 수 없음.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Lipid kinase PI5P4Kγ suppresses dendritic cell-driven anti-tumour immunity.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43161471/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43161471/",
+        "doi": "https://doi.org/10.1038/s41586-026-11130-1",
+        "journal": "Nature",
+        "year": "2026",
+        "author": "Dixon KO",
+        "rating": 3,
+        "emoji": "🎗️",
+        "domain": "암",
+        "what_they_did": [
+          "DC 특이적으로 Pip4k2c를 결손시킨 마우스를 제작함",
+          "PI5P4Kγ만 선택적으로 분해하는 저분자 degrader를 개발함",
+          "종양 내 DC 빈도와 CD4·CD8 effector T 세포 기능을 평가함"
+        ],
+        "concepts": [
+          "cancer-immunity-cycle",
+          "antigen-processing-presentation"
+        ],
+        "tldr": "지질 키나아제 PI5P4Kγ(Pip4k2c)가 수지상세포(DC)의 항종양 면역을 억제함을 보인 Nature 2026 논문. 선택적 degrader로 종양 성장도 지연시킴.",
+        "question": "phosphoinositide 신호 중 PI5P4Kγ는 종양 면역에서 어떤 역할을 하는가.",
+        "key_result": "DC에서 Pip4k2c를 결손시키면 종양 부담이 유의하게 줄고, 종양 내 DC 빈도와 기능적 CD4·CD8 effector T 세포가 늘어남. degrader 처리만으로도 종양 성장이 지연되고 항종양 면역이 강화됨.",
+        "why_for_us": "종양 미세환경에서 DC가 T 세포 반응을 조절하는 경로를 보여 주어 cancer immunology 관점의 표적 후보가 됨.",
+        "limitations": "마우스 모델 결과이고 사람 종양에서의 검증은 초록에 명시 없음.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43158512/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43158512/",
+        "doi": "https://doi.org/10.1056/NEJMoa2611997",
+        "journal": "The New England journal of medicine",
+        "year": "2026",
+        "author": "Fan L",
+        "rating": 3,
+        "emoji": "🎗️",
+        "domain": "암",
+        "what_they_did": [
+          "중국 71개 기관에서 537명(ADC 267명, 화학요법 270명)을 1:1로 무작위 배정함",
+          "1차 평가변수는 BICR 평가 PFS와 OS이며 첫 중간분석을 보고함"
+        ],
+        "concepts": [],
+        "tldr": "미치료 진행성 TNBC에서 TROP2 표적 ADC인 sacituzumab tirumotecan이 항암화학요법보다 PFS를 늘린 phase 3 시험.",
+        "question": "TROP2 표적 ADC가 미치료 진행성 삼중음성유방암(TNBC)의 1차 치료로 화학요법보다 나은가?",
+        "key_result": "중앙 추적 13.2개월에서 중앙 PFS가 12.1개월 대 6.0개월(HR 0.41, 95% CI 0.32~0.52, P<0.001)이었음. 3등급 이상 이상반응은 53.6% 대 56.3%였고, OS는 아직 미성숙함.",
+        "why_for_us": "BRCA 및 TROP2 관련 프로젝트에서 TROP2 ADC의 임상 근거로 인용할 수 있음.",
+        "limitations": "OS 데이터가 미성숙한 중간분석임. 대상이 사실상 PD-L1 CPS 10 미만 환자(99.8%)이고 중국 내 시험임. 오픈라벨 설계임.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Trastuzumab Deruxtecan for Active Brain Metastases in HER2-Low Metastatic Breast Cancer: A Multicenter Phase II Trial.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43158273/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43158273/",
+        "doi": "https://doi.org/10.1200/JCO-26-01863",
+        "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+        "year": "2026",
+        "author": "Marhold M",
+        "rating": 3,
+        "emoji": "🎗️",
+        "domain": "암",
+        "what_they_did": [
+          "활동성 뇌전이를 가진 HER2-low 유방암 28명(luminal 19명, TNBC 9명)에게 T-DXd 5.4 mg/kg을 3주마다 투여함",
+          "RANO-BM 기준 두개내 ORR을 1차 평가변수로 삼음(기준값 29.6% 이상)"
+        ],
+        "concepts": [],
+        "tldr": "HER2-low 유방암의 활동성 뇌전이에서 trastuzumab deruxtecan(T-DXd)의 두개내 반응을 본 단일군 phase II(TUXEDO-4).",
+        "question": "T-DXd는 HER2-low 유방암 뇌전이 환자에서 의미 있는 두개내 활성을 보이는가?",
+        "key_result": "두개내 반응이 11/28명(39.3%)에서 나타나 1차 평가변수를 충족함. luminal 42.1%, TNBC 33.3%였고, TNBC 반응자 3명 중 2명은 이전에 sacituzumab govitecan을 받았음.",
+        "why_for_us": "유방암 뇌전이 프로젝트에서 치료 맥락과 ADC 반응 근거로 참고할 수 있음.",
+        "limitations": "n=28의 단일군 시험이고 추적이 짧음(중앙 10.8개월). TNBC는 9명뿐임.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Neuronal STRIP1 links stress to tumor immune evasion via meningeal lymphatics.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43148564/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43148564/",
+        "doi": "https://doi.org/10.1016/j.cell.2026.11.018",
+        "journal": "Cell",
+        "year": "2026",
+        "author": "Cao Z",
+        "rating": 3,
+        "emoji": "🎗️",
+        "domain": "암",
+        "what_they_did": [
+          "마우스에서 locus coeruleus noradrenergic 신경세포 → β2-adrenergic receptor → TMED10 매개 비전통적 분비 경로로 피질 glutamatergic 신경세포가 STRIP1을 분비함을 규명함",
+          "meningeal lymphatic vessels가 STRIP1을 순환계와 종양 미세환경으로 운반함을 보임",
+          "STRIP1이 종양세포의 CD44-TM4SF1 복합체에 결합해 SRC-STAT3 신호와 PD-L1 발현을 활성화함을 확인함",
+          "이 축을 차단하고 PD-1 차단과 병용해 저항성 종양을 제거하는 효과를 평가함",
+          "환자 혈청 STRIP1과 예후·재발의 관계를 분석함"
+        ],
+        "concepts": [
+          "brain-body-immune-circuits",
+          "cancer-immune-escape-hla",
+          "cancer-immunity-cycle",
+          "cytokine-signaling-networks"
+        ],
+        "tldr": "스트레스가 뇌의 noradrenergic 신경세포를 활성화해 STRIP1을 분비시키고, 이것이 meningeal lymphatics를 거쳐 종양의 PD-L1을 올려 면역 회피를 일으킨다는 마우스·환자 연구.",
+        "question": "만성 스트레스는 어떤 뇌-신체 경로로 종양의 면역 회피를 촉진하는가?",
+        "key_result": "이 축을 차단하면 스트레스로 빨라진 종양 성장이 멈추고 PD-1 차단과 시너지를 보임. 환자에서 혈청 STRIP1이 높으면 생존이 나쁘고 재발을 따라 변하며, 뇌척수액 대 혈청 농도비가 종 사이에서 10:1 넘게 유지됨.",
+        "why_for_us": "뇌-신체 면역 회로와 PD-L1 매개 종양 면역 회피를 다루므로 cancer immunology 및 brain-body 축 관심과 맞닿음. 다만 유전체·오믹스 방법론 논문은 아님.",
+        "limitations": "초록에 명시 없음(주로 마우스 모델이며 환자 코호트 규모는 초록에 없음).",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Multi-ancestry phenotypic and genetic analyses demonstrate a pervasive role of physical activity in mental health.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43155137/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43155137/",
+        "doi": "https://doi.org/10.1038/s41380-026-03942-4",
+        "journal": "Molecular psychiatry",
+        "year": "2026",
+        "author": "Galimberti M",
+        "rating": 5,
+        "emoji": "🧠",
+        "domain": "신경",
+        "what_they_did": [
+          "다중 ancestry 표현형 분석을 수행함",
+          "유럽계 자료로 정신질환 중심 PheWAS, 전체·국소 유전 상관, PRS를 분석함",
+          "multi-trait colocalization을 수행함",
+          "양방향 Mendelian Randomization으로 인과성을 검정함",
+          "MVP와 UK Biobank 자기보고 여가 PA GWAS 메타분석 요약통계를 사용함"
+        ],
+        "concepts": [
+          "colocalization",
+          "aging-genetics"
+        ],
+        "tldr": "여가 신체활동(PA) GWAS 메타분석(N=511,310)을 이용해 PA와 여러 정신질환의 관계를 표현형과 유전 수준에서 분석함. 대부분의 정신질환에서 보호 효과가 관찰됨.",
+        "question": "신체활동은 여러 정신질환의 위험과 표현형적·유전적으로 어떻게 연결되며, 인과 방향은 어떠한가?",
+        "key_result": "거의 모든 경우에 PA는 정신질환 형질과 음의 연관을 보였음. 대상은 ADHD, 불안, MDD, PTSD, 대마·아편계 사용장애, 흡연 형질이었음. 18개 locus에서 PA와 정신질환 형질이 colocalize했고, 가장 높은 posterior probability는 PA와 MDD가 공유한 PDIA6 rs1734338이었음.",
+        "why_for_us": "MDD를 포함한 정신질환에 대해 유전 상관, PRS, MR, colocalization을 한 번에 엮은 분석 틀이어서 랩의 통계유전학 워크플로 참고 사례로 적합함.",
+        "limitations": "유전 분석은 유럽계에 한정됨. PA는 자기보고 여가 활동이라 측정 오차 가능성이 있음. 세부 MR 결과와 pleiotropy 처리는 초록에 명시 없음.",
+        "reuse": "multi-trait colocalization과 local genetic correlation을 결합한 설계를 다른 질환 쌍 분석에 재사용할 수 있음. 구체적 코드·데이터 공개 여부는 초록에 명시 없음.",
+        "next_step": ""
+      },
+      {
+        "title": "Comparative transcriptomics reveal molecular convergence and divergence in parkinsonian disorders.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42052893/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42052893/",
+        "doi": "https://doi.org/10.1093/brain/awag153",
+        "journal": "Brain : a journal of neurology",
+        "year": "2026",
+        "author": "Geithus S",
+        "rating": 5,
+        "emoji": "🧠",
+        "domain": "신경",
+        "what_they_did": [
+          "사후 전전두엽 977건 분석: PD 448, DLB 80, MSA 35, PSP 42, CBD 17, AD 72, 대조군 283",
+          "나이, 성별, RIN, 뇌은행, 세포 조성을 공변량으로 보정하고 질환별 DEG와 경로를 비교함",
+          "질환 간 유사도 클러스터링을 수행하고 웹 리소스 parkdb.decode-pd.org를 공개함"
+        ],
+        "concepts": [
+          "cell-type-deconvolution",
+          "count-based-deg",
+          "alpha-synuclein-proteostasis",
+          "brain-region-map"
+        ],
+        "tldr": "파킨슨증 5종과 AD, 대조군의 사후 전전두엽 bulk RNA-seq 977건을 비교한 대규모 연구. 질환 간 공통·고유 발현 패턴과 웹 리소스(ParkDB)를 제공함.",
+        "question": "파킨슨증 질환들은 전사체 수준에서 어떤 분자 과정을 공유하고, 어디서 갈라지는가?",
+        "key_result": "모든 질환에서 뉴런 전사체가 감소하고 glia 신호가 증가함. 단백질 항상성, 미토콘드리아 에너지 대사, RNA 처리, DNA 복구 경로가 파킨슨증 전반에서 하향됨. Lewy body 질환과 tauopathy가 별개 클러스터를 이루고 MSA는 중간에 위치함.",
+        "why_for_us": "PD·AD 뇌 bulk 전사체의 대규모 비교 자료이며, 세포 조성 보정 방식과 질환 간 비교 설계를 참고할 수 있음.",
+        "limitations": "bulk 전사체이고 전전두엽 한 영역만 다룸. 희소 질환(CBD, MSA)은 표본이 작음. 인과 해석은 초록에 명시 없음.",
+        "reuse": "ParkDB 웹 리소스로 유전자·경로별 질환 간 DEG를 조회할 수 있음.",
+        "next_step": ""
+      },
+      {
+        "title": "Maternal infection and inflammation are not associated with childhood autistic traits in a large population-based cohort study.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43173216/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43173216/",
+        "doi": "https://doi.org/10.1038/s41380-026-03985-7",
+        "journal": "Molecular psychiatry",
+        "year": "2026",
+        "author": "Gigase FAJ",
+        "rating": 4,
+        "emoji": "🧠",
+        "domain": "신경",
+        "what_they_did": [
+          "산모 혈청 cytokine, CRP, 자가보고 발열, 산모 CRP polygenic score, 제대혈 CRP methylation profile score를 노출로 사용함",
+          "Social Responsiveness Scale을 평균 6세와 13세에 측정함",
+          "선형 혼합모형으로 공변량을 보정해 연관을 추정함",
+          "아동 자폐 polygenic score와 노출의 상호작용항을 검정함"
+        ],
+        "concepts": [
+          "differential-methylation"
+        ],
+        "tldr": "Generation R 코호트(5075 mother-child dyad)에서 산모 염증·감염 노출과 아동 자폐 특성 사이에 의미 있는 크기의 연관이 없었음.",
+        "question": "임신 중 산모의 염증·감염 노출이 아동의 자폐 특성과 연관되는가, 그리고 아동의 자폐 polygenic score가 이 연관을 조절하는가?",
+        "key_result": "연속형 점수와 임상 기준 초과 여부 모두에서 의미 있는 크기의 연관이 없었음. 유전자-환경 상호작용에서도 추가 위험의 근거가 없었음.",
+        "why_for_us": "ASD 연구에서 PRS, methylation score, 혈청 단백질 노출을 한 모형에 통합하는 설계의 참고 사례임. 음성 결과도 maternal immune activation 가설을 평가하는 근거가 됨.",
+        "limitations": "일반 인구의 subclinical 수준 면역 변동만 다룸. 중증 면역 활성화가 있는 임상 집단의 연관은 배제하지 못함.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Age-dependent cGAS-STING activation impairs microglial amyloid clearance.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43161474/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43161474/",
+        "doi": "https://doi.org/10.1038/s41586-026-11362-1",
+        "journal": "Nature",
+        "year": "2026",
+        "author": "Lee S",
+        "rating": 4,
+        "emoji": "🧠",
+        "domain": "신경",
+        "what_they_did": [
+          "노화와 아밀로이드-β 병리 전 과정에 걸쳐 마우스 해마의 유전자 발현과 chromatin accessibility를 프로파일링함",
+          "고령 마우스에 STING 약물 억제제를 투여해 공간 기억, 플라크 부담, 미세아교세포 상태를 평가함",
+          "MEF2 활성과 인핸서 점유(occupancy)를 확인함",
+          "알츠하이머병 환자 해마 미세아교세포를 분석하고 MEF2C 결핍 인간 iPSC 유래 미세아교세포에서 탐식을 검증함"
+        ],
+        "concepts": [
+          "cgas-sting-regulation",
+          "aging-genetics",
+          "chromatin-accessibility",
+          "brain-cell-type-vocabulary",
+          "autoinflammatory-interferonopathies"
+        ],
+        "tldr": "노화와 아밀로이드 병리가 진행되면서 해마 미세아교세포에서 cGAS-STING 경로가 점점 더 활성화됨. 이 활성화가 MEF2 활성을 낮춰 아밀로이드-β 탐식을 떨어뜨림. STING을 억제하면 탐식 프로그램이 회복됨.",
+        "question": "노화는 어떤 기전으로 미세아교세포의 아밀로이드-β 제거 능력을 떨어뜨려 알츠하이머병 진행을 촉진하는가?",
+        "key_result": "노화에 따라 cGAS-STING와 interferon 반응성 미세아교세포 상태가 진행적으로 가속 활성화됨. 고령 마우스에서 STING 억제는 공간 기억을 개선하고 아밀로이드-β 플라크를 줄였으며 미세아교세포를 탐식 프로그램으로 이동시킴. cGAS-STING 활성화는 탐식 관련 유전자 인핸서에서 MEF2 활성과 점유를 낮췄고, 억제하면 회복됨. 환자 미세아교세포에서도 IRF3 활성은 높고 MEF2C 활성과 핵 내 가용성은 낮았음. MEF2C가 없는 iPSC 미세아교세포에서는 STING 억제가 탐식을 보존하지 못함.",
+        "why_for_us": "AD, aging, cGAS-STING, 크로마틴 접근성 프로파일링이 모두 겹치는 논문. 노화 신경면역과 인핸서 조절 분석의 참고 사례가 됨.",
+        "limitations": "초록에 명시 없음. 주요 근거는 마우스와 iPSC 모델이며 인간 데이터는 해마 미세아교세포 분석에 한정됨.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Machine learning model based on plasma proteomics for the identification of Parkinson's disease.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42015416/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42015416/",
+        "doi": "https://doi.org/10.1093/brain/awag140",
+        "journal": "Brain : a journal of neurology",
+        "year": "2026",
+        "author": "Adewale B",
+        "rating": 4,
+        "emoji": "🧠",
+        "domain": "신경",
+        "what_they_did": [
+          "698명 혈장을 Olink Explore 3072로 측정함: PD 149, 건강 대조 230, 기타 신경질환 319",
+          "Training 560, Test 138으로 나누어 차등 단백질 분석과 경로 분석 후 Boruta로 특징을 선택함",
+          "11개 단백질로 stacking ensemble을 학습하고 SHAP과 네트워크 분석으로 해석함"
+        ],
+        "concepts": [
+          "affinity-proteomics",
+          "alpha-synuclein-proteostasis"
+        ],
+        "tldr": "Olink Explore 3072 혈장 단백질체와 머신러닝으로 PD를 진단하는 11개 단백질 패널을 만들고 외부 코호트에서 검증함.",
+        "question": "혈장 단백질 패널로 PD를 대조군과 다른 신경질환에서 구분할 수 있는가?",
+        "key_result": "AUC는 Test Set 0.939, UK Biobank 0.789(n=43,969), PDBP 0.909, PPMI 0.816임. 염증 매개체, ErbB, T cell receptor 신호, 지질 대사 경로가 관련됨.",
+        "why_for_us": "affinity 기반 단백질체와 ML 바이오마커 설계 및 다중 외부 검증 구조의 사례임.",
+        "limitations": "UK Biobank 등 외부 코호트에서 AUC가 낮아짐. 대사·약물 교란 처리는 초록에 명시 없음.",
+        "reuse": "11개 단백질 패널(APOH, ARG1, CCN1, CXCL1, CXCL8, DDC, GRAP2, IL1RAP, OSM, PRL, SPRY2)을 다른 코호트에서 검증하는 데 쓸 수 있음.",
+        "next_step": ""
+      },
+      {
+        "title": "FGF induces reversible oligodendrocyte disease states and myelin damage.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43161485/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43161485/",
+        "doi": "https://doi.org/10.1038/s41586-026-11415-5",
+        "journal": "Nature",
+        "year": "2026",
+        "author": "Weigel MK",
+        "rating": 3,
+        "emoji": "🧠",
+        "domain": "신경",
+        "what_they_did": [
+          "oligodendrocyte 기능 이상이 다발성 경화증과 Alzheimer병 같은 신경염증·퇴행성 질환과 연결된다는 배경을 제시함"
+        ],
+        "concepts": [
+          "brain-cell-type-vocabulary",
+          "cytokine-signaling-networks"
+        ],
+        "tldr": "FGF 신호가 oligodendrocyte를 되돌릴 수 있는 질환 유사 상태로 바꾸고 myelin을 손상시킨다는 논문. 초록이 잘려 있어 세부 내용은 확인되지 않음.",
+        "question": "FGF가 oligodendrocyte의 상태와 myelin 건강을 어떻게 바꾸는가?",
+        "key_result": "초록에 명시 없음. 제목상 FGF 유도 상태는 가역적이며 myelin 손상을 동반함.",
+        "why_for_us": "AD 등 신경 질환에서 glia 세포 상태를 다루는 연구의 참고 자료임.",
+        "limitations": "초록이 잘려 있어 사용한 omics 방법이나 규모를 알 수 없음.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "Mapping peripheral inflammation to brain structure and function in depression: a systematic review of MRI evidence.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43155136/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43155136/",
+        "doi": "https://doi.org/10.1038/s41380-026-03981-x",
+        "journal": "Molecular psychiatry",
+        "year": "2026",
+        "author": "Li T",
+        "rating": 3,
+        "emoji": "🧠",
+        "domain": "신경",
+        "what_they_did": [
+          "PRISMA 지침과 PROSPERO 사전등록 프로토콜을 따름",
+          "PubMed, EMBASE, Web of Science에서 1,911건을 검색해 40편을 포함함",
+          "방법론 이질성 때문에 정성적으로 종합함"
+        ],
+        "concepts": [
+          "brain-body-immune-circuits",
+          "cytokine-signaling-networks"
+        ],
+        "tldr": "우울증에서 말초 염증 지표(CRP, IL-6, TNF-α, IL-1β)와 MRI 뇌 측정치의 연관을 다룬 40편의 체계적 문헌고찰.",
+        "question": "우울증의 말초 저강도 염증은 뇌 구조와 기능의 어떤 변화와 연결되는가?",
+        "key_result": "염증이 높을수록 뇌량·변연계 백질 무결성이 낮았고, 전전두엽·해마 회백질 부피와 두께가 낮았음. 피질-선조체-변연계 보상회로와 default mode-ventral attention 네트워크 간 기능적 연결성도 감소함.",
+        "why_for_us": "MDD 염증 표현형을 뇌 영상 수준으로 연결하는 배경 지식으로, 염증 기반 환자 층화나 MDD 면역 유전 분석의 해석에 참고할 수 있음.",
+        "limitations": "메타분석이 아닌 정성적 종합임. 염증 지표별 기전은 추측 수준이라고 저자도 밝힘.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "LSD1 splicing is regulated by the long non-coding RNA MALAT1 and orchestrates stress resilience in mammals.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41965120/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41965120/",
+        "doi": "https://doi.org/10.1093/brain/awag125",
+        "journal": "Brain : a journal of neurology",
+        "year": "2026",
+        "author": "Paplekaj A",
+        "rating": 3,
+        "emoji": "🧠",
+        "domain": "신경",
+        "what_they_did": [
+          "만성 사회적 패배 스트레스(CSDS) 마우스의 해마에서 LSD1 E8a splicing을 비교함",
+          "스트레스 후 RNA-seq를 수행하고 공개된 LSD1 knockdown, ChIP-seq, 스트레스 데이터와 비교함",
+          "자살 사망자 해마 시료로 번역적 타당성을 확인함"
+        ],
+        "concepts": [
+          "alternative-splicing",
+          "chip-seq",
+          "brain-isoform-diversity"
+        ],
+        "tldr": "스트레스 회복탄력성이 MALAT1-nSR100 경로로 조절되는 LSD1 microexon E8a splicing에 달려 있음을 마우스와 자살 사망자 해마에서 보임.",
+        "question": "LSD1 isoform splicing이 만성 스트레스에서 resilience와 susceptibility를 가르는가?",
+        "key_result": "resilient 마우스만 반복 스트레스 후에도 E8a skipping을 재현해 활성형 ubLSD1을 올림. susceptible 마우스에서는 MALAT1이 낮고 nSR100 조절이 깨짐. 595개 DEG 중 86개(약 15%)가 LSD1 knockdown과 겹치고 25개는 직접 ChIP-seq 표적임. 자살 사망자 해마에서도 ubLSD1과 MALAT1이 감소함.",
+        "why_for_us": "우울·스트레스 관련 alternative splicing 사례이며 ChIP-seq와 RNA-seq를 통합한 분석 구조를 참고할 수 있음.",
+        "limitations": "마우스 중심이며 사람 표본 수는 초록에 명시 없음. ESR1의 인과 역할은 확인되지 않음.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "HDAC6 regulates BACE1 stability and NLRP3 inflammasome activation in Alzheimer's disease.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41789727/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41789727/",
+        "doi": "https://doi.org/10.1093/brain/awag089",
+        "journal": "Brain : a journal of neurology",
+        "year": "2026",
+        "author": "Lee J",
+        "rating": 3,
+        "emoji": "🧠",
+        "domain": "신경",
+        "what_they_did": [
+          "HDAC6가 BACE1 C-말단 K501을 직접 탈아세틸화하는지 확인함",
+          "소교세포에서 HDAC6의 NLRP3 활성화와 IL-1β 생성을 촉매 도메인 의존성으로 분석함",
+          "5xFAD 마우스에서 HDAC6를 결손시키고 전사체 프로파일링을 수행함"
+        ],
+        "concepts": [],
+        "tldr": "HDAC6가 BACE1 K501 탈아세틸화로 안정성을 높여 Aβ 생성을 늘리고, 소교세포 NLRP3 inflammasome도 활성화함을 보임.",
+        "question": "AD에서 상향되는 HDAC6는 Aβ 생성과 신경염증에 어떻게 관여하는가?",
+        "key_result": "HDAC6 결손 5xFAD 마우스에서 BACE1 축적, Aβ 침착, ASC speck, IL-1β가 줄고 인지 기능이 개선됨. 질병 연관 소교세포와 신경독성 astrocyte 신호가 감소하고 synapse 경로가 증가함.",
+        "why_for_us": "AD 병태생리의 기전 연구로 Aβ와 NLRP3 염증 축의 표적 후보를 제시함.",
+        "limitations": "마우스 모델 기반이며 사람 데이터는 초록에 명시 없음.",
+        "reuse": "",
+        "next_step": ""
+      },
+      {
+        "title": "sTREM2 enhances CD4",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43166713/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43166713/",
+        "doi": "https://doi.org/10.1016/j.jhep.2026.11.035",
+        "journal": "Journal of hepatology",
+        "year": "2026",
+        "author": "Zhou A",
+        "rating": 3,
+        "emoji": "⚔️",
+        "domain": "면역",
+        "what_they_did": [
+          "소아·성인 간이식 환자의 혈장 sTREM2를 측정",
+          "scRNA-seq와 마우스 간이식·IRI 모델로 세포 기원을 조사",
+          "affinity purification-mass spectrometry로 결합 단백질로 RalA를 확인",
+          "RalA haploinsufficient T cell 입양 전달과 항TREM2 항체 4D9로 기능을 검증"
+        ],
+        "concepts": [
+          "allorecognition-pathways"
+        ],
+        "tldr": "간이식 후 T cell-mediated rejection(TCMR)에서 혈장 sTREM2가 상승함. macrophage 유래 sTREM2가 T cell의 RalA에 결합해 ERK-MAPK 신호를 증폭하고 거부반응을 악화시킴.",
+        "question": "sTREM2는 TCMR의 지표인가, 그리고 T cell 활성화를 직접 조절하는가?",
+        "key_result": "sTREM2는 조직 검증된 TCMR에서 선택적으로 상승했고 조직학적 중증도와 상관됨. IRI에서는 일시적으로만 상승함. 4D9 항체는 sTREM2 생성, T cell 활성화, 이식편 손상을 줄임.",
+        "why_for_us": "이식 면역과 T cell 활성화를 다루며, 이식 중성구·B cell 프로젝트와 allorecognition 맥락에서 참고할 수 있음.",
+        "limitations": "초록에 명시 없음. sTREM2의 세포 기원은 macrophage로 'implicated'된 수준임.",
+        "reuse": "",
+        "next_step": "다중 마커 거부반응 감시의 보조 지표로서 sTREM2 평가를 제안함."
+      },
+      {
+        "title": "Ordered Pyrin inflammasome assembly is licensed by regulated condensation.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43161473/",
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43161473/",
+        "doi": "https://doi.org/10.1038/s41586-026-11408-4",
+        "journal": "Nature",
+        "year": "2026",
+        "author": "Liu L",
+        "rating": 3,
+        "emoji": "⚔️",
+        "domain": "면역",
+        "what_they_did": [
+          "Pyrin inflammasome 조립 과정에서 condensate 형성이 개시 단계인지 확인함",
+          "조립이 순서대로 진행되도록 condensate 형성을 조절하는 기전을 규명함"
+        ],
+        "concepts": [
+          "autoinflammatory-disease-genetics",
+          "autoinflammatory-interferonopathies"
+        ],
+        "tldr": "Pyrin inflammasome 활성화가 조절된 응축체(condensate) 형성으로 시작됨을 보인 Nature 2026 논문. Pyrin은 흑사병 방어와 가족성 지중해열(FAMF) 발병에 연결됨.",
+        "question": "다가(multivalent)이고 동적인 단백질 집합체가 어떻게 특정한 세포 반응을 만들어 내는가. 이 논문은 Pyrin inflammasome에서 이를 다룸.",
+        "key_result": "Pyrin inflammasome 활성화는 조절된 condensate 형성으로 개시되고, 이 단계가 질서 있는 조립을 허용(license)함. 구체적 수치는 초록에 명시 없음.",
+        "why_for_us": "Pyrin은 autoinflammatory 질환 유전학(FMF)의 핵심 유전자임. 변이 해석과 inflammasome 기전을 연결하는 배경 지식이 됨.",
+        "limitations": "초록이 잘려 있어 모델 시스템과 변이 효과의 세부 내용은 초록에 명시 없음.",
+        "reuse": "",
+        "next_step": ""
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "count": 26,
     "papers": [
@@ -10277,782 +11172,6 @@ window.CARDNEWS = [
         "key_result": "세포 유형 특이적 유전자를 표적으로 한 약물은 시장 진입 가능성이 48% 높고 부작용이 32% 적음; 멀티모달 증거 통합으로 새로운 치료 전략 제안 가능.",
         "why_for_us": "drug-target genetics와 cell-type-specific 분석을 결합하는 랩 방향성과 연관; 특히 QTL→약물 표적 연결 연구에 영감 제공.",
         "limitations": "에이전트 기반 시스템의 재현성·환각 문제 미검증; 특정 질환 사례에 국한된 시연.",
-        "reuse": "",
-        "next_step": ""
-      }
-    ]
-  },
-  {
-    "date": "2026-09-13",
-    "count": 25,
-    "papers": [
-      {
-        "title": "Within-family effect of ancestry on complex traits in a Mexican population.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42717089/",
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42717089/",
-        "doi": "https://doi.org/10.1038/s41586-026-11039-9",
-        "journal": "Nature",
-        "year": "2026",
-        "author": "Wang S",
-        "rating": 4,
-        "emoji": "🧬",
-        "domain": "유전학·GWAS",
-        "what_they_did": [
-          "멕시코 가족 코호트에서 within-family(형제·부모-자녀) 분석 설계 적용",
-          "조상 비율(European/Amerindian ancestry)과 다양한 복합형질 간 연관성 추정",
-          "집단 간 환경 교란 및 폴리제닉 예측 편향 문제를 가족 내 설계로 보정"
-        ],
-        "concepts": [
-          "cross-ancestry-transferability",
-          "polygenic-risk-score",
-          "pca-population-stratification",
-          "gwas-association-testing",
-          "family-history-gwas",
-          "genetic-architecture"
-        ],
-        "tldr": "멕시코 인구에서 가족 내 비교(within-family) 설계를 활용해 조상(ancestry) 비율이 복합형질에 미치는 유전적 영향을 교란 없이 추정했다.",
-        "question": "복합형질의 집단 간 표현형 차이 중 유전적 조상에 의한 기여를 교란 변수 없이 어떻게 정확히 추정할 수 있는가?",
-        "key_result": "초록에 수치가 명시되어 있지 않으나, within-family 설계가 조상-표현형 연관의 편향을 제거하는 데 유효함을 보임.",
-        "why_for_us": "cross-ancestry 이전 가능성, GWAS 집단 층화, PRS 편향 문제와 직결되며, 랩의 cross-ancestry-transferability 및 통계유전학 방법론 관심과 일치한다.",
-        "limitations": "초록이 잘려 있어 표본 크기, 구체적 형질, 결과 수치 등 상세 정보를 확인할 수 없음.",
-        "reuse": "",
-        "next_step": ""
-      },
-      {
-        "title": "Predicting genome-wide functional constraints with GPN-Star.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42717086/",
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42717086/",
-        "doi": "https://doi.org/10.1038/s41586-026-11005-5",
-        "journal": "Nature",
-        "year": "2026",
-        "author": "Ye C",
-        "rating": 4,
-        "emoji": "🧬",
-        "domain": "유전학·GWAS",
-        "what_they_did": [
-          "척추동물·포유류·영장류 수준의 전장 유전체 정렬 및 계통수를 학습 데이터로 사용하는 GPN-Star 모델 개발",
-          "병원성 변이 우선순위화, GWAS fine-mapped 변이 농축, 복합형질 유전력 분할, 희귀 변이 연관 검정 등 다양한 벤치마크 수행",
-          "인간 외 5개 모델 생물(마우스, 닭, 초파리, C. elegans, 애기장대)에도 동일 프레임워크 적용"
-        ],
-        "concepts": [
-          "fine-mapping",
-          "noncoding-regulatory-variants",
-          "partitioned-heritability",
-          "rare-variant-collapsing",
-          "gwas-association-testing",
-          "credible-set",
-          "variant-to-cell-type"
-        ],
-        "tldr": "계통수 인식 아키텍처를 갖춘 유전체 언어 모델 GPN-Star를 개발하여 코딩·비코딩 영역 변이 효과 예측, GWAS fine-mapping 우선순위 결정, 희귀 변이 연관 검정 파워 향상에서 SOTA 달성.",
-        "question": "전장 유전체에서 기능적 제약을 예측하기 위해 진화적 계통 정보를 통합한 유전체 언어 모델이 기존 방법보다 우수한가?",
-        "key_result": "GPN-Star는 코딩 및 비코딩 영역 변이 효과 예측에서 기존 방법 대비 SOTA를 달성했으며, GWAS fine-mapped 변이의 유전력 농축 분석과 희귀 변이 연관 검정 파워를 유의하게 개선했다.",
-        "why_for_us": "GWAS fine-mapping, 비코딩 조절 변이 기능 해석, 희귀 변이 연관 검정, 유전력 분할 등 랩의 핵심 방법론과 직접 관련되며, 새 변이 우선순위화 도구로 즉시 활용 가능하다.",
-        "limitations": "대규모 전장 유전체 정렬 데이터에 의존하므로 데이터 빈약 종/집단에서는 성능 저하 가능성. 초록에서 구체적 한계는 명시되지 않음.",
-        "reuse": "",
-        "next_step": ""
-      },
-      {
-        "title": "Caloric restriction modulates genome-wide somatic mutation in mice.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42716011/",
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42716011/",
-        "doi": "https://doi.org/10.1016/j.cell.2026.08.013",
-        "journal": "Cell",
-        "year": "2026",
-        "author": "Grońska-Pęski M",
-        "rating": 4,
-        "emoji": "🧬",
-        "domain": "유전학·GWAS",
-        "what_they_did": [
-          "마우스 간(bulk), 신장(bulk), 간세포, 소뇌 뉴런에 고정밀 duplex DNA 시퀀싱 적용",
-          "칼로리 제한 군과 대조군 간 치환·삽입/결실 부담 및 돌연변이 서명(SBS5) 활성 비교",
-          "전사 활성 여부에 따른 돌연변이 감소 패턴 분석"
-        ],
-        "concepts": [
-          "aging-genetics",
-          "genetic-architecture",
-          "mosaic-chromosomal-alteration"
-        ],
-        "tldr": "고정밀 듀플렉스 DNA 시퀀싱으로 칼로리 제한(CR)이 마우스 다조직에서 체세포 돌연변이 부담을 전반적으로 감소시키며, 특히 전사 비활성 영역에서 가장 큰 효과를 보임을 처음으로 규명했다.",
-        "question": "칼로리 제한이 포유류에서 노화 관련 체세포 돌연변이 축적을 늦출 수 있는가?",
-        "key_result": "CR은 모든 조직·세포 유형에서 체세포 돌연변이 부담을 감소시켰으며, 포유류 주요 돌연변이 과정인 SBS5 활성도 낮췄다. 전사 비활성 영역에서 돌연변이 감소 효과가 가장 컸다.",
-        "why_for_us": "노화 유전체학(aging-genetics) 및 체세포 돌연변이 연구와 직결. 게놈 안정성을 노화의 수정 가능한 축으로 설정한 점이 랩의 aging 및 유전체 연구에 시사점 제공.",
-        "limitations": "마우스 모델에 국한되어 인간에서의 적용 가능성 불명확. 기전(메커니즘) 수준의 설명은 충분하지 않음.",
-        "reuse": "",
-        "next_step": ""
-      },
-      {
-        "title": "Mechanisms underlying disease-causing variants in promoters and enhancers.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42711518/",
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42711518/",
-        "doi": "https://doi.org/10.1038/s41588-026-02743-3",
-        "journal": "Nature genetics",
-        "year": "2026",
-        "author": "Long HK",
-        "rating": 4,
-        "emoji": "🧬",
-        "domain": "유전학·GWAS",
-        "what_they_did": [
-          "단일유전자 질환을 유발하는 비코딩 변이 카탈로그를 체계적으로 검토",
-          "프로모터·인핸서·사일런서에서의 기능 획득·상실 메커니즘을 유형화",
-          "병원성 판별의 기술적·개념적 난점을 분석",
-          "MPRA, 기계학습, 포화 게놈 편집 등 실험·계산 도구의 역할을 조망"
-        ],
-        "concepts": [
-          "noncoding-regulatory-variants",
-          "mpra",
-          "crispr-enhancer-mapping",
-          "saturation-genome-editing",
-          "fine-mapping",
-          "credible-set",
-          "molecular-qtl",
-          "caQTL"
-        ],
-        "tldr": "프로모터·인핸서·사일런서 등 시스-조절 요소 내 소규모 비코딩 변이가 단일유전자 질환을 일으키는 메커니즘을 정리한 리뷰. 기능 획득/상실 경로를 유형화하고, 병원성 판별의 어려움과 ML·실험적 접근법의 기회를 논의.",
-        "question": "비코딩 시스-조절 영역(프로모터·인핸서·사일런서)의 소형 변이는 어떤 메커니즘으로 단일유전자 질환을 유발하는가?",
-        "key_result": "구체적 변이 수치나 코호트 규모는 리뷰 특성상 제시되지 않음. 비코딩 단일유전자 변이의 구체적 사례가 아직 소수이며, 그 이유로 탐지 편향·기능 검증의 어려움을 지목.",
-        "why_for_us": "GWAS fine-mapping·noncoding regulatory variants·MPRA·caQTL 연구의 기초 문헌. 비코딩 변이의 병원성 해석 프레임워크는 QTL → 질환 변이 연결(colocalization, credible set 해석)에 직결.",
-        "limitations": "리뷰이므로 새로운 실험 데이터 없음. 주로 소수의 잘 검증된 사례에 국한되어 대규모 통계적 분석은 다루지 않음.",
-        "reuse": "",
-        "next_step": ""
-      },
-      {
-        "title": "Integration of proteomic aging clocks in a phase 2a clinical trial supports simultaneous geroprotective assessment.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42706338/",
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42706338/",
-        "doi": "https://doi.org/10.1038/s41587-026-03286-y",
-        "journal": "Nature biotechnology",
-        "year": "2026",
-        "author": "Zhavoronkov A",
-        "rating": 4,
-        "emoji": "🧪",
-        "domain": "단백체",
-        "what_they_did": [
-          "ProtAge, OrganAge 등 6종의 단백질체 노화 시계를 비교 분석",
-          "Phase 2a 임상시험 데이터에 이 시계들을 통합 적용",
-          "에피제네틱 시계와의 성능 비교 수행"
-        ],
-        "concepts": [
-          "affinity-proteomics",
-          "aging-genetics",
-          "pqtl-proteomics",
-          "mendelian-randomization",
-          "drug-target-genetics"
-        ],
-        "tldr": "6종의 단백질체 노화 시계를 임상시험(phase 2a)에 통합하여 약물의 geroprotective 효과를 동시에 평가할 수 있는 프레임워크를 제안함.",
-        "question": "단백질체 기반 노화 시계가 임상시험에서 노화 자체의 변화를 탐지하는 바이오마커로 작동할 수 있는가?",
-        "key_result": "단백질체 시계는 에피제네틱 시계보다 일관성 있는 결과를 제공하며, 생물학적 노화 변화를 임상시험 내에서 동시에 감지하는 데 유망함을 보임.",
-        "why_for_us": "랩의 aging 및 proteomics 관심 영역과 직결. pQTL·aging-genetics 연구에서 단백질체 노화 시계를 바이오마커로 활용하거나, MR/drug-target 연구와 연계 가능.",
-        "limitations": "초록에서 구체적인 효과크기나 p값 등 수치 정보가 제한적으로 제공됨; 한 개 임상시험에 국한된 검증.",
-        "reuse": "",
-        "next_step": ""
-      },
-      {
-        "title": "Metax enables accurate cross-domain taxonomic profiling of metagenomes.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42727575/",
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42727575/",
-        "doi": "https://doi.org/10.1016/j.cell.2026.08.024",
-        "journal": "Cell",
-        "year": "2026",
-        "author": "Deng ZL",
-        "rating": 4,
-        "emoji": "🦠",
-        "domain": "마이크로바이옴",
-        "what_they_did": [
-          "커버리지 기반 확률 모델과 EM(기댓값 최대화) 프레임워크를 통합한 Metax 개발",
-          "숙주 우세 샘플, 저바이오매스 임상 샘플 포함 600개 이상 샘플에서 벤치마크 수행",
-          "구강 마이크로바이옴(페리임플란티티스), 혈장 세포유리 DNA 등 다양한 시료 유형 평가"
-        ],
-        "concepts": [
-          "taxonomic-profiling",
-          "amplicon-vs-shotgun",
-          "functional-profiling",
-          "beta-diversity"
-        ],
-        "tldr": "Metax는 커버리지 기반 확률 모델과 EM 알고리즘을 결합해 세균·바이러스·진핵생물·고균을 아우르는 크로스도메인 분류체계 프로파일링 도구로, 기존 방법 대비 F1 55% 향상, Bray-Curtis 45% 감소를 달성",
-        "question": "다양한 생물학적 도메인(세균·바이러스·진핵생물·고균)을 동시에 정확하게 분류할 수 있는 메타게놈 프로파일러를 만들 수 있는가?",
-        "key_result": "기존 방법 대비 평균 F1 점수 55% 향상, Bray-Curtis 비유사도 45% 감소; 구강 마이크로바이옴에서 세균·바이러스 혼합 신호 해상; 혈장 cfDNA에서 시약 오염 및 레퍼런스 조립 오류 식별",
-        "why_for_us": "랩의 메타게노믹스 관심 분야에서 크로스도메인 분류 정확도 향상이 중요하며, 특히 저바이오매스 임상 샘플 적용 가능성이 높아 다오믹스 통합 연구에 활용 가치가 큼",
-        "limitations": "레퍼런스 데이터베이스가 불완전한 경우 성능의 한계 존재; 도구 런타임·메모리 등 계산 자원 요구사항 초록에 미명시",
-        "reuse": "",
-        "next_step": ""
-      },
-      {
-        "title": "Mechanisms of regeneration and maladaptive repair in acute kidney injury.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42722810/",
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42722810/",
-        "doi": "https://doi.org/10.1038/s41581-026-01115-8",
-        "journal": "Nature reviews. Nephrology",
-        "year": "2026",
-        "author": "Seibt T",
-        "rating": 3,
-        "emoji": "🫘",
-        "domain": "신장",
-        "what_they_did": [
-          "TEC가 AKI 후 조절된 세포사 프로그램, 세포 증식, 세포 노화 등 여러 운명을 선택하는 기전 정리",
-          "면역세포(대식세포 등)가 재생 촉진 또는 염증 지속에 미치는 역할 리뷰",
-          "섬유아세포 활성화와 세포외기질 축적(섬유화)으로 이어지는 공통 최종 경로 설명"
-        ],
-        "concepts": [
-          "molecular-qtl",
-          "colocalization"
-        ],
-        "tldr": "AKI 이후 CKD로 진행하는 과정에서 세뇨관 상피세포(TEC), 면역세포, 섬유아세포 간의 상호작용이 어떻게 재생 또는 부적응 수복을 결정하는지를 체계적으로 리뷰",
-        "question": "AKI 후 신장이 완전히 회복되지 못하고 CKD로 진행하는 부적응 수복의 세포·분자적 기전은 무엇인가?",
-        "key_result": "부적응 수복의 핵심 특징: TEC의 지속적 세포주기 정지·세포 노화·SASP 분비 → 면역세포 활성화 → 섬유아세포 활성화 → 섬유화 → CKD 진행",
-        "why_for_us": "랩의 nephro(CKD) 관심 영역과 직결되며, 향후 AKI-CKD 전환에 관여하는 유전·후성유전 변이 연구(eQTL, colocalization 등)의 생물학적 배경 지식으로 유용",
-        "limitations": "리뷰 논문으로 신규 데이터 없음; 특정 유전적 위험 인자와 수복 경로의 연결은 다루지 않음",
-        "reuse": "",
-        "next_step": ""
-      },
-      {
-        "title": "A new humanised TCR transgenic mouse model to study T cells reactive to citrullinated tenascin C, a relevant autoantigen in rheumatoid arthritis.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42722588/",
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42722588/",
-        "doi": "https://doi.org/10.1016/j.ard.2026.08.007",
-        "journal": "Annals of the rheumatic diseases",
-        "year": "2026",
-        "author": "Schülein M",
-        "rating": 3,
-        "emoji": "🛡️",
-        "domain": "자가면역",
-        "what_they_did": [
-          "RA 환자로부터 citTNC22를 HLA-DRB1*04:01(HLA-DR4) 제한 방식으로 인식하는 TCR을 클로닝",
-          "마우스 불변 도메인 + 인간 V(D)J 서열 키메라 TCR을 발현하는 인간화 TCR 형질전환(hTCR-tg) 마우스 개발",
-          "H-2 MHC class II 대립유전자에 따른 흉선 선택 차이 및 CD4+ T세포 표현형 분석"
-        ],
-        "concepts": [
-          "protective-alleles",
-          "molecular-qtl"
-        ],
-        "tldr": "RA 환자 유래 시트룰린화 테나신C(citTNC) 반응성 TCR을 마우스에 이식한 인간화 TCR 형질전환 마우스 모델을 개발하고 특성화함.",
-        "question": "RA에서 시트룰린화 자기항원을 인식하는 자가반응성 T세포를 생체 내에서 어떻게 기능적으로 연구할 수 있는가?",
-        "key_result": "hTCR-tg 마우스의 CD4+ T세포가 항원 특이적·HLA 제한적 반응을 보이며 기능적임을 확인; 두 MHC class II 대립유전자 간 흉선 선택 패턴 차이 관찰.",
-        "why_for_us": "RA 자가반응성 T세포 및 HLA-DRB1*04:01 유전자형 관련 연구에 활용 가능한 동물 모델. HLA-GWAS 및 T세포 면역 기전 이해에 참고 자료.",
-        "limitations": "마우스 내인성 MHC 환경에서 인간 TCR 반응성 해석 시 종간 차이 존재; 희귀한 자가반응성 T세포 빈도를 실제 환자 수준으로 반영하지 못할 수 있음.",
-        "reuse": "",
-        "next_step": ""
-      },
-      {
-        "title": "An operational perturbation proteomics-based virtual cell model.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42717098/",
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42717098/",
-        "doi": "https://doi.org/10.1038/s41586-026-11001-9",
-        "journal": "Nature",
-        "year": "2026",
-        "author": "Sun R",
-        "rating": 3,
-        "emoji": "🎗️",
-        "domain": "암",
-        "what_they_did": [
-          "유방암 세포주에서 3,800만 건 이상의 시간-단백질 풍부도 측정값 생성(대규모 섭동 MS 프로테오믹스)",
-          "동적 잠재 표현 학습을 위한 사전학습 프레임워크 기반 가상세포 모델 ProteinTalks 개발",
-          "약물 효능·병용 효과 예측, 내성 연관 단백질 발굴, 환자 오가노이드·생검으로 전이 적용 및 벤치마크 비교"
-        ],
-        "concepts": [
-          "proteomics-quantification",
-          "mass-spectrometry-proteomics",
-          "drug-target-genetics"
-        ],
-        "tldr": "유방암 세포주에서 대규모 시간-해상도 섭동 프로테오믹스 데이터를 생성하고, 이를 기반으로 한 AI 가상세포 모델 ProteinTalks를 개발해 약물 효능 예측·저항성 단백질 발굴·환자 오가노이드 응답 예측까지 수행함.",
-        "question": "대규모 동적 섭동 프로테오믹스 데이터와 사전학습 기반 AI를 결합하면, 세포주를 넘어 환자 조직까지 전이 가능한 약물반응 예측 가상세포 모델을 만들 수 있는가?",
-        "key_result": "세포주 외 환자 유래 오가노이드 및 임상 생검에서도 선택된 벤치마크 구현 대비 전반적으로 높은 성능 달성; 약물 효능·병용 시너지 예측 및 환자 계층화 수행",
-        "why_for_us": "멀티오믹스 통합 및 프로테오믹스 데이터 활용에 관심 있는 랩 관점에서, 대규모 시간-해상도 섭동 프로테오믹스 + AI 가상세포 모델 접근법은 pQTL·약물 타깃 유전체학 연구에 응용 가능한 방법론적 레퍼런스임.",
-        "limitations": "유방암 세포주 중심 데이터 생성으로 다른 암종 일반화 여부 불명확; 오가노이드 전이 성능의 구체적 수치가 초록에 제한적으로 제시됨.",
-        "reuse": "",
-        "next_step": ""
-      },
-      {
-        "title": "Integrated signatures define mutational processes in prostate cancer.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42717097/",
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42717097/",
-        "doi": "https://doi.org/10.1038/s41586-026-10468-w",
-        "journal": "Nature",
-        "year": "2026",
-        "author": "Gruber AJ",
-        "rating": 3,
-        "emoji": "🎗️",
-        "domain": "암",
-        "what_they_did": [
-          "Pan Prostate Cancer Group 959명의 전립선암 게놈에서 de novo 단일염기치환·삽입결실·복제수 서명 추출",
-          "6가지 신규 복잡 구조변이 서명을 추가로 정의하고 기존 서명들과 통합해 8개의 IMF 도출",
-          "IMF와 전이까지 시간, 안드로겐 수용체 경로 억제제 감수성과의 임상 연관성 분석; 아프리카계 환자 집단에서의 HRD 변이 양상 분석"
-        ],
-        "concepts": [
-          "genetic-architecture",
-          "structural-variants-gwas",
-          "cross-ancestry-transferability"
-        ],
-        "tldr": "전립선암 959명 게놈을 분석해 단일염기치환·삽입결실·복제수·구조변이 서명을 통합한 8가지 IMF(통합 돌연변이 발자국)를 정의하고, 이것이 전이 위험 및 안드로겐 수용체 경로 억제제 감수성을 예측함.",
-        "question": "다양한 돌연변이 서명을 통합한 프레임워크로 전립선암의 유전체 이질성과 임상 결과를 동시에 설명할 수 있는가?",
-        "key_result": "8개 IMF가 전립선암 1차 게놈의 85%의 돌연변이 과정을 설명; 4개 IMF(37% 종양)가 전이까지 단축 시간과 유의하게 연관; 비정형 HRD가 아프리카계 환자에서 풍부",
-        "why_for_us": "구조변이·복제수 서명을 GWAS/유전체 연구와 연결하거나, 암 유전체 이질성 분석에 멀티오믹스 통합 방법론을 적용할 때 참고할 수 있는 대규모 암 유전체 분석 사례임.",
-        "limitations": "1차 종양 중심 코호트이며, 메타스타틱 설정으로의 확장이 일부만 제시됨; 집단 다양성 분석이 아프리카계에 집중됨.",
-        "reuse": "",
-        "next_step": ""
-      },
-      {
-        "title": "PLA2G2D in tumour-draining lymph nodes regulates anti-tumour immunity.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42717091/",
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42717091/",
-        "doi": "https://doi.org/10.1038/s41586-026-10954-1",
-        "journal": "Nature",
-        "year": "2026",
-        "author": "van Krimpen A",
-        "rating": 3,
-        "emoji": "🎗️",
-        "domain": "암",
-        "what_they_did": [
-          "흑색종 환자 TDLN에 imaging mass cytometry 및 targeted spatial transcriptomics 적용",
-          "PLA2G2D 고발현 골수계 세포가 존재하는 면역억제 공간 구획 동정",
-          "생쥐 모델에서 Pla2g2d 유전자 결손 및 항체 차단 실험으로 종양 성장 억제 효과 확인",
-          "단일세포 전사체 분석으로 Pla2g2d 발현이 림프절 대식세포에 국한됨을 규명",
-          "인간화 마우스 모델에서 PLA2G2D 차단 + PD-1 차단 병용 효과 평가"
-        ],
-        "concepts": [
-          "spatial-transcriptomics",
-          "single-cell-eqtl",
-          "variant-to-cell-type"
-        ],
-        "tldr": "종양 배액 림프절(TDLN)에서 PLA2G2D를 발현하는 골수계 세포가 CD8+ T세포 증식을 억제하는 새로운 면역관문을 발견하고, 항체 차단 시 PD-1 차단과 상가적 항종양 효과를 확인했다.",
-        "question": "종양 배액 림프절 내 어떤 세포·분자 기전이 T세포 활성화를 억제하며, 이를 표적화하면 항종양 면역을 강화할 수 있는가?",
-        "key_result": "PLA2G2D 차단은 TDLN 내 종양 특이적 T세포를 확장시키고, 말초혈액 및 종양 내 T세포를 증가시켰으며, PD-1 차단과의 병용 시 상가적·시너지 효과를 보였다.",
-        "why_for_us": "T세포 소진·TME·면역치료 분야에 해당하며, 공간 전사체와 단일세포 전사체를 활용한 암 면역관문 발굴 접근법은 랩의 cancer immunology 및 single-cell 연구와 직결된다.",
-        "limitations": "인간 TDLN 데이터가 주로 흑색종에 한정되어 있으며, 다른 암종으로의 일반화 여부는 미확인.",
-        "reuse": "",
-        "next_step": ""
-      },
-      {
-        "title": "A serpin-myeloid axis in pancreatic cancer heterogeneity and immune evasion.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42717081/",
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42717081/",
-        "doi": "https://doi.org/10.1038/s41586-026-11002-8",
-        "journal": "Nature",
-        "year": "2026",
-        "author": "Falcomatà C",
-        "rating": 3,
-        "emoji": "🎗️",
-        "domain": "암",
-        "what_they_did": [
-          "Perturb-map(공간 기능유전체학)으로 PDAC 클론의 성장 및 면역 미세환경을 공간·시간적으로 분석",
-          "SERPINE1(PAI1), SERPINB2(PAI2)의 종양 면역 회피 기능을 유전적·약리적으로 검증",
-          "PAI1 또는 CD18 억제와 항PD-1 병용 효과를 마우스 모델에서 평가",
-          "환자 종양의 다중모달 공간 분석으로 SPP1+/MARCO+ 대식세포 지배 억제성 니치 확인"
-        ],
-        "concepts": [
-          "spatial-transcriptomics",
-          "perturb-seq",
-          "noncoding-regulatory-variants"
-        ],
-        "tldr": "공간 기능유전체학(Perturb-map)으로 췌장암에서 SERPINE1/SERPINB2가 국소 면역억제 니치를 형성하고 항PD-1 치료 내성을 유발함을 규명했다.",
-        "question": "췌장암(PDAC)의 종양내 이질성이 어떻게 국소 면역억제 미세환경을 형성하며, 이를 표적화하면 면역치료 반응을 개선할 수 있는가?",
-        "key_result": "SERPINE1/B2가 피브린 풍부 ECM 니치를 안정화하여 대식세포를 면역억제 방향으로 프로그래밍하고 세포독성 T세포를 배제함. PAI1 또는 CD18 억제가 항PD-1과 상승 효과를 보임.",
-        "why_for_us": "암 면역치료 내성 및 TME 연구에 해당하며, 랩 관심사인 T cell exhaustion·TME·면역치료 분야와 직결. 공간전사체 + 기능유전체 통합 접근법도 참고 가치 있음.",
-        "limitations": "마우스 모델 결과이며, 환자 데이터는 관찰적 수준. PAI1 억제제의 임상 효용은 미검증.",
-        "reuse": "",
-        "next_step": ""
-      },
-      {
-        "title": "UniCure: A multi-modal model for predicting personalized cancer therapy response.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42716007/",
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42716007/",
-        "doi": "https://doi.org/10.1016/j.ccell.2026.07.010",
-        "journal": "Cancer cell",
-        "year": "2026",
-        "author": "Chen Z",
-        "rating": 3,
-        "emoji": "🎗️",
-        "domain": "암",
-        "what_they_did": [
-          "190만 전사체 퍼터베이션 프로파일(화합물 22,000개↑, 166 세포 유형, 24 조직)로 멀티모달 기반 모델 UniCure 훈련",
-          "용량 의존적·병용 반응 예측 및 bulk/단일세포 데이터 간 일반화 검증",
-          "환자 유래 종양 클러스터(PTC) 345개로 파인튜닝 후 실제 임상 프로파일 396개에서 성능 평가",
-          "세포주·환자 유래 모델에서 실험적 검증 수행"
-        ],
-        "concepts": [
-          "cell-type-deconvolution",
-          "spatial-transcriptomics"
-        ],
-        "tldr": "190만 전사체 퍼터베이션 프로파일로 학습한 멀티모달 AI 모델 UniCure가 환자 개인별 약물 반응을 예측하고, 임상 실제 데이터에서 검증되었다.",
-        "question": "세포주 기반 전사체 퍼터베이션 데이터로 학습한 모델이 실제 환자 수준의 약물 반응을 예측할 수 있는가?",
-        "key_result": "UniCure는 용량 의존적·병용 반응을 정확히 예측하고, 실제 임상 396개 프로파일에서 환자 수준 반응 예측을 검증. 반응 기반 환자 층화 지원.",
-        "why_for_us": "멀티오믹스 통합 및 단일세포 데이터 활용 측면에서 참고 가능. 랩의 암 면역치료·환자 층화 연구 맥락에서 활용성 있음.",
-        "limitations": "임상 검증 코호트 규모가 제한적(396명). 전사체 반응 예측이 실제 임상 결과(OS, PFS)와의 연계는 불명확.",
-        "reuse": "",
-        "next_step": ""
-      },
-      {
-        "title": "A single-cell lens into the co-evolution of genotypes and phenotypes in cancer.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42711452/",
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42711452/",
-        "doi": "https://doi.org/10.1038/s41568-026-00970-8",
-        "journal": "Nature reviews. Cancer",
-        "year": "2026",
-        "author": "Izzo F",
-        "rating": 3,
-        "emoji": "🎗️",
-        "domain": "암",
-        "what_they_did": [
-          "단일세포 멀티오믹스(RNA+DNA+후성유전체)로 동일 세포의 유전형·표현형 동시 측정하는 기술을 리뷰",
-          "정상 조직의 클론 모자이크부터 악성 전환 과정의 클론 진화를 계통 재구성으로 시간 매핑하는 방법론 소개",
-          "치료 선택압에 의한 저항성 클론 출현 메커니즘을 멀티오믹스 관점에서 정리",
-          "변이 특이적 표현형 특성 및 세포 상태 특이적 유전형-표현형 효과 논의"
-        ],
-        "concepts": [
-          "mosaic-chromosomal-alteration",
-          "allele-specific-expression",
-          "single-cell-eqtl",
-          "spatial-transcriptomics"
-        ],
-        "tldr": "단일세포 멀티오믹스 기술을 이용해 암에서 유전형(genotype)과 표현형(phenotype)의 공진화를 추적하는 최신 접근법을 정리한 리뷰. 건강 조직의 클론성 모자이크부터 악성 종양의 클론 진화·치료 저항성까지를 아우름.",
-        "question": "단일세포 멀티오믹스 기술은 암에서 유전형-표현형 공진화와 클론 선택을 어떻게 해명할 수 있는가?",
-        "key_result": "리뷰 논문으로 원본 수치 없음. 단일세포 멀티오믹스가 변이 특이적 표현형과 치료 취약성을 1차 인체 시료에서 직접 정의할 수 있음을 강조.",
-        "why_for_us": "단일세포 멀티오믹스·클론 진화 분석은 랩의 single-cell RNA/ATAC·multiome 방법론과 직결. 특히 allele-specific expression, mosaic-chromosomal-alteration 개념 및 cancer immunology 관심 영역에 해당.",
-        "limitations": "리뷰이므로 새로운 실험 데이터 없음. 기술적 한계(검출 민감도, 계통 재구성 오차)는 간략히만 언급.",
-        "reuse": "",
-        "next_step": ""
-      },
-      {
-        "title": "Common genetic variants are associated with increased likelihood of latent co-occurring neurodevelopmental and mental health factors among autistic individuals.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42731988/",
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42731988/",
-        "doi": "https://doi.org/10.1038/s41380-026-03880-1",
-        "journal": "Molecular psychiatry",
-        "year": "2026",
-        "author": "Okewole A",
-        "rating": 4,
-        "emoji": "🧠",
-        "domain": "신경",
-        "what_they_did": [
-          "SPARK 코호트(표현형 N=74,204; 유전형 N=17,582)에서 확인적 요인분석으로 세 공존 요인(행동·정서·사고장애) 도출",
-          "각 요인의 SNP 기반 유전율(h²_SNP) 추정 및 희귀변이 연관 검정 수행",
-          "PGS 및 유전적 상관(r_g) 분석으로 일반 집단 해당 질환과의 공유 유전 구조 평가",
-          "가족 내 분석(N=5,236 trio)으로 직접·간접 유전 효과 구분"
-        ],
-        "concepts": [
-          "polygenic-risk-score",
-          "genetic-correlation",
-          "snp-heritability-grm",
-          "missing-heritability",
-          "de-novo-variants",
-          "sex-differences-psychiatric",
-          "liability-threshold-model"
-        ],
-        "tldr": "SPARK 코호트를 이용해 자폐 개인 내 공존 신경발달·정신건강 요인의 유전 구조를 분석. 세 잠재요인(행동·정서·사고장애)이 자폐와는 독립적인 가산적 다유전자 구조를 가짐을 확인.",
-        "question": "자폐 개인에서 빈번히 관찰되는 공존 정신건강 장애들의 유전적 구조는 어떻게 되며, 그 유전적 효과는 자폐 유전자와 중복되는가(pleiotropic) 아니면 독립적으로 더해지는가(additive)?",
-        "key_result": "세 요인 모두 유의한 SNP 유전율을 보임; 희귀변이는 연관 없음; PGS·유전적 상관은 일반 집단 해당 질환과 양의 공유를 보이나 자폐와는 공유 없음(가산성 가설 지지); 행동·정서 요인은 직접 유전 효과 확인, 간접(전달) 효과 없음.",
-        "why_for_us": "GWAS/PGS, 유전적 상관, 유전율 분해, 가족 내 설계 등 랩 핵심 방법론이 모두 활용된 정신신경 유전 분석 사례. ASD·SCZ·MDD 공존 구조의 다유전자 구조 이해에 직접 관련.",
-        "limitations": "희귀변이 검정의 통계적 검정력 부족 가능성; SPARK는 자폐 전문 코호트라 일반화 제한; 표현형 측정이 자가보고 기반.",
-        "reuse": "",
-        "next_step": ""
-      },
-      {
-        "title": "Contribution of copy number variants to schizophrenia in East Asian populations.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42728386/",
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42728386/",
-        "doi": "https://doi.org/10.1038/s41588-026-02732-6",
-        "journal": "Nature genetics",
-        "year": "2026",
-        "author": "Chen Y",
-        "rating": 4,
-        "emoji": "🧠",
-        "domain": "신경",
-        "what_they_did": [
-          "동아시아인 20,903 사례 vs 23,258 대조 대상 전장 희귀 CNV 부담 분석 수행",
-          "EAS 단독 및 EUR 데이터 메타분석으로 게놈 전체 유의 좌위 도출",
-          "EAS/EUR 간 효과 크기 교차-집단 비교",
-          "CNV 내 유전자의 LoF 내성(pLI 등) 분석"
-        ],
-        "concepts": [
-          "rare-variant-collapsing",
-          "structural-variants-gwas",
-          "cross-ancestry-transferability",
-          "genetic-architecture",
-          "de-novo-variants"
-        ],
-        "tldr": "동아시아 집단(사례 20,903명, 대조 23,258명) 대상 조현병 희귀 CNV 연구. 9개 EAS 유의 좌위 발견, EUR 데이터 메타분석으로 14개 좌위 확정(8개 신규).",
-        "question": "지금까지 유럽 집단 중심이었던 조현병 희귀 CNV 연구에서 동아시아 집단 특이 좌위와 교차-집단 일관성은 어떠한가?",
-        "key_result": "EAS 사례에서 희귀 CNV 부담 유의하게 증가; EAS 단독 9개, 메타분석 14개(신규 8개) 유의 좌위 확인; 14개 좌위 내 유전자는 LoF 변이에 대해 낮은 내성; 신규 EAS CNV 보인자 빈도 0.38%(EUR 0.0017% 대비 월등히 높음); 대부분의 CNV 효과는 두 집단 간 일관적.",
-        "why_for_us": "다집단(cross-ancestry) 희귀변이 분석, CNV 부담 검정, 집단 다양성 확보가 유전 발견에 미치는 영향을 보여주는 사례. 랩의 GWAS/희귀변이·cross-ancestry 관심과 직결.",
-        "limitations": "CNV 탐지 기술(SNP array vs WGS) 이질성 가능성; 표현형 정의의 집단 간 차이; 기능적 검증 부재.",
-        "reuse": "",
-        "next_step": ""
-      },
-      {
-        "title": "Characterizing features of the genetic architecture underlying autism from a multi-ancestry perspective.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42728317/",
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42728317/",
-        "doi": "https://doi.org/10.1038/s41380-026-03886-9",
-        "journal": "Molecular psychiatry",
-        "year": "2026",
-        "author": "Mendes M",
-        "rating": 4,
-        "emoji": "🧠",
-        "domain": "신경",
-        "what_they_did": [
-          "3개 독립 ASD 코호트에서 혼혈 사례(N=1,033) 및 조상 매칭 대조군(N=1,033) 선발",
-          "5개 대륙 참조 집단을 이용한 혼혈 매핑(AM) 수행",
-          "유의 좌위에 대한 파인매핑으로 연관 변이 동정",
-          "라틴아메리카 개인 대상 2차 AM 분석(브라질 대조 6,487명 추가)"
-        ],
-        "concepts": [
-          "fine-mapping",
-          "gwas-association-testing",
-          "cross-ancestry-transferability",
-          "genetic-architecture",
-          "credible-set",
-          "pca-population-stratification"
-        ],
-        "tldr": "다중 조상 전장유전체 시퀀싱 코호트에서 혼혈 매핑(admixture mapping)을 통해 ASD 집단 특이적 감수성 좌위 5개(아프리카계 1, 아메리카원주민계 4)를 발견.",
-        "question": "유럽 조상 중심 연구에서 포착하기 어려운 집단 특이 ASD 유전 좌위가 다중 조상 혼혈 매핑으로 발굴될 수 있는가?",
-        "key_result": "아프리카계 좌위 1p21.2(S1PR1 근방), 아메리카원주민계 11q13.4 좌위 4개(SHANK2, DHCR7 포함) 발견; rs77695321(P=1.52×10⁻⁷), rs7950807(P=5.21×10⁻⁸) 파인매핑 변이; 라틴아메리카 분석에서 7개 게놈 지역 16개 추가 좌위.",
-        "why_for_us": "다중 조상 GWAS/혼혈 매핑·파인매핑이 핵심 방법론으로 사용되며, cross-ancestry 이전성, 집단 다양성 확보의 중요성을 보여주는 ASD 유전 분석 사례.",
-        "limitations": "혼혈 사례 수가 적어 통계적 검정력 제한; 파인매핑 결과의 기능적 검증 부재; 일부 좌위는 게놈 전체 유의 수준 미달.",
-        "reuse": "",
-        "next_step": ""
-      },
-      {
-        "title": "Distinct depressive-like behavioural phenotypes in mice exhibit unique patterns of transcriptional perturbations across habenular cell subtypes.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42711407/",
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42711407/",
-        "doi": "https://doi.org/10.1038/s41380-026-03843-6",
-        "journal": "Molecular psychiatry",
-        "year": "2026",
-        "author": "Narain P",
-        "rating": 4,
-        "emoji": "🧠",
-        "domain": "신경",
-        "what_they_did": [
-          "CSDS로 유도된 우울 마우스를 행동 표현형(5가지)으로 분류",
-          "habenula(LHb, MHb, HbX 포함) 조직에서 단일세포 RNA-seq 수행",
-          "9개의 주요 세포 클래스 정의 및 표현형-연관 전사 시그니처 분석",
-          "세부 하위영역(oval-medial LHb, HbX) 별 전사체 차이 비교"
-        ],
-        "concepts": [
-          "single-cell-eqtl",
-          "brain-eqtl-grn",
-          "brain-cell-atlas",
-          "variant-to-cell-type"
-        ],
-        "tldr": "만성 사회적 패배 스트레스(CSDS) 마우스 모델에서 행동 표현형별로 habenula 세포 아형의 전사체 변화를 단일세포 RNA-seq으로 규명함.",
-        "question": "MDD의 이질적 행동 표현형(사회적 회피, 무쾌감증, 수동적 대처, 회복력, 취약성)이 뇌 habenula 내 특정 세포 유형의 전사 변화와 어떻게 연결되는가?",
-        "key_result": "취약 동물의 LHb 뉴런과 회복 동물의 올리고덴드로사이트에서 표현형 특이적 전사 시그니처 확인; oval-medial LHb가 스트레스 전사 변화의 주요 부위; HbX는 수동적 대처 행동과 연관된 독자적 분자 시그니처 보유.",
-        "why_for_us": "MDD 병리의 세포 유형 및 뇌 하위영역 특이적 전사 변화를 단일세포 해상도로 제공하며, 향후 brain eQTL/scQTL 및 정신질환 GWAS 위험 유전자의 세포-유형 맵핑에 활용 가능.",
-        "limitations": "마우스 모델 기반으로 인간 MDD로의 직접 번역 제한; 특정 habenula 세포 아형의 기능적 검증 부재.",
-        "reuse": "",
-        "next_step": "정밀 정신의학적 접근을 위한 표현형별 habenula 세포 타깃 발굴 및 인간 MDD 조직 데이터와의 교차 검증 제안."
-      },
-      {
-        "title": "Chromosome X-wide association study in multiple system atrophy identifies sex-differential risk loci.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/41684229/",
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41684229/",
-        "doi": "https://doi.org/10.1093/brain/awag062",
-        "journal": "Brain : a journal of neurology",
-        "year": "2026",
-        "author": "Ray A",
-        "rating": 4,
-        "emoji": "🧠",
-        "domain": "신경",
-        "what_they_did": [
-          "MSA 888명/대조군 7128명 WGS 데이터로 X 염색체 전역 공통 변이 연관 분석 수행",
-          "성별 층화 분석으로 여성/남성 특이적 위험 유전좌 탐색",
-          "Xq28 locus에 대해 colocalization 분석으로 FAM3A, PLXNA3 후보 유전자 도출"
-        ],
-        "concepts": [
-          "gwas-association-testing",
-          "colocalization",
-          "sex-differences-genetics",
-          "fine-mapping",
-          "credible-set",
-          "structural-variants-gwas"
-        ],
-        "tldr": "MSA 환자 888명 + 대조군 7128명 WGS 데이터로 X 염색체 전체 연관 분석을 수행, Xq28(여성 특이적)과 Xp22.2/TBL1X(남성 특이적) 두 성별 차등 위험 유전좌를 발견하고 colocalization으로 FAM3A·PLXNA3를 후보 유전자로 제시했다.",
-        "question": "X 염색체 변이가 MSA 발생 위험에 기여하는가, 그리고 그 효과는 성별 의존적인가?",
-        "key_result": "Xq28 여성 위험 변이 rs4898389 (OR=1.69, P=2.43×10⁻⁸); Xp22.2 남성 위험 변이 rs6638956 in TBL1X (OR=1.48, P=9.92×10⁻⁷); colocalization으로 FAM3A·PLXNA3 제안",
-        "why_for_us": "X 염색체 GWAS 방법론, 성별 차등 유전 위험 분석, colocalization을 통한 후보 유전자 도출 파이프라인이 랩의 GWAS/QTL/colocalization 방법론 레퍼토리와 직접 연관됨; 신경 퇴행 질환에서 성별 유전 효과 연구에도 참고 가치 높음",
-        "limitations": "비교적 소규모 MSA 코호트(희귀 질환 특성); X 염색체 특유의 불활성화 패턴 처리의 방법론적 복잡성; 기능적 검증 미수행",
-        "reuse": "",
-        "next_step": ""
-      },
-      {
-        "title": "Mapping the causal chain from genetic risk variants to lipid dysmetabolism in Parkinson's disease.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/41627849/",
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41627849/",
-        "doi": "https://doi.org/10.1093/brain/awag039",
-        "journal": "Brain : a journal of neurology",
-        "year": "2026",
-        "author": "De-Paula RB",
-        "rating": 4,
-        "emoji": "🧠",
-        "domain": "신경",
-        "what_they_did": [
-          "PD 환자 149명 + 대조군 150명의 혈장 대사체 프로파일링 수행",
-          "Colocalization 및 summary-data-based Mendelian randomization(smMR)으로 eQTL·mQTL이 PD 위험 변이를 매개하는지 검증",
-          "혈액·뇌 차등 대사체·단백질체 통합 분석으로 기전 규명",
-          "사후 뇌 조직에서 아실카르니틴 시그니처 복제"
-        ],
-        "concepts": [
-          "colocalization",
-          "mendelian-randomization",
-          "molecular-qtl",
-          "pqtl-proteomics",
-          "metabolomics",
-          "summary-statistics-methods"
-        ],
-        "tldr": "PD 유전 위험 변이(특히 SPTSSB 유전자좌)에서 뇌 유전자 발현, 스핑고지질 대사체, 그리고 PD 발병까지 이어지는 인과적 경로를 colocalization·smMR로 규명하고, 미토콘드리아 기능 장애와 연결되는 아실카르니틴 시그니처를 발견.",
-        "question": "PD 위험 유전 변이는 어떤 분자 경로(발현 → 대사체)를 통해 PD 발병에 기여하는가?",
-        "key_result": "SPTSSB 유전자좌의 공통 변이가 뇌 SPTSSB 발현 증가 및 혈장 세라마이드 상승과 colocalize됨; 다수의 스핑고지질·지방산 유도체가 PD에서 교란됨; AD 대사체와 부분 중첩; 아실카르니틴 시그니처가 Lewy body 병리 전단계 사후 뇌에서 복제됨; 뇌 단백질체에서 베타산화·TCA·산화적 인산화 경로 이상 확인.",
-        "why_for_us": "colocalization, smMR(summary MR), eQTL-mQTL 통합, 멀티오믹스(대사체+단백질체+유전체) 분석 파이프라인이 랩의 핵심 방법론과 직결됨; PD 도메인 및 분자 QTL 연구에 직접 참고 가능.",
-        "limitations": "혈장 대사체 기반이므로 뇌 국소 변화를 직접 반영하지 못할 수 있음; 단면 코호트로 인과 방향성 보완 필요; 사후 뇌 복제 표본 규모 초록에 명시 없음.",
-        "reuse": "",
-        "next_step": ""
-      },
-      {
-        "title": "Bone marrow myelopoiesis dysfunction in Alzheimer's disease limits monocyte homing to the brain and drives disease progression.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42711429/",
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42711429/",
-        "doi": "https://doi.org/10.1038/s41593-026-02417-7",
-        "journal": "Nature neuroscience",
-        "year": "2026",
-        "author": "Abellanas MA",
-        "rating": 3,
-        "emoji": "🧠",
-        "domain": "신경",
-        "what_they_did": [
-          "5×FAD 마우스 모델과 AD 환자 말초혈액에서 단핵구 분화 이상 확인",
-          "IFN-I 신호가 골수 내 단핵구 분화를 교란함을 기전적으로 규명",
-          "중화항체로 IFN-I를 차단하거나 IFNAR 결핍 골수로 이식하여 단핵구 생성·표현형 회복 실험",
-          "회복된 단핵구의 뇌 귀소 증가 및 뇌 병리 개선 확인"
-        ],
-        "concepts": [
-          "microglia-neuroimmune",
-          "brain-body-immune-circuits"
-        ],
-        "tldr": "알츠하이머병(AD)에서 골수 단핵구 생성(myelopoiesis)이 I형 인터페론(IFN-I) 신호 과활성으로 손상되어 뇌로의 단핵구 귀소가 제한되고 병리가 악화됨. IFN-I 차단 또는 IFN-I 수용체 결핍 골수 이식으로 이를 교정하면 AD 병리가 호전됨.",
-        "question": "AD 환자 및 마우스 모델에서 골수 단핵구 생성 장애의 원인은 무엇이며, 이를 교정하면 뇌 병리가 개선되는가?",
-        "key_result": "IFN-I 차단 또는 IFNAR-KO 골수 이식 시 5×FAD 마우스에서 myelopoiesis 정상화, 단핵구 유래 대식세포의 뇌 귀소 증가, AD 병리 완화. 환자 순환 단핵구에서도 유사한 IFN-I 관련 표현형 확인.",
-        "why_for_us": "microglia-neuroimmune·AD 병리 관심 영역. 전신 면역-뇌 축(brain-body-immune-circuits) 개념 및 AD 진행의 말초 요인을 이해하는 데 기여.",
-        "limitations": "마우스 아밀로이드증 모델(5×FAD) 중심으로, 타우 병리 등 다른 AD 양상은 다루지 않음. 환자 데이터는 말초 단핵구에 국한되어 골수 직접 검증 부재.",
-        "reuse": "",
-        "next_step": ""
-      },
-      {
-        "title": "Data-driven modelling of tau pathology reveals distinct progressive supranuclear palsy subtypes.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/41974128/",
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41974128/",
-        "doi": "https://doi.org/10.1093/brain/awag131",
-        "journal": "Brain : a journal of neurology",
-        "year": "2026",
-        "author": "Cullinane PW",
-        "rating": 3,
-        "emoji": "🧠",
-        "domain": "신경",
-        "what_they_did": [
-          "Queen Square Brain Bank 병리 확인 PSP 241명 코호트 구축(2010-2022)",
-          "Illumina NeuroBooster/NeuroChip 배열로 유전자형 분석(MAPT haplotype, APOE, TRIM11, SLC2A13 SNP)",
-          "8개 뇌 영역 tau 면역염색 슬라이드를 whole-slide scanning 후 41개 ROI 수동 분절 및 ML 기반 자동 정량화",
-          "Cox regression으로 생존-임상/병리 연관 분석, SuStaIn 알고리즘으로 서브타입·스테이지 추론"
-        ],
-        "concepts": [
-          "fine-mapping",
-          "gwas-association-testing",
-          "sex-differences-genetics",
-          "genetic-architecture"
-        ],
-        "tldr": "PSP 241명의 병리 확인 코호트에서 머신러닝 기반 tau 병리 정량화와 SuStaIn 알고리즘을 이용해 임상·유전·병리 데이터를 통합 분석, 세 가지 tau 전파 서브타입을 규명하고 생존과 연관된 임상·유전 인자를 확인했다.",
-        "question": "PSP의 다양한 임상 표현형 차이는 서로 다른 tau 병리 전파 패턴(서브타입)으로 설명될 수 있는가?",
-        "key_result": "① PSP 생존과 연관된 임상 예측 인자 및 뇌 영역별 tau 부담 확인; ② MDS 기준 PSP 표현형별 tau 분포 해부학적 참조 표준 제시; ③ 생물학적 성별·MAPT 반수체형·TDP-43 공병리와 표현형/tau 부담의 연관성 발견; ④ SuStaIn으로 세 가지 tau 전파 서브타입 규명",
-        "why_for_us": "MAPT 반수체형 등 유전 변이와 표현형·병리 연관 분석 방식, SuStaIn 기반 질환 서브타이핑, 그리고 신경 퇴행 질환에서 유전-병리-표현형 통합 접근법이 랩의 neuro GWAS/QTL 연구에 방법론적 참고가 됨",
-        "limitations": "단일 바이오뱅크 기반 코호트로 일반화 가능성 제한; 종단 병리 데이터 부재로 실제 전파 방향 확인 불가; 일부 표현형의 샘플 수가 적음",
-        "reuse": "",
-        "next_step": ""
-      },
-      {
-        "title": "Synapse-associated neuropathological markers in Alzheimer's disease.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/41906816/",
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41906816/",
-        "doi": "https://doi.org/10.1093/brain/awag117",
-        "journal": "Brain : a journal of neurology",
-        "year": "2026",
-        "author": "Barrantes FJ",
-        "rating": 3,
-        "emoji": "🧠",
-        "domain": "신경",
-        "what_they_did": [
-          "AD 시냅스병증의 핵심 분자(Aβ, tau, 콜레스테롤 대사, APOE) 기전 정리",
-          "혈장 프로테오믹스 및 기타 최신 오믹스 방법론의 조기 진단 적용 현황 리뷰",
-          "시냅스 마커를 활용한 인지 장애 발병 및 예후 예측 가능성 평가",
-          "위험인자·공존질환 개선을 위한 치료 개입 방향 제시"
-        ],
-        "concepts": [
-          "pqtl-proteomics",
-          "mass-spectrometry-proteomics",
-          "proteomics-quantification",
-          "drug-target-genetics"
-        ],
-        "tldr": "알츠하이머병(AD)에서 시냅스 연관 신경병리 마커를 중심으로, 혈장 프로테오믹스 등 최신 기법을 이용한 조기 진단 가능성과 치료 개입 전략을 종합 리뷰했다.",
-        "question": "시냅스 유래 분자 마커들이 AD 임상 증상 발현 이전 조기 진단에 활용될 수 있는가?",
-        "key_result": "시냅스 유래 혈장 프로테오믹스 바이오마커가 AD 전임상 단계 시냅스병증을 반영할 수 있으며, APOE ε4 등 유전적 위험인자와 콜레스테롤 대사 이상이 시냅스 손상에 수렴한다는 근거 정리",
-        "why_for_us": "랩의 AD 관련 pQTL/프로테오믹스 및 유전-표현형 연구에서 시냅스 바이오마커 관련 맥락 파악에 유용; 혈장 프로테오믹스 조기 진단 접근법은 랩의 proteomics 통합 분석과 연결됨",
-        "limitations": "리뷰 논문으로 원본 실험 데이터 부재; 특정 바이오마커의 임상 검증 수준 편차 있음",
-        "reuse": "",
-        "next_step": ""
-      },
-      {
-        "title": "α-Synuclein aggregation and brain atrophy in SNCA-A53T transgenic monkeys are correlated with parkinsonism.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/41653051/",
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41653051/",
-        "doi": "https://doi.org/10.1093/brain/awag046",
-        "journal": "Brain : a journal of neurology",
-        "year": "2026",
-        "author": "Wei J",
-        "rating": 3,
-        "emoji": "🧠",
-        "domain": "신경",
-        "what_they_did": [
-          "SNCA-A53T 형질전환 붉은털원숭이에서 인산화 α-synuclein 집적 및 도파민 신경 퇴행 조직학적 분석",
-          "운동·인지 기능 및 REM 수면 행동 장애 표현형 장기 추적",
-          "4년 종단 MRI로 피질 표면적·두께·용적 발달 패턴 분석",
-          "단일세포 전사체 분석으로 뇌 위축 기여 세포 유형 규명"
-        ],
-        "concepts": [
-          "alpha-synuclein-proteostasis",
-          "brain-cell-atlas",
-          "single-cell-eqtl"
-        ],
-        "tldr": "SNCA-A53T 형질전환 붉은털원숭이 모델에서 다중 모달 장기 추적(운동·인지·수면·MRI·단일세포 전사체)으로 PD 병리 진행을 체계적으로 특성화하고, 성상세포 특이적 유전자 이상이 뇌 위축에 기여함을 밝혔다.",
-        "question": "SNCA-A53T 형질전환 영장류 모델이 PD 병리(α-synuclein 집적, 도파민 신경 퇴행, 행동 결함)를 얼마나 충실히 재현하며, 단일세포 전사체는 어떤 세포 유형의 기여를 드러내는가?",
-        "key_result": "형질전환 원숭이는 PD 유사 α-synuclein 집적·도파민 퇴행·운동/인지/수면 결함을 재현; 단일세포 전사체에서 성상세포 특이적 유전자 이상과 세포 소실이 뇌 위축의 주요 기전으로 확인; MRI 피질 용적 감소 영역이 행동 결함과 기능적으로 연관",
-        "why_for_us": "단일세포 전사체를 활용한 신경 퇴행 세포 유형 분석 방법론이 랩의 single-cell 분석 접근과 연관; PD 병리 모델에서 glial 세포 역할 규명은 랩의 neuro 도메인 연구에 참고 가치",
-        "limitations": "비인간 영장류 모델로 인간 산발성 PD와 차이 있음; 단일 돌연변이(A53T) 중심으로 다른 SNCA 변이나 sporadic PD 일반화 한계; 샘플 수 제한",
-        "reuse": "",
-        "next_step": ""
-      },
-      {
-        "title": "Mouse models of acute and chronic hepatitis E virus infection.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42727860/",
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42727860/",
-        "doi": "https://doi.org/10.1016/j.jhep.2026.08.034",
-        "journal": "Journal of hepatology",
-        "year": "2026",
-        "author": "Liu T",
-        "rating": 3,
-        "emoji": "💉",
-        "domain": "바이러스",
-        "what_they_did": [
-          "AG129(IFN 수용체 결핍) 및 C57BL/6J(면역정상) 마우스에 HEV-C1 접종 후 감염 확인(RT-PCR, RNAscope)",
-          "AG129 마우스에서 13회 계대적응을 통해 면역정상 마우스 감염 가능 균주 개발",
-          "단일세포 RNA-seq으로 간내 감염 세포 지형도(atlas) 작성",
-          "CD4+ T세포 고갈 실험으로 지속 감염 기전 탐색"
-        ],
-        "concepts": [
-          "spatial-transcriptomics",
-          "brain-cell-atlas"
-        ],
-        "tldr": "HEV-C1(쥐 유래 E형 간염 바이러스)을 이용해 면역결핍(AG129) 및 면역정상(C57BL/6J) 마우스 감염 모델을 최초로 구축하고, 단일세포 RNA-seq으로 간내 바이러스 감염 세포 유형 및 동태를 규명",
-        "question": "실험실 마우스에서 HEV 감염 모델을 확립하고, 단일세포 수준에서 간내 바이러스 친화 세포 유형과 면역 반응을 파악할 수 있는가?",
-        "key_result": "HEV-C1은 AG129 마우스에서 강건한 감염을 보였으며, 13회 계대 후 C57BL/6J 마우스에도 감염 가능; scRNA-seq으로 간 대식세포·간세포가 주요 감염 표적임을 확인; CD4+ T세포 결핍이 지속 감염에 기여함을 시사",
-        "why_for_us": "단일세포 전사체 분석 방법론(scRNA-seq atlas 구축, 바이러스-숙주 상호작용 분석)이 랩의 single-cell 분석 역량과 직결; 바이러스 감염 맥락에서 면역세포 조성 변화 연구에 활용 가능",
-        "limitations": "HEV-C1은 사람 주요 genotype(1,2,3,4)이 아닌 쥐 유래 주이므로 임상적 번역 가능성 제한; C57BL/6J 모델에서의 병리학적 세부 특성은 추가 검증 필요",
         "reuse": "",
         "next_step": ""
       }
